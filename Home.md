@@ -5,6 +5,7 @@ See the README file in the root folder for an overview of Doradus and general in
 # General Information
 
 - Doradus History: [The Doradus Story](https://github.com/dell-oss/Doradus/wiki/The-Doradus-Story)
+- Contributors: [Doradus Contributors](https://github.com/dell-oss/Doradus/wiki/Contributors)
 
 # License
 
