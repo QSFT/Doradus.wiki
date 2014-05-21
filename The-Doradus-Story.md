@@ -19,7 +19,7 @@ We surveyed a dozen or so NoSQL databases and experimented with maybe half of th
 
 For 2, we decided to build a common service that many products what would sit between Cassandra and applications, adding features we needed. The project was launched in late 2011, code-named Doradus.
 
-# Why Doradus?
+# Why *Doradus*?
 Choosing names is hard. Some of us wait until the last moment, waiting for someone else to propose a good name. Originally, our product used vague references such as “the DB service”. But eventually, someone had to start writing code, which required them to give their workspace a name. A quick Internet search for words like big, cluster, and new turned-up a [Wikipedia article](https://en.wikipedia.org/wiki/30_Doradus) on the *Tarantula Nebular*, also known as *30 Doradus*. It’s described as an active region where many new stars are born. That sounded good, so Doradus was chosen, and the name stuck.
 
 # Doradus Goals
@@ -60,7 +60,7 @@ This query finds all messages sent between 2011-07-01 and 2010-12-31, whose send
 
 DQL proved to be sufficiently expressive, and the Lucene-like storage approach was effective, but it turned out our client team’s focus was shifting, and this approach was not meeting their needs. So we kept this storage service, calling it the Spider Service, but we started a new one with a radically different approach.
 
-# v2.0: OLAP - a Radically Different Approach
+# v2.0: OLAP - A Radically Different Approach
 It turned out that aggregate queries were far more important to our client team than object queries. They wanted to scan millions of objects and perform counts, sums, averages, etc. and group the results by any number of criteria. Initially, we thought we could perform large statistical queries in the background and provide fast request-time performance of the metrics. (This resulted in the *statistics* feature in the Spider service.) But the searching and grouping criteria turned out to be too vast: we concluded that we would need to perform a million background statistical queries, each of which could take minutes to hours. This approach wouldn’t scale.
 
 So in v2.0, we created a second storage service called the OLAP service. It uses the same basic data model as the Spider service, but it combines techniques from online analytical processing with columnar storage and other features to store data in a radically different way. With Spider, each object is stored in one Cassandra row. The OLAP service takes a different approach:
@@ -79,4 +79,4 @@ Doradus offers both the OLAP and Spider services: each application chooses the o
 # Open Sourcing Doradus
 Dell acquired Quest Software in 2012 and has remained committed to the Doradus project. The messaging insights product that uses Doradus has shipped several versions, and other teams are in various POC stages. But Doradus has never been sold or offered as a standalone product.
 
-As a supporter of the open source community, Dell has released certain projects as open source, such as (Blockade)[https://github.com/dcm-oss/blockade]. In April, 2014, we decided to make Doradus open source under the Apache License version 2.0. We are extremely excited to give back to the open source community, and we hope others can benefit from Doradus and its unique features.
+As a supporter of the open source community, Dell has released certain projects as open source, such as [Blockade](https://github.com/dcm-oss/blockade). In April, 2014, we decided to make Doradus open source under the Apache License version 2.0. We are extremely excited to give back to the open source community, and we hope others can benefit from Doradus and its unique features.
