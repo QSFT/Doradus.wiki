@@ -17,7 +17,7 @@ We surveyed a dozen or so NoSQL databases and experimented with maybe half of th
 1. We liked Cassandra the most because it is cross-platform (pure Java), supports a flexible tabular data mode, and has an active user community.
 2. We needed something to complement Cassandra that added missing features. We initially looked at some Cassandra add-ons, such as *Lucandra* (Lucene + Cassandra), but we found these too slow or not scalable.
 
-For 2, we decided to build a common service that many products what would sit between Cassandra and applications, adding features we needed. The project was launched in late 2011, code-named Doradus.
+For 2, we decided to build a common service that many products could use that would sit between Cassandra and applications, adding features we needed. The project was launched in late 2011, code-named Doradus.
 
 # Why *Doradus*?
 Choosing names is hard. Some of us wait until the last moment, waiting for someone else to propose a good name. Originally, our product used vague references such as “the DB service”. But eventually, someone had to start writing code, which required them to give their workspace a name. A quick Internet search for words like big, cluster, and new turned-up a [Wikipedia article](https://en.wikipedia.org/wiki/30_Doradus) on the *Tarantula Nebular*, also known as *30 Doradus*. It’s described as an active region where many new stars are born. That sounded good, so Doradus was chosen, and the name stuck.
