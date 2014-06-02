@@ -27,7 +27,7 @@ As a supplement to Cassandra, Doradus was designed to provide the following feat
 
 - Data model: support complex objects and inter-object relationships
 - Searching: allow equality/range searching on any field including full text queries
-- REST API: support for XML and JSON to allow a broad range of applications
+- REST API: support for XML and JSON to allow a broad range of application languages
 - Multi-tenancy: support multiple application databases in a single cluster
 - Scalability: scale horizontally just like Cassandra
 
@@ -72,7 +72,7 @@ So in v2.0, we created a second storage service called the OLAP service. It uses
 - The shard/field segments needed for a given query are loaded into memory and cached on an LRU basis.
 - The memory-based arrays are scanned linearly at a typical rate of millions of values per second.
 
-The OLAP service can scan millions of objects/second without indexing. The columnar storage approach yields very high compression rates, so databases are surprisingly small. The full Doradus data model and query language are available, though there are a few feature differences between OLAP and Spider. The OLAP service also imposes some restrictions that which are spelled out elsewhere.
+The OLAP service can scan millions of objects/second without indexing. The columnar storage approach yields very high compression rates, so databases are surprisingly small. The full Doradus data model and query language are available, though there are a few feature differences between OLAP and Spider. The OLAP service also imposes some restrictions, which are spelled out elsewhere.
 
 Doradus offers both the OLAP and Spider services: each application chooses the one that best fits its needs. A Doradus server can be configured to start either or both services, so that only the functionality required by applications is provided.
 
