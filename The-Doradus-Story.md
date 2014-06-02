@@ -20,7 +20,7 @@ We surveyed a dozen or so NoSQL databases and experimented with maybe half of th
 For 2, we decided to build a common service that many products could use that would sit between Cassandra and applications, adding features we needed. The project was launched in late 2011, code-named Doradus.
 
 # Why *Doradus*?
-Choosing names is hard. Some of us wait until the last moment, waiting for someone else to propose a good name. Originally, our product used vague references such as “the DB service”. But eventually, someone had to start writing code, which required them to give their workspace a name. A quick Internet search for words like big, cluster, and new turned-up a [Wikipedia article](https://en.wikipedia.org/wiki/30_Doradus) on the *Tarantula Nebular*, also known as *30 Doradus*. It’s described as an active region where many new stars are born. That sounded good, so Doradus was chosen, and the name stuck.
+Choosing names is hard. Some of us wait until the last moment, waiting for someone else to propose a good name. Originally, our product used vague references such as “the DB service”. But eventually, someone had to start writing code, which required them to give their workspace a name. A quick Internet search for words like *big*, *cluster*, and *new* turned-up a [Wikipedia article](https://en.wikipedia.org/wiki/30_Doradus) on the *Tarantula Nebular*, also known as *30 Doradus*. It’s described as an active region where many new stars are born. That sounded good, so Doradus was chosen, and the name stuck.
 
 # Doradus Goals
 As a supplement to Cassandra, Doradus was designed to provide the following features:
@@ -47,7 +47,7 @@ When Doradus started, our first client was a team developing a product that coll
             ALL(Recipients.Person.Department):support
 ````
 
-This query finds all messages sent between 2011-07-01 and 2010-12-31, whose sender’s first name starts with “J”, and all of whose recipients belong to a department containing the term support. A DQL aggregate query that selects the same messages and counts them, grouped by message tag, is shown below:
+This query finds all messages sent between 2010-07-01 and 2010-12-31, whose sender’s first name starts with “J”, and all of whose recipients belong to a department containing the term *support*. A DQL aggregate query that selects the same messages and counts them, grouped by message tag, is shown below:
 
 ````
     GET /Msgs/Message/_aggregate
