@@ -1,5 +1,3 @@
-## Grouping Parameter
-
 When a grouping parameter is provided, it causes the aggregate query to compute multiple values, one per *group value* as defined by the grouping expression. A wide range of grouping expressions are allowed as described in the following sections.
 
 ### Global Aggregates: No Grouping Parameter
