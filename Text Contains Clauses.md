@@ -1,5 +1,3 @@
-## Text _Contains_ Clauses
-
 Text fields can be queried for values that _contain_ specific terms. In contrast, equality clauses (described later) compare the entire field value.
 
 ### Term Clauses
