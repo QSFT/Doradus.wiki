@@ -1,5 +1,3 @@
-## Query Results
-
 An object query always returns an output entity even if there are no objects matching the query request. The outer element is `results`, which contains a single `docs` element, which contains one `doc` element for each object that matched the query expression. Examples for various field types are shown below.
 
 ### Empty Results
