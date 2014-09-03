@@ -1,5 +1,3 @@
-## Transitive Function
-
 The transitive function causes a _reflexive_ link to be traversed recursively, creating a set of objects for evaluation. Consider this clause:
 
 `DirectReports.Name = Fred`
