@@ -1,5 +1,3 @@
-## OLAP REST Command Summary
-
 The REST API commands supported by Doradus OLAP are summarized below:
 
 | **REST Command** | **Method and URI** |
