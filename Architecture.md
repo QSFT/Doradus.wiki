@@ -1,4 +1,4 @@
-**[Home](https://github.com/dell-oss/Doradus/wiki/Home)**> **[Doradus OLAP Databases](https://github.com/dell-oss/Doradus/wiki/Dorauds-OLAP-Databases)**
+[Home](https://github.com/dell-oss/Doradus/wiki/Home)> [Doradus OLAP Databases](https://github.com/dell-oss/Doradus/wiki/Dorauds-OLAP-Databases)
 <hr>
 Doradus is a Java server application that leverages and extends the Cassandra NoSQL database. At a high level, it is a REST service that sits between applications and a Cassandra cluster, adding powerful features to—and hiding complexities in—the underlying database. This allows applications to leverage the benefits of NoSQL such as horizontal scalability, replication, and failover while enjoying rich features such as full text searching, bi-directional relationships, and powerful analytic queries.
 
