@@ -1,5 +1,3 @@
-## Find Duplicates Command
-
 An object with a given ID can be added to the same table in multiple shards. This is necessary for each shard to be a self-contained graph. But sometimes an application needs to determine which shards have objects with the same ID for a given table. The Find Duplicates command is optimized for this use case has the following form:
 
 `GET /{application}/{table}/_duplicates[?{params}]`
