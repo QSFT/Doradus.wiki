@@ -6,7 +6,7 @@ Aggregate queries use the following parameters:
 
 * **Grouping** (optional): A list of one or more grouping expressions, which divide computations into single- or multi-level groups. When this parameter is omitted, the corresponding *global query* computes a single value for each metric function. When provided, the corresponding *grouped query* computes a value for each group value/metric function combination. A wide range of grouping expressions are supported as described in the section [Grouping Parameter](https://github.com/dell-oss/Doradus/wiki/Grouping-Parameter).
 
-* **Pair** (optional): A pair of field paths used to perform a special "pair query". See the section[Pair Parameter](https://github.com/dell-oss/Doradus/wiki/Pair-Parameter) for more details.
+* **Pair** (optional): A pair of field paths used to perform a special "pair query". See the section [Pair Parameter](https://github.com/dell-oss/Doradus/wiki/Pair-Parameter) for more details.
 
 * **Shards** (this or **Range** is required): Specifies a list of shards to search for objects by the query.
 
