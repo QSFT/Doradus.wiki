@@ -1,4 +1,4 @@
-Doradus OLAP supports two commands for submitting object queries. Details of object query parameters and the output formats returned by object queries are described in the section **OLAP Object Queries**.
+Doradus OLAP supports two commands for submitting object queries. Details of object query parameters and the output formats returned by object queries are described in the section [OLAP Object Queries](https://github.com/dell-oss/Doradus/wiki/OLAP-Object-Queries).
 
 ### Object Query via URI
 
