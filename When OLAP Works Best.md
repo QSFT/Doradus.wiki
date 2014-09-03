@@ -1,5 +1,3 @@
-## When OLAP Works Best
-
 Doradus OLAP works best for applications that fit the following criteria:
 
 * **Partitionable data**: For smaller databases (a few million objects), all data may fit in a single shard. Otherwise, an application will need some criteria on which to divide data into *shards*. Time-based data (events, log entries, transactions, etc.) is the easiest to partition: for example, each shard holds data from the same hour or day. But other criteria for partitioning will also work.
