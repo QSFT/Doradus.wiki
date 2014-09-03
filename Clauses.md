@@ -1,0 +1,14 @@
+## Clauses
+
+A DQL query is comprised of one or more Boolean expressions called _clauses_. Each clause examines a field that is related to perspective objects. The clause evaluates to true for a given object if the examined field matches the clause's condition. Example clauses are shown below:
+
+```  
+Name:Smith  
+FirstName=John  
+SendDate:[2001 TO "2005-06-31"]  
+NOT Name:Jo\*  
+ALL(InternalRecipients).ANY(MessageAddress).Domain.Name = "dell.com"  
+Manager^(3).LastName:Wright  
+```
+
+These examples show a variety of comparison types: qualified and unqualified fields, _contains_ and _equals_, ranges, pattern matching, quantifiers, and transitive searches.

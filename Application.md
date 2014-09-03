@@ -1,0 +1,44 @@
+## Application
+
+An application is a _tenant_ hosted in a Doradus cluster. An application's name is a unique identifier. An application's data is stored in _tables_, which are isolated from other applications. A cluster can host multiple applications, and each application uses unique URIs to access its data. Example application names are `Email` and `Magellan\_1`.
+
+Each application is defined in a _schema_. When the schema is first used to create the application, it is assigned to a specific _storage manager_. Depending on the Doradus server's configuration, multiple storage managers may be available. An application's schema can use core Doradus data model features plus extensions provided by the assigned storage service. Application schemas have the following components:
+
+- **Key**: A user-defined string that acts as a secondary identifier. The key is required to modify the schema or delete the application, hence it acts as an extra safety mechanism.
+- **Options**: Application-level options such as `StorageService`, which defines the storage service that will manage the application's data.
+- **Tables**: Tables and their fields that the application owns.
+- **Task Schedules**: Schedule definitions for application background tasks such as data aging.
+
+The general structure of a schema definition in XML is shown below:
+
+```
+<application name="Email">
+	<key>EmailKey</key>
+	<options>
+		// options
+	</options>
+	<tables>
+		// table definitions
+	</tables>
+	<schedules>
+		// schedule definitions
+	</schedules>
+</application>
+```
+
+The general structure of a schema definition in JSON is shown below:
+
+```
+{"Email": {
+	"key": "EmailKey",
+	"options": {
+		// options
+	},
+	"tables": {
+		// table definitions
+	},
+	"schedules": [
+		// schedule definitions
+	]
+}}
+```

@@ -1,0 +1,35 @@
+## OLAP REST Command Summary
+
+The REST API commands supported by Doradus OLAP are summarized below:
+
+| **REST Command** | **Method and URI** |
+| --- | --- |
+| **Application Management Commands** 
+| Create Application | `POST/\_applications` |
+| Modify Application | `PUT/\_applications/{application}` |
+| List Application | `GET/\_applications/{application}` |
+| List All Applications | `GET/\_applications` |
+| Delete Application | `DELETE/\_applications/{application}/{key}` |
+| **Object Update Commands** |
+| Add Batch | `POST/{application}/{shard}` |
+| Delete Batch | `DELETE/{application}/{shard}` |
+| **Shard Management Commands** |
+| List Shards | `GET/{application}/\_shards` |
+| Get Shard Statistics | `GET/{application}/\_shards/{shard}` |
+| Merge Shard | `POST/{application}/\_shards/{shard}` |
+| Delete Shard | `DELETE/{application}/\_shards/{shard}` |
+| **Query Commands** |
+| Object Query via URI | `GET/{application}/{table}/\_query?{params}` |
+| Object Query via Entity | `GET/{application}/{table}/\_query` <br> `PUT/{application}/{table}/\_query` |
+| Aggregate Query via URI | `GET/{application}/{table}/\_aggregate?{params}` |
+| Aggregate Query via Entity | `GET/{application}/{table}/\_aggregat` <br> `PUT/{application}/{table}/\_aggregate` |
+| Find Duplicates | `GET/{application}/{table}/\_duplicates?{params}` |
+| **Task Management Commands** |
+| Get All Tasks Status | `GET/\_tasks` |
+| Get Application Task Status | `GET/\_tasks/{application}` |
+| Modify Application Task Status | `PUT/\_tasks/{application}?{command}` |
+| **OLAP Browser Interface** |
+| OLAP Browser Home | `GET/\_olapp` |
+
+
+Details on each command are described in the following sections.
