@@ -16,7 +16,7 @@ OLAP supports all core Doradus data model concepts with the following restrictio
 
 * The only task schedule type supported by OLAP is `data-aging`. This task schedule defines how often the data aging task looks for and deletes expired shards.
 
-See **The Email Sample Application** section for an example schema in XML and JSON.
+See [The `Email `Sample Application](https://github.com/dell-oss/Doradus/wiki/The-Email-Sample-Application) section for an example schema in XML and JSON.
 
 ### Modify Application
 
