@@ -26,7 +26,7 @@
    * [Clause Connectors: AND, OR, and Parentheses](https://github.com/dell-oss/Doradus/wiki/Clause-Connectors:-AND,-OR,-and-Parentheses)
    * [Literals](https://github.com/dell-oss/Doradus/wiki/Literals)
    * [Null Values](https://github.com/dell-oss/Doradus/wiki/Null-Values)
-   * [IN NULL Clause](https://github.com/dell-oss/Doradus/wiki/IN-NULL-Clause)
+   * [IS NULL Clause](https://github.com/dell-oss/Doradus/wiki/IS-NULL-Clause)
    * [Text Contains Clauses](https://github.com/dell-oss/Doradus/wiki/Text-Contains-Clauses)
    * [Range Clauses](https://github.com/dell-oss/Doradus/wiki/Range-Clauses)
    * [Equality Clauses](https://github.com/dell-oss/Doradus/wiki/Equality-Clauses)
