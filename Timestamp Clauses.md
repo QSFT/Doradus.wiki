@@ -1,5 +1,3 @@
-## Timestamp Clauses
-
 This section describes special clauses that can be used with timestamp fields.
 
 ### Subfield Clauses
