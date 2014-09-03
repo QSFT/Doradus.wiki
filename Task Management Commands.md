@@ -1,5 +1,3 @@
-## Task Management Commands
-
 Doradus OLAP performs automatic data aging by assigning an `expire-date` to shards via the Merge Shard command. When an application has at least one shard with an expire-date, a background data-aging task is automatically created, and its default schedule is to look for expired shards once per day at midnight. When the data-aging task executes, it looks for and deletes shards older than their assigned `expire-date`. (Deleting expired shards is efficient and does not require many resources.)
 
 For most applications, the default data aging policy is sufficient. However, an application can change the schedule at which its data-aging task is performed by including a schedule declaration in its schema. In addition, the Doradus Task Manager service provides REST commands that allow dynamic interrogation and modification of tasks. These commands are described in this section.
