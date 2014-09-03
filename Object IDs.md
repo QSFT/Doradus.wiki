@@ -1,5 +1,3 @@
-## Object IDs
-
 Every object has a unique, immutable ID, stored in a system-defined field called `\_ID`. Object IDs behave as follows:
 
 - IDs are variable length. Objects in the same table can have different ID lengths as long as every value is unique.
