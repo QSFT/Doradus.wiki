@@ -1,5 +1,3 @@
-## IS NULL Clause
-
 A scalar or link field can be tested for nullity by using the clause _`field_ IS NULL_`_. Examples:
 
 ```  
