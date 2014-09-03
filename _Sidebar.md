@@ -11,4 +11,3 @@ Technical Documentation
     * [OLAP Object Queries](https://github.com/dell-oss/Doradus/wiki/OLAP-Object-Queries)
     * [OLAP Aggregate Queries](https://github.com/dell-oss/Doradus/wiki/OLAP-Aggregate-Queries)
     * [OLAP REST Commands](https://github.com/dell-oss/Doradus/wiki/OLAP-REST-Commands)
-* [Doradus Spider Databases]
