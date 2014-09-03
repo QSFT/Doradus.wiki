@@ -1,3 +1,5 @@
+[Home](https://github.com/dell-oss/Doradus/wiki/Home) | [Doradus OLAP Databases](https://github.com/dell-oss/Doradus/wiki/Doradus-OLAP-Databases) | [Doradus Object Queries](https://github.com/dell-oss/Doradus/wiki/Doradus-Object-Queries)
+<br><br><br>
 An OLAP object query allows the following parameters:
 
 - **Query** (required): A DQL query expression that selects objects in the perspective table.
