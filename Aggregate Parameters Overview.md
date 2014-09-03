@@ -1,6 +1,6 @@
 Aggregate queries use the following parameters:
 
-* **Metric **(required): Defines one or more functions to calculate for selected objects. Metric functions such as `COUNT`, `SUM`, and `MAX` are supported. Each function is computed across selected objects, optionally subdivided into groups as defined by the grouping parameter. See the section **[Metric Paramete**r](#heading=h.1fob9te)[ ](#heading=h.1fob9te)for details.
+* **Metric **(required): Defines one or more functions to calculate for selected objects. Metric functions such as `COUNT`, `SUM`, and `MAX` are supported. Each function is computed across selected objects, optionally subdivided into groups as defined by the grouping parameter. See the section [Metric Parameter](https://github.com/dell-oss/Doradus/wiki/Metric-Parameter) for details.
 
 * **Query** (optional): A DQL query expression that selects objects in the perspective table. When this parameter is omitted, all objects in the table are included in metric computations.
 
