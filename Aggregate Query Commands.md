@@ -1,5 +1,3 @@
-## Aggregate Query Commands
-
 Doradus OLAP supports two commands for submitting aggregate queries. Details of aggregate query parameters and the output formats returned by queries are described in the section **OLAP Aggregate Queries**.
 
 ### Aggregate Query via URI
