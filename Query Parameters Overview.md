@@ -13,4 +13,4 @@ How query parameters are passed depends on the REST command. OLAP supports objec
 - **URI command**: All query parameters are passed in the URI of the command.
 - **Entity command**: All query parameters are passed in an input entity (XML or JSON document) submitted with the command.
 
-REST commands and how query parameters are passed are described in the section **OLAP REST Commands** . The examples in this section use the URI command format.
+REST commands and how query parameters are passed are described in the section [OLAP REST Commands](https://github.com/dell-oss/Doradus/wiki/OLAP-REST-Commands). The examples in this section use the URI command format.
