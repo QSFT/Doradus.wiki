@@ -1,5 +1,3 @@
-## IN Clause
-
 A field can be tested for membership in a set of values using the IN clause. Examples:
 
 ```  
