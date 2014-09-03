@@ -1,3 +1,5 @@
+[Home](https://github.com/dell-oss/Doradus/wiki/Home) | [Doradus OLAP Databases](https://github.com/dell-oss/Doradus/wiki/Doradus-OLAP-Databases) | [Doradus Query Language (DQL)](https://github.com/dell-oss/Doradus/wiki/Doradus-Query-Language)
+<br><br><br>
 Text fields can be queried for values that _contain_ specific terms. In contrast, equality clauses (described later) compare the entire field value.
 
 ### Term Clauses
