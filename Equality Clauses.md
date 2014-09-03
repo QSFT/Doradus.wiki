@@ -1,5 +1,3 @@
-## Equality Clauses
-
 An equality clause searches a field for a value that matches a literal constant, or, for text fields, a pattern. The equals sign (=) is used to search for an exact field value. The right hand side must be a literal value. Example:
 
 `Name="John Smith"`
