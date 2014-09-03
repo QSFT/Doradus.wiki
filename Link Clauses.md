@@ -1,5 +1,3 @@
-## Link Clauses
-
 Link fields can be compared for a single value using an object ID as the value. Example:
 
 `Manager=def413`
