@@ -1,3 +1,3 @@
 # Doradus Help
 ## OLAP Database Administration
-* Introduction
+* [Introduction](https://github.com/dell-oss/Doradus/wiki/Introduction)
