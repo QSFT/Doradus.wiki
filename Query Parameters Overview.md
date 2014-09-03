@@ -1,6 +1,4 @@
-## Query Parameters Overview
-
-An OLAP object query allows the following parameters:********
+An OLAP object query allows the following parameters:
 
 - **Query** (required): A DQL query expression that selects objects in the perspective table.
 - **Page size** (optional): Limits the number of objects returned. If absent, the page size defaults to `search\_default\_page\_size` in the doradus.yaml file. The page size can be set to 0 to disable paging, causing all results to be returned in a single page.
