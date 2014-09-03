@@ -1,3 +1,5 @@
+[Home](https://github.com/dell-oss/Doradus/wiki/Home) | [Doradus OLAP Databases](https://github.com/dell-oss/Doradus/wiki/Doradus-OLAP-Databases) | [OLAP Data Model](https://github.com/dell-oss/Doradus/wiki/OLAP-Data-Model)
+<br><br><br>
 An application is a _tenant_ hosted in a Doradus cluster. An application's name is a unique identifier. An application's data is stored in _tables_, which are isolated from other applications. A cluster can host multiple applications, and each application uses unique URIs to access its data. Example application names are `Email` and `Magellan\_1`.
 
 Each application is defined in a _schema_. When the schema is first used to create the application, it is assigned to a specific _storage manager_. Depending on the Doradus server's configuration, multiple storage managers may be available. An application's schema can use core Doradus data model features plus extensions provided by the assigned storage service. Application schemas have the following components:
