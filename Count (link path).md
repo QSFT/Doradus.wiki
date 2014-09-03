@@ -1,5 +1,3 @@
-## COUNT(`<link path>`)
-
 The `COUNT` function can be used on a link field or a field path ending with a link. It produces a count of the link values relative to each perspective object; the count can then be used in a comparison clause. For example:
 
 `COUNT(DirectReports) > 0`
