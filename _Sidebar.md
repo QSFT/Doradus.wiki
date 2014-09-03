@@ -46,7 +46,7 @@
    * [Grouping Parameter](https://github.com/dell-oss/Doradus/wiki/Grouping-Parameter)
    * [Multi-metric Aggregate Queries](https://github.com/dell-oss/Doradus/wiki/Multi-metric-Aggregate-Queries)
    * [Pair Parameter](https://github.com/dell-oss/Doradus/wiki/Pair-Parameter)
-* [OLAP REST Commands](https://github.com/dell-oss/Doradus/wiki/OLAP-REST_Commands)
+* [OLAP REST Commands](https://github.com/dell-oss/Doradus/wiki/OLAP-REST-Commands)
    * [REST API Overview](https://github.com/dell-oss/Doradus/wiki/REST-API-Overview)
    * [OLAP Rest Command Summary](https://github.com/dell-oss/Doradus/wiki/OLAP-REST-Command-Summary)
    * [Application Management Commands](https://github.com/dell-oss/Doradus/wiki/Application-Management-Commands)
