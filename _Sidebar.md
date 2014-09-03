@@ -35,4 +35,4 @@
    * [Link Clauses](https://github.com/dell-oss/Doradus/wiki/Link-Clauses)
    * [Quantifier Functions](https://github.com/dell-oss/Doradus/wiki/Quantifier-Functions)
    * [Transitive Functions](https://github.com/dell-oss/Doradus/wiki/Transitive-Functions)
-   * [Literals](https://github.com/dell-oss/Doradus/wiki/Literals)
+   * [Count (<link path>)](https://github.com/dell-oss/Doradus/wiki/Count-(link-path))
