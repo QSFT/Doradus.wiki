@@ -1,6 +1,5 @@
 This section describes the usage and unique features of Doradus OLAP.
 
-In this section:
    * [Starting an OLAP Database](https://github.com/dell-oss/Doradus/wiki/Starting-an-OLAP-Database)
    * [OLAP Overview](https://github.com/dell-oss/Doradus/wiki/OLAP-Overview)
    * [When OLAP Works Best](https://github.com/dell-oss/Doradus/wiki/When-OLAP-Works-Best)
