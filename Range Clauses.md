@@ -1,5 +1,3 @@
-## Range Clauses
-
 Range clauses can be used to select a scalar field whose value falls within a specific range. (Range clauses are not allowed on link fields or the `\_ID` field.) The math operators `=`, `<`, `<=`, and `>=` are allowed for numeric fields:
 
 ```
