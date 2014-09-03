@@ -1,5 +1,3 @@
-## Quantifier Functions
-
 A quantifier clause tests a set of values that are related to a particular perspective object. For the clause to be true, the values in the set must satisfy the clause's condition _quantitatively_, that is, in the right quantity.
 
 ### Overview: ANY, ALL, and NONE
