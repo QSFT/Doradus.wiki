@@ -1,5 +1,3 @@
-## Metric Parameter
-
 The aggregate query metric parameter has multiple formats, as described below.
 
 ### Metric Functions
