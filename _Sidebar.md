@@ -45,4 +45,4 @@
    * [Metric Parameter](https://github.com/dell-oss/Doradus/wiki/Metric-Parameter)
    * [Grouping Parameter](https://github.com/dell-oss/Doradus/wiki/Grouping-Parameter)
    * [Multi-metric Aggregate Queries](https://github.com/dell-oss/Doradus/wiki/Multi-metric-Aggregate-Queries)
-   * [Pair Parameter](https://github.com/dell-oss/Doradus/wiki/Pair Parameter)
+   * [Pair Parameter](https://github.com/dell-oss/Doradus/wiki/Pair-Parameter)
