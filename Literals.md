@@ -1,5 +1,3 @@
-## Literals
-
 Most clauses contain a comparison that include a literal. When the comparison uses a predefined field whose type is known, the literal _should_ use a format compatible with that type. However, Doradus does not strictly enforce this. For example, if `Size` is declared as an integer, the following clause is allowed:
 
 `Size=Foo`
