@@ -1,5 +1,6 @@
 * [Home](https://github.com/dell-oss/Doradus/wiki/Home)
 * [The Doradus Story](https://github.com/dell-oss/Doradus/wiki/The-Doradus-Story)
+* [Contributors](https://github.com/dell-oss/Doradus/wiki/Contributors)
 
 **OLAP Database Administration**
 * [Introduction](https://github.com/dell-oss/Doradus/wiki/Introduction)
