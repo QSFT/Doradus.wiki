@@ -1,3 +1,5 @@
+[Home](https://github.com/dell-oss/Doradus/wiki/Home) | [Doradus OLAP Databases](https://github.com/dell-oss/Doradus/wiki/Doradus-OLAP-Databases) | [OLAP Data Model](https://github.com/dell-oss/Doradus/wiki/OLAP-Data-Model)
+<br><br><br>
 Depending upon its assigned storage service, an application may have background _tasks_, which perform functions such as data aging. An application's schema can define schedules that control when its tasks execute. An example schedule declaration is shown below:
 
 ```
