@@ -5,9 +5,9 @@ When the **fields** parameter is omitted, all scalar fields of selected objects 
 The **fields** parameter has the following general formats:
 
 - `\*`: Using the value "\*" (without quotes) is a synonym for omitting the fields parameter. All scalar fields are returned for each object.
-- 
+ 
 - `\_all`: This keyword requests all scalar fields of each perspective object and the scalar fields of each first-level object connected via a link value.
-- 
+
 - `\_local`: This keyword requests all scalar field values and the `\_ID` value of all link fields for each object.
 
 - `<scalar field>`: When a scalar field is requested, its value (SV) or values (MV), if any, are returned.
