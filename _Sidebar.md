@@ -12,7 +12,7 @@
    * [Application](https://github.com/dell-oss/Doradus/wiki/Application)
    * [Table](https://github.com/dell-oss/Doradus/wiki/Table)
    * [Objects](https://github.com/dell-oss/Doradus/wiki/Objects)
-   * [Object IDs](https://github.com/dell-oss/Doradus/wiki/Objects-IDs)
+   * [Object IDs](https://github.com/dell-oss/Doradus/wiki/Object-IDs)
    * [Fields](https://github.com/dell-oss/Doradus/wiki/Fields)
    * [Aliases](https://github.com/dell-oss/Doradus/wiki/Aliases)
    * [Tasks and Schedules](https://github.com/dell-oss/Doradus/wiki/Tasks-and-Schedules)
