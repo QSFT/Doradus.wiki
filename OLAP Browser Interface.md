@@ -1,5 +1,3 @@
-## OLAP Browser Interface
-
 Primarily for testing and debugging, OLAP supports a data browsing URI which is intended to be used via a browser:
 
 	GET /_olapp
