@@ -1,10 +1,10 @@
 Aggregate queries use the following parameters:
 
-* **Metric **(required): Defines one or more functions to calculate for selected objects. Metric functions such as `COUNT`, `SUM`, and `MAX` are supported. Each function is computed across selected objects, optionally subdivided into groups as defined by the grouping parameter. See the section [Metric Parameter](https://github.com/dell-oss/Doradus/wiki/Metric-Parameter) for details.
+* **Metric** (required): Defines one or more functions to calculate for selected objects. Metric functions such as `COUNT`, `SUM`, and `MAX` are supported. Each function is computed across selected objects, optionally subdivided into groups as defined by the grouping parameter. See the section [Metric Parameter](https://github.com/dell-oss/Doradus/wiki/Metric-Parameter) for details.
 
 * **Query** (optional): A DQL query expression that selects objects in the perspective table. When this parameter is omitted, all objects in the table are included in metric computations.
 
-* **Grouping **(optional): A list of one or more grouping expressions, which divide computations into single- or multi-level groups. When this parameter is omitted, the corresponding *global query* computes a single value for each metric function. When provided, the corresponding *grouped query* computes a value for each group value/metric function combination. A wide range of grouping expressions are supported as described in the section **[Grouping Paramete**r](#heading=h.3dy6vkm)[.](#heading=h.3dy6vkm)
+* **Grouping** (optional): A list of one or more grouping expressions, which divide computations into single- or multi-level groups. When this parameter is omitted, the corresponding *global query* computes a single value for each metric function. When provided, the corresponding *grouped query* computes a value for each group value/metric function combination. A wide range of grouping expressions are supported as described in the section [Grouping Parameter](https://github.com/dell-oss/Doradus/wiki/Grouping-Parameter).
 
 * **Pair** (optional): A pair of field paths used to perform a special "pair query". See the section **[Pair Paramete**r](#heading=h.1y810tw)[ ](#heading=h.1y810tw)for more details.
 
