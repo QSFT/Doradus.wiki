@@ -1,5 +1,3 @@
-## Shard Management Commands
-
 Doradus OLAP provides the following commands to list, merge, and delete shards.
 
 ### List Shards
