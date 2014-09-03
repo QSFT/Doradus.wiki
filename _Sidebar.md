@@ -27,7 +27,7 @@
    * [Literals](https://github.com/dell-oss/Doradus/wiki/Literals)
    * [Null Values](https://github.com/dell-oss/Doradus/wiki/Null-Values)
    * [IS NULL Clause](https://github.com/dell-oss/Doradus/wiki/IS-NULL-Clause)
-   * [Text Contains Clause](https://github.com/dell-oss/Doradus/wiki/Text-Contains-Clause)
+   * [Text Contains Clauses](https://github.com/dell-oss/Doradus/wiki/Text-Contains-Clauses)
    * [Range Clauses](https://github.com/dell-oss/Doradus/wiki/Range-Clauses)
    * [Equality Clauses](https://github.com/dell-oss/Doradus/wiki/Equality-Clauses)
    * [IN Clause](https://github.com/dell-oss/Doradus/wiki/IN-Clause)
