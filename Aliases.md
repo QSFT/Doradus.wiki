@@ -1,3 +1,5 @@
+[Home](https://github.com/dell-oss/Doradus/wiki/Home) | [Doradus OLAP Databases](https://github.com/dell-oss/Doradus/wiki/Doradus-OLAP-Databases) | [OLAP Data Model](https://github.com/dell-oss/Doradus/wiki/OLAP-Data-Model)
+<br><br><br>
 An alias is a table-specific _derived field_, in which a path expression is assigned to a name that is declared in the schema. In an object query, the alias name can be used in the query or fields parameters. In an aggregate query, the alias name can be used in the query or grouping parameters. Each occurrence of an alias name is replaced by its expression text, analogous to a macro.
 
 Alias names must begin with a '$', must be at least 2 characters in length, and secondary characters can be letters, digits, or underscores ('\_'). Alias names must also be unique within the application.
