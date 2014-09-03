@@ -1,4 +1,4 @@
-[Home](https://github.com/dell-oss/Doradus/wiki/Home) | [Doradus OLAP Databases](https://github.com/dell-oss/Doradus/wiki/Dorauds-OLAP-Databases) | [OLAP Database Overview](https://github.com/dell-oss/Doradus/wiki/OLAP-Database-Overview)
+[Home](https://github.com/dell-oss/Doradus/wiki/Home) | [Doradus OLAP Databases](https://github.com/dell-oss/Doradus/wiki/Doradus-OLAP-Databases) | [OLAP Database Overview](https://github.com/dell-oss/Doradus/wiki/OLAP-Database-Overview)
 <br><br><br>
 To illustrate features, a sample OLAP application called `Email` is used. The `Email` application schema is depicted below:
 
