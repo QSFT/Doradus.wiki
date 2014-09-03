@@ -70,7 +70,7 @@ john-smith
 
 The characters `?` and `\*` are single- and multi-character wildcards: `?` matches any single character and `\*` matches any sequence of characters.
 
-See the discussion on **Contains Clauses** for more details about using terms in searches.
+See the discussion on [Text _Contains_ Clauses](https://github.com/dell-oss/Doradus/wiki/Text-Contains-Clauses) for more details about using terms in searches.
 
 ### Strings
 
@@ -78,7 +78,7 @@ Some clauses compare to a full text string instead of a term. When the text stri
 
 `Name=Smith`
 
-The value `Smith` is a string because "=" follows the field name; if the field name was followed by ":", Smith would be treated as a term. See **Equality Clauses** described later.
+The value `Smith` is a string because "=" follows the field name; if the field name was followed by ":", Smith would be treated as a term. See [Equality Clauses](https://github.com/dell-oss/Doradus/wiki/Equality-Clauses) described later.
 
 When the string consists of multiple terms or contains characters not allowed in terms, the string must be enclosed in single or double quotes. Example:
 
