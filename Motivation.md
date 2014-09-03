@@ -1,1 +1,3 @@
+[Home](https://github.com/dell-oss/Doradus/wiki/Home) | [Doradus OLAP Databases](https://github.com/dell-oss/Doradus/wiki/Doradus-OLAP-Databases) | [OLAP Database Overview](https://github.com/dell-oss/Doradus/wiki/OLAP-Data-Model)
+<br><br><br>
 Doradus began as a REST API with Lucene-like searching on top of Cassandra. As a result, its _scalar_ data model is similar to Lucene's: named data fields are typed as text, numbers, timestamps, etc. But as Doradus evolved, we wanted a strong linking feature, so we added bi-directional relationships via _links_. We also wanted to leverage the best of the NoSQL world: horizontal scalability, idempotent updates, etc. The result is a unique blend of features from Lucene, graph databases, and NoSQL databases.
