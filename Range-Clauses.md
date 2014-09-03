@@ -1,3 +1,5 @@
+[Home](https://github.com/dell-oss/Doradus/wiki/Home) | [Doradus OLAP Databases](https://github.com/dell-oss/Doradus/wiki/Doradus-OLAP-Databases) | [Doradus Query Language (DQL)](https://github.com/dell-oss/Doradus/wiki/Doradus-Query-Language)
+<br><br><br>
 Range clauses can be used to select a scalar field whose value falls within a specific range. (Range clauses are not allowed on link fields or the `\_ID` field.) The math operators `=`, `<`, `<=`, and `>=` are allowed for numeric fields:
 
 ```
