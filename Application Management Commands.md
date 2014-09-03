@@ -1,5 +1,3 @@
-## Application Management Commands
-
 REST commands that create, modify, and list applications are sent to the `_applications` resource. Application management REST commands supported by Doradus OLAP are described in this section.
 
 ### Create Application
