@@ -1,3 +1,5 @@
+[Home](https://github.com/dell-oss/Doradus/wiki/Home) | [Doradus OLAP Databases](https://github.com/dell-oss/Doradus/wiki/Doradus-OLAP-Databases) | [Doradus Query Language (DQL)](https://github.com/dell-oss/Doradus/wiki/Doradus-Query-Language)
+<br><br><br>
 The transitive function causes a _reflexive_ link to be traversed recursively, creating a set of objects for evaluation. Consider this clause:
 
 `DirectReports.Name = Fred`
