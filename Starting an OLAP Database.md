@@ -1,5 +1,3 @@
-## Starting an OLAP Database
-
 The Doradus server is configured as an OLAP database when the following option is used in the doradus.yaml file:
 
 	storage_services:
