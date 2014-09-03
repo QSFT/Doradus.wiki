@@ -23,7 +23,7 @@
    * [Query Perspective](https://github.com/dell-oss/Doradus/wiki/Query-Perspective)
    * [Clauses](https://github.com/dell-oss/Doradus/wiki/Clauses)
    * [Clause Negation: NOT](https://github.com/dell-oss/Doradus/wiki/Clause-Negation-NOT)
-   * [Table](https://github.com/dell-oss/Doradus/wiki/Table)
+   * [Clause Connectors: AND, OR, and Parentheses](https://github.com/dell-oss/Doradus/wiki/Clause-Connectors)
    * [Objects](https://github.com/dell-oss/Doradus/wiki/Objects)
    * [Object IDs](https://github.com/dell-oss/Doradus/wiki/Objects-IDs)
    * [Fields](https://github.com/dell-oss/Doradus/wiki/Fields)
