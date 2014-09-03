@@ -31,7 +31,7 @@ where `{application}` is the application name, `{table}` is the perspective tabl
 		f=TOP(3,Sender.Person.Department)
 		f=BATCH(Size,1000,10000,100000),TOP(5,ExternalRecipients.MessageAddress.Domain.Name)
 
-* **`pair=pair list`**: Defines two fields that are used to compute special *dual role* queries. See the section **Pair Parameter** for a description. Example:
+* **`pair=pair list`**: Defines two fields that are used to compute special *dual role* queries. See the section [Pair Parameter](https://github.com/dell-oss/Doradus/wiki/Pair-Parameter) for a description. Example:
 
 		pair=Sender,InternalRecipients
 
