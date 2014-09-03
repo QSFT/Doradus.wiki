@@ -1,5 +1,3 @@
-## Pair Parameter
-
 The *pair* parameter supports a special kind of aggregate query called a *dual role* query. To illustrate when it is needed, let’s first look at a dual role *object* query, which doesn’t require the "pair" functionality.
 
 Assume we divide the participants of a Message object into *senders* and *internal recipients*. Suppose we want to find all messages where either:
