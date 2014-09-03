@@ -1,5 +1,3 @@
-## Shard Aging
-
 When at least one shard is assigned an expiration date, Doradus OLAP automatically creates a background `data-aging` task that checks for and deletes expired segments once per day. Optionally, the schedule of an application's `data-aging` task can be explicitly controlled in the schema. This is done in the `schedules` section of the schema, as in the following XML example:
 
 ```
