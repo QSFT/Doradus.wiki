@@ -1,5 +1,7 @@
-[Home](https://github.com/dell-oss/Doradus/wiki/Home) | [Doradus OLAP Databases](https://github.com/dell-oss/Doradus/wiki/Doradus-OLAP-Databases) | [OLAP Data Model](https://github.com/dell-oss/Doradus/wiki/OLAP-Data-Model)
-<br><br><br>
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Objects) | [Next](https://github.com/dell-oss/Doradus/wiki/Fields)
+<br>
+[OLAP Data Model](https://github.com/dell-oss/Doradus/wiki/OLAP-Data-Model): Object IDs
+<hr />
 Every object has a unique, immutable ID, stored in a system-defined field called `\_ID`. Object IDs behave as follows:
 
 - IDs are variable length. Objects in the same table can have different ID lengths as long as every value is unique.
