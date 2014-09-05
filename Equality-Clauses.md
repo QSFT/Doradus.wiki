@@ -1,6 +1,6 @@
-[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Literals) | [Next](https://github.com/dell-oss/Doradus/wiki/IS-NULL-Clause)
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Range-Clauses) | [Next](https://github.com/dell-oss/Doradus/wiki/IN-Clause)
 <br>
-[Doradus Query Language](https://github.com/dell-oss/Doradus/wiki/Doradus-Query-Language): Null Values
+[Doradus Query Language](https://github.com/dell-oss/Doradus/wiki/Doradus-Query-Language): Equality Clauses
 <hr />
 An equality clause searches a field for a value that matches a literal constant, or, for text fields, a pattern. The equals sign (=) is used to search for an exact field value. The right hand side must be a literal value. Example:
 
