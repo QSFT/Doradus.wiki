@@ -1,5 +1,7 @@
-[Home](https://github.com/dell-oss/Doradus/wiki/Home) | [Doradus OLAP Databases](https://github.com/dell-oss/Doradus/wiki/Doradus-OLAP-Databases) | [OLAP Data Model](https://github.com/dell-oss/Doradus/wiki/OLAP-Data-Model)
-<br><br><br>
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Cross-shard-Relationships:-Xlinks) | [Next](https://github.com/dell-oss/Doradus/wiki/Doradus-Query-Language)
+<br>
+[OLAP Data Model](https://github.com/dell-oss/Doradus/wiki/OLAP-Data-Model): Shard Aging
+<hr />
 When at least one shard is assigned an expiration date, Doradus OLAP automatically creates a background `data-aging` task that checks for and deletes expired segments once per day. Optionally, the schedule of an application's `data-aging` task can be explicitly controlled in the schema. This is done in the `schedules` section of the schema, as in the following XML example:
 
 ```
