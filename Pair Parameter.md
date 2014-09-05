@@ -1,5 +1,7 @@
-[Home](https://github.com/dell-oss/Doradus/wiki/Home) | [Doradus OLAP Databases](https://github.com/dell-oss/Doradus/wiki/Doradus-OLAP-Databases) | [OLAP Aggregate Queries](https://github.com/dell-oss/Doradus/wiki/OLAP-Aggregate-Queries)
-<br><br><br>
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Multi-metric-Aggregate-Queries) | [Next](https://github.com/dell-oss/Doradus/wiki/OLAP-REST-Commands)
+<br>
+[OLAP Aggregate Queries](https://github.com/dell-oss/Doradus/wiki/OLAP-Aggregate-Queries): Pair Parameter
+<hr />
 The *pair* parameter supports a special kind of aggregate query called a *dual role* query. To illustrate when it is needed, let’s first look at a dual role *object* query, which doesn’t require the "pair" functionality.
 
 Assume we divide the participants of a Message object into *senders* and *internal recipients*. Suppose we want to find all messages where either:
