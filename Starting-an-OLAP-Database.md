@@ -1,4 +1,4 @@
-[Home](https://github.com/dell-oss/Doradus/wiki/Home) | [Previous](https://github.com/dell-oss/Doradus/wiki/Doradus-OLAP-Databases) | [Next](https://github.com/dell-oss/Doradus/wiki/OLAP-Overview)
+[Home](https://github.com/dell-oss/Doradus/wiki/Home) | [Previous](https://github.com/dell-oss/Doradus/wiki/OLAP-Database-Overview) | [Next](https://github.com/dell-oss/Doradus/wiki/OLAP-Overview)
 <br>
 [OLAP Database Overview](https://github.com/dell-oss/Doradus/wiki/OLAP-Database-Overview): Starting an OLAP Database
   <hr />
