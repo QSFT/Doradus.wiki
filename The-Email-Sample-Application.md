@@ -1,5 +1,7 @@
-[Home](https://github.com/dell-oss/Doradus/wiki/Home) | [Doradus OLAP Databases](https://github.com/dell-oss/Doradus/wiki/Doradus-OLAP-Databases) | [OLAP Database Overview](https://github.com/dell-oss/Doradus/wiki/OLAP-Database-Overview)
-<br><br><br>
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/When-OLAP-Works-Best) | [Next](https://github.com/dell-oss/Doradus/wiki/OLAP-Data-Model)
+<br>
+[OLAP Database Overview](https://github.com/dell-oss/Doradus/wiki/OLAP-Database-Overview): The Email Sample Application
+  <hr />
 To illustrate features, a sample OLAP application called `Email` is used. The `Email` application schema is depicted below:
 
 ![](https://raw.githubusercontent.com/wiki/dell-oss/Doradus/images/EmailDBSchema.png)
@@ -193,4 +195,3 @@ Some highlights of this schema:
 * The `Message` table defines an alias called `$SalesEmails`, which is assigned the expression `Sender.Person.WHERE(Department:Sales). $SalesEmails` is dynamically expanded when used in DQL queries.
 
 * The application defines a `data-aging` task, assigning its schedule the cron expression "`0 3 * * *`", which means "every day at 03:00".
-
