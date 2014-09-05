@@ -19,7 +19,6 @@
    * [Cross-shard Relationships: Xlinks](https://github.com/dell-oss/Doradus/wiki/Cross-shard-Relationships:-Xlinks)
    * [Shard Aging](https://github.com/dell-oss/Doradus/wiki/Shard-Aging)
 * [Doradus Query Language (DQL)](https://github.com/dell-oss/Doradus/wiki/Doradus-Query-Language)
-
    * [Query Perspective](https://github.com/dell-oss/Doradus/wiki/Query-Perspective)
    * [Clauses](https://github.com/dell-oss/Doradus/wiki/Clauses)
    * [Clause Negation: NOT](https://github.com/dell-oss/Doradus/wiki/Clause-Negation-NOT)
@@ -37,5 +36,8 @@
    * [Transitive Function](https://github.com/dell-oss/Doradus/wiki/Transitive-Function)
    * [Count (`<link path>`)](https://github.com/dell-oss/Doradus/wiki/Count-(link-path))
 * [OLAP Object Queries](https://github.com/dell-oss/Doradus/wiki/OLAP-Object-Queries)
+   * [Query Parameters Overview](https://github.com/dell-oss/Doradus/wiki/Query-Parameters-Overview)
+   * [Fields Parameter](https://github.com/dell-oss/Doradus/wiki/Fields-Parameter)
+   * [Query Results](https://github.com/dell-oss/Doradus/wiki/Query-Results)
 * [OLAP Aggregate Queries](https://github.com/dell-oss/Doradus/wiki/OLAP-Aggregate-Queries)
 * [OLAP REST Commands](https://github.com/dell-oss/Doradus/wiki/OLAP-REST-Commands)
