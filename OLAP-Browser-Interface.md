@@ -1,6 +1,6 @@
-[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/OLAP-REST-Commands) | [Next](https://github.com/dell-oss/Doradus/wiki/OLAP-REST-Command-Summary)
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Task-Management-Commands) | Next
 <br>
-[OLAP REST Commands](https://github.com/dell-oss/Doradus/wiki/OLAP-REST-Commands): REST API Overview
+[OLAP REST Commands](https://github.com/dell-oss/Doradus/wiki/OLAP-REST-Commands): OLAP Browser Interface
 <hr />
 Primarily for testing and debugging, OLAP supports a data browsing URI which is intended to be used via a browser:
 
