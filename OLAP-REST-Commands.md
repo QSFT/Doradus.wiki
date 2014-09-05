@@ -10,7 +10,6 @@ This section describes the REST commands supported by a Doradus OLAP database.
    * [Object Update Commands](https://github.com/dell-oss/Doradus/wiki/Object-Update-Commands)
    * [Shard Management Commands](https://github.com/dell-oss/Doradus/wiki/Shard-Management-Commands)
    * [Object Query Commands](https://github.com/dell-oss/Doradus/wiki/Object-Query-Commands)
-   * [Object Update Commands](https://github.com/dell-oss/Doradus/wiki/Object-Update-Commands)
    * [Aggregate Query Commands](https://github.com/dell-oss/Doradus/wiki/Aggregate-Query-Commands)
    * [Find Duplicates Command](https://github.com/dell-oss/Doradus/wiki/Find-Duplicates-Command)
    * [Task Management Commands](https://github.com/dell-oss/Doradus/wiki/Task-Management-Commands)
