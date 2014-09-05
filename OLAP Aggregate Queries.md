@@ -1,5 +1,7 @@
-[Home](https://github.com/dell-oss/Doradus/wiki/Home) | [Doradus OLAP Databases](https://github.com/dell-oss/Doradus/wiki/Doradus-OLAP-Databases)
-<br><br><br>
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Query-Results) | [Next](https://github.com/dell-oss/Doradus/wiki/Aggregate-Parameters-Overview)
+<br>
+[Doradus OLAP Databases](https://github.com/dell-oss/Doradus/wiki/Doradus%20OLAP%20Databases): OLAP Aggregate Queries
+<hr />
 Aggregate queries perform metric calculations across objects selected from the perspective table. Compared to an object query, which returns fields for selected objects, an aggregate query only returns the metric calculations. This section describes aggregate query parameters, commands, and result formats for various grouping options.
 
    * [Aggregate Parameters Overview](https://github.com/dell-oss/Doradus/wiki/Aggregate-Parameters-Overview)
