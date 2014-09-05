@@ -1,5 +1,7 @@
-[Home](https://github.com/dell-oss/Doradus/wiki/Home) | [Doradus OLAP Databases](https://github.com/dell-oss/Doradus/wiki/Doradus-OLAP-Databases)
-<br><br><br>
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Pair-Parameter) | [Next](https://github.com/dell-oss/Doradus/wiki/REST-API-Overview)
+<br>
+[Doradus OLAP Databases](https://github.com/dell-oss/Doradus/wiki/Doradus%20OLAP%20Databases): OLAP REST Commands
+<hr />
 This section describes the REST commands supported by a Doradus OLAP database.
 
    * [REST API Overview](https://github.com/dell-oss/Doradus/wiki/REST-API-Overview)
