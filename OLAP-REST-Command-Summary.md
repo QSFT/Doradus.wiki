@@ -1,6 +1,6 @@
-[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/OLAP-REST-Commands) | [Next](https://github.com/dell-oss/Doradus/wiki/OLAP-REST-Command-Summary)
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/REST-API-Overview) | [Next](https://github.com/dell-oss/Doradus/wiki/Application-Management-Commands)
 <br>
-[OLAP REST Commands](https://github.com/dell-oss/Doradus/wiki/OLAP-REST-Commands): REST API Overview
+[OLAP REST Commands](https://github.com/dell-oss/Doradus/wiki/OLAP-REST-Commands): OLAP REST Command Summary
 <hr />
 The REST API commands supported by Doradus OLAP are summarized below:
 
