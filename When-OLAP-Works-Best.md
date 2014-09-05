@@ -1,5 +1,7 @@
-[Home](https://github.com/dell-oss/Doradus/wiki/Home) | [Doradus OLAP Databases](https://github.com/dell-oss/Doradus/wiki/Doradus-OLAP-Databases) | [OLAP Database Overview](https://github.com/dell-oss/Doradus/wiki/OLAP-Database-Overview)
-<br><br><br>
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/OLAP-Overview) | [Next](https://github.com/dell-oss/Doradus/wiki/The-Email-Sample-Application)
+<br>
+[OLAP Database Overview](https://github.com/dell-oss/Doradus/wiki/OLAP-Database-Overview): When OLAP Works Best
+  <hr />
 Doradus OLAP works best for applications that fit the following criteria:
 
 * **Partitionable data**: For smaller databases (a few million objects), all data may fit in a single shard. Otherwise, an application will need some criteria on which to divide data into *shards*. Time-based data (events, log entries, transactions, etc.) is the easiest to partition: for example, each shard holds data from the same hour or day. But other criteria for partitioning will also work.
