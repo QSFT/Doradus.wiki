@@ -1,6 +1,6 @@
-[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/OLAP-REST-Commands) | [Next](https://github.com/dell-oss/Doradus/wiki/OLAP-REST-Command-Summary)
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Object-Update-Commands) | [Next](https://github.com/dell-oss/Doradus/wiki/Object-Query-Commands)
 <br>
-[OLAP REST Commands](https://github.com/dell-oss/Doradus/wiki/OLAP-REST-Commands): REST API Overview
+[OLAP REST Commands](https://github.com/dell-oss/Doradus/wiki/OLAP-REST-Commands): Shard Management Commands
 <hr />
 Doradus OLAP provides the following commands to list, merge, and delete shards.
 
