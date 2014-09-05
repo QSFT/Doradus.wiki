@@ -1,6 +1,6 @@
-[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Literals) | [Next](https://github.com/dell-oss/Doradus/wiki/IS-NULL-Clause)
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Timestamp-Clauses) | [Next](https://github.com/dell-oss/Doradus/wiki/Quantifier-Functions)
 <br>
-[Doradus Query Language](https://github.com/dell-oss/Doradus/wiki/Doradus-Query-Language): Null Values
+[Doradus Query Language](https://github.com/dell-oss/Doradus/wiki/Doradus-Query-Language): Link Clauses
 <hr />
 Link fields can be compared for a single value using an object ID as the value. Example:
 
