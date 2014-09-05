@@ -1,6 +1,6 @@
-[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Literals) | [Next](https://github.com/dell-oss/Doradus/wiki/IS-NULL-Clause)
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Transitive-Function) | [Next](https://github.com/dell-oss/Doradus/wiki/OLAP-Object-Queries)
 <br>
-[Doradus Query Language](https://github.com/dell-oss/Doradus/wiki/Doradus-Query-Language): Null Values
+[Doradus Query Language](https://github.com/dell-oss/Doradus/wiki/Doradus-Query-Language): Count (link path)
 <hr />
 The `COUNT` function can be used on a link field or a field path ending with a link. It produces a count of the link values relative to each perspective object; the count can then be used in a comparison clause. For example:
 
