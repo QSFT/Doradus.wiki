@@ -1,6 +1,6 @@
-[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Literals) | [Next](https://github.com/dell-oss/Doradus/wiki/IS-NULL-Clause)
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Link-Clauses) | [Next](https://github.com/dell-oss/Doradus/wiki/Transitive-Function)
 <br>
-[Doradus Query Language](https://github.com/dell-oss/Doradus/wiki/Doradus-Query-Language): Null Values
+[Doradus Query Language](https://github.com/dell-oss/Doradus/wiki/Doradus-Query-Language): Quantifier Functions
 <hr />
 A quantifier clause tests a set of values that are related to a particular perspective object. For the clause to be true, the values in the set must satisfy the clause's condition _quantitatively_, that is, in the right quantity.
 
