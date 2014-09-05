@@ -1,5 +1,7 @@
-[Home](https://github.com/dell-oss/Doradus/wiki/Home) | [Doradus OLAP Databases](https://github.com/dell-oss/Doradus/wiki/Doradus-OLAP-Databases) | [OLAP REST Commands](https://github.com/dell-oss/Doradus/wiki/OLAP-REST-Commands)
-<br><br><br>
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/OLAP-REST-Commands) | [Next](https://github.com/dell-oss/Doradus/wiki/OLAP-REST-Command-Summary)
+<br>
+[OLAP REST Commands](https://github.com/dell-oss/Doradus/wiki/OLAP-REST-Commands): REST API Overview
+<hr />
 Doradus OLAP supports two commands for submitting aggregate queries. Details of aggregate query parameters and the output formats returned by queries are described in the section [OLAP Aggregate Queries](https://github.com/dell-oss/Doradus/wiki/OLAP-Aggregate-Queries).
 
 ### Aggregate Query via URI
