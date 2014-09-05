@@ -1,5 +1,7 @@
-[Home](https://github.com/dell-oss/Doradus/wiki/Home) | [Doradus OLAP Databases](https://github.com/dell-oss/Doradus/wiki/Doradus-OLAP-Databases) | [OLAP Aggregate Queries](https://github.com/dell-oss/Doradus/wiki/OLAP-Aggregate-Queries)
-<br><br><br>
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Aggregate-Parameters-Overview) | [Next](https://github.com/dell-oss/Doradus/wiki/Grouping-Parameter)
+<br>
+[OLAP Aggregate Queries](https://github.com/dell-oss/Doradus/wiki/OLAP-Aggregate-Queries): Metric Parameter Overview
+<hr />
 The aggregate query metric parameter has multiple formats, as described below.
 
 ### Metric Functions
