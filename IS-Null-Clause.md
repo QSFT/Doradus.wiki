@@ -1,6 +1,6 @@
-[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Literals) | [Next](https://github.com/dell-oss/Doradus/wiki/IS-NULL-Clause)
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Null-Values) | [Next](https://github.com/dell-oss/Doradus/wiki/Text-Contains-Clauses)
 <br>
-[Doradus Query Language](https://github.com/dell-oss/Doradus/wiki/Doradus-Query-Language): Null Values
+[Doradus Query Language](https://github.com/dell-oss/Doradus/wiki/Doradus-Query-Language): IS Null Clause
 <hr />
 A scalar or link field can be tested for nullity by using the clause _`field_ IS NULL_`_. Examples:
 
