@@ -1,5 +1,7 @@
-[Home](https://github.com/dell-oss/Doradus/wiki/Home) | [Doradus OLAP Databases](https://github.com/dell-oss/Doradus/wiki/Doradus-OLAP-Databases) | [OLAP Database Overview](https://github.com/dell-oss/Doradus/wiki/OLAP-Database-Overview)
-<br><br><br>
+[Home](https://github.com/dell-oss/Doradus/wiki/Home) | [Previous](https://github.com/dell-oss/Doradus/wiki/Doradus-OLAP-Databases) | [Next](https://github.com/dell-oss/Doradus/wiki/OLAP-Overview)
+<br>
+[OLAP Database Overview](https://github.com/dell-oss/Doradus/wiki/OLAP-Database-Overview): Starting an OLAP Database
+  <hr />
 The Doradus server is configured as an OLAP database when the following option is used in the doradus.yaml file:
 
 	storage_services:
