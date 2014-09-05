@@ -1,4 +1,4 @@
-[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Doradus-Query-Languag) | [Next](https://github.com/dell-oss/Doradus/wiki/Clauses)
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Doradus-Query-Language) | [Next](https://github.com/dell-oss/Doradus/wiki/Clauses)
 <br>
 [Doradus Query Language](https://github.com/dell-oss/Doradus/wiki/Doradus-Query-Language): Query Perspective
 <hr />
