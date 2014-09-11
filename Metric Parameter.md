@@ -6,11 +6,23 @@ The aggregate query metric parameter has multiple formats, as described below.
 
 ### Metric Functions
 
-In it’s basic form, the metric parameter is a comma-separated list of *metric functions*. Each function performs a statistical calculation on a scalar or link field. The general syntax of a metric function is:
+In its basic form, the metric parameter is a comma-separated list of *metric functions*. Each function performs a statistical calculation on a scalar or link field. The general syntax of a metric function is:
 
 *`function(field)`*
 
-Where *function* is a metric function name and *field* defines what the metric function is computed on. The field must be a scalar or link defined in the application’s schema. It can belong to the perspective table, or it can be a path to a field linked to the perspective table (e.g., `DirectReports.Name`). The supported metric functions are summarized below:
+Where *function* is a metric function name and *field* defines what the metric function is computed on. The field must be a scalar or link defined in the application’s schema. It can belong to the perspective table, or it can be a path to a field linked to the perspective table (e.g., `DirectReports.Name`).
+
+If the metric function parameter is a field path with a reflexive link, the transitive operator can be used. Example:
+
+*`COUNT=(DirectReports^)`*
+
+This function counts all `DirectReports` link values for each perspective object (i.e., all employees in the org chart reporting to each person). Scalar fields of transitively-linked objects can also be used as the metric function’s parameter. For example:
+
+*`MAX(Manager^.FirstName)`*
+
+This function finds the maximum `FirstName` (highest, alphabetically) of all managers “up” the org chart for each perspective object. For more information on the transitive operator, see the section [Transitive Function](https://github.com/dell-oss/Doradus/wiki/Transitive-Function).
+
+The supported metric functions are summarized below:
 
 * **`COUNT(field)`**: Counts the values for the specified *field*. If the field is multi-valued with respect to the perspective object, all values are counted for each selected object. For example, `COUNT(Tags)` tallies all `Tags` values of all objects. The COUNT function also allows the special value "`*`", which counts the selected objects in the perspective table regardless of any fields. That is, `COUNT(*)` counts objects instead of values.
 
