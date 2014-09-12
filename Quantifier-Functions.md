@@ -42,7 +42,7 @@ ALL(Tags) : (Priority, Internal)
 NONE(Tags) = "Do Not Forward"  
 ```
 
-In the first example, the `ANY` quantifier acts the same as if no explicit quantifier was given. That is, an object is selected if _at least one _`Tags` value is `Confidential`. In the second example, _all_ of an object's `Tags` values must have one of the terms in the set {`Priority`, `Internal`} in order to be selected. In the last example, _none_ of the object's`Tags` can equal the value `"Do Not Forward"` (case-insensitive). The `NONE` quantifier is true if the quantified field is null.
+In the first example, the `ANY` quantifier acts the same as if no explicit quantifier was given. That is, an object is selected if _at least one_ `Tags` value is `Confidential`. In the second example, _all_ of an object's `Tags` values must have one of the terms in the set {`Priority`, `Internal`} in order to be selected. In the last example, _none_ of the object's`Tags` can equal the value `"Do Not Forward"` (case-insensitive). The `NONE` quantifier is true if the quantified field is null.
 
 ### Quantifiers on SV Scalar Fields
 
