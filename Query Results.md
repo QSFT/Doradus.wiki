@@ -24,7 +24,7 @@ In JSON:
 
 This object query requests all scalar fields of Person objects whose LastName is Garn in shard 2014-06-18:
 
-	GET /Email/Person/\_query?q=LastName:Garn&f=\*&shards=2014-06-18
+	GET /Email/Person/_query?q=LastName:Garn&f=*&shards=2014-06-18
 
 In XML, the result looks like this:
 
@@ -92,7 +92,7 @@ In JSON:
 	}}
 
 
-The `\_ID` field of each object is always included. SV scalar fields are returned only if they have values. If a group contains any leaf fields with values, they are returned at the outer (`doc`) level: the group field is not included.
+The `_ID` field of each object is always included. SV scalar fields are returned only if they have values. If a group contains any leaf fields with values, they are returned at the outer (`doc`) level: the group field is not included.
 
 When timestamp fields are returned, the fractional component of a value is suppressed when it is zero. For example:
 
@@ -106,7 +106,7 @@ This value means that the seconds component is a whole value (51). If a seconds 
 
 The following object query requests the MV scalar field `Tags`:
 
-GET /Email/Message/\_query?q=\*&f=Tags&shards=2014-06-18
+GET /Email/Message/_query?q=*&f=Tags&shards=2014-06-18
 
 A typical result is shown below:
 
@@ -157,9 +157,9 @@ As shown, all values of the Tags field are returned, and an element is included 
 
 ### Link Fields
 
-When a query has no **fields** parameter or explicitly requests "\*", only scalar fields of perspective objects are returned. When the fields parameter includes a link field, by default only the \_ID field of each linked object is returned. If a link field is requested that has no values, an empty list is returned. For example, consider this object query:
+When a query has no **fields** parameter or explicitly requests "*", only scalar fields of perspective objects are returned. When the fields parameter includes a link field, by default only the _ID field of each linked object is returned. If a link field is requested that has no values, an empty list is returned. For example, consider this object query:
 
-`GET /Email/Person/\_query?q=LastName=Powell&f=Manager,DirectReports&shards=2014-06-18`
+`GET /Email/Person/_query?q=LastName=Powell&f=Manager,DirectReports&shards=2014-06-18`
 
 This query searches for people whose LastName is Powell and requests the Manager and DirectReports links. An example result in XML:
 
@@ -197,24 +197,24 @@ In JSON:
 	{"results": {  
 		"docs": [  
 			{"doc": {  
-				"\_ID": "gfNqhYF7LgBAtKTdIx3BKw==",  
+				"_ID": "gfNqhYF7LgBAtKTdIx3BKw==",  
 				"DirectReports": [  
 					{"doc": {  
-						"\_ID": "mKjYJmmLPoTVxJu2xdFmUg=="  
+						"_ID": "mKjYJmmLPoTVxJu2xdFmUg=="  
 					}}  
 				],  
 				"Manager": [  
 					{"doc": {  
-						"\_ID": "nLOCpa7aH/Y3zDrnMqG6Fw=="  
+						"_ID": "nLOCpa7aH/Y3zDrnMqG6Fw=="  
 					}}  
 				]  
 			}},  
 			{"doc": {  
-				"\_ID": "sHUm0PEKu3gQDDNIHHWv1g==",  
+				"_ID": "sHUm0PEKu3gQDDNIHHWv1g==",  
 				"DirectReports": [],  
 				"Manager": [  
 					{"doc": {  
-						"\_ID": "tkSQlrRqaeHsGvRU65g9HQ=="  
+						"_ID": "tkSQlrRqaeHsGvRU65g9HQ=="  
 					}}  
 				]  
 			}}  
@@ -222,4 +222,4 @@ In JSON:
 	}}  
 
 
-As shown, requested link fields are returned even if they have no values. By default, only the \_ID values of linked objects are included.
+As shown, requested link fields are returned even if they have no values. By default, only the _ID values of linked objects are included.
