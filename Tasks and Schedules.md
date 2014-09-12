@@ -25,4 +25,4 @@ In JSON, the schedules group is declared as an array:
 
 ```
 
-This example defines a `data-aging` task to execute with the cron expression "`0 3 \* \* \*`", which means "once per day at 03:00".
+This example defines a `data-aging` task to execute with the cron expression "`0 3 * * *`", which means "once per day at 03:00".
