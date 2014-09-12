@@ -2,7 +2,7 @@
 <br>
 [OLAP Data Model](https://github.com/dell-oss/Doradus/wiki/OLAP-Data-Model): Fields
 <hr />
-All fields other than `\_ID` are user-defined. Every field has a _type_, which determines the type of values it holds. Field types fall into three categories: _scalar_, _link_, and _group_.
+All fields other than `_ID` are user-defined. Every field has a _type_, which determines the type of values it holds. Field types fall into three categories: _scalar_, _link_, and _group_.
 
 ### Scalar Fields
 
