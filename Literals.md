@@ -49,30 +49,30 @@ In search clauses, multiple terms can be used, and each term can contain wildcar
 John
 Fo\*
 a?c
-Event\_413  
+Event_413  
 ```
 
 Note that terms are not quoted. A term is a sequence of characters consisting of letters, digits, or any of these characters:
 
 ```  
 ? (question mark)
-\* (asterisk)
-\_ (underscore)
+* (asterisk)
+_ (underscore)
 @ (at symbol)
 # (hash or pound)
 - (dash or minus)  
 ```
 
-In a term, the characters `\_`, `@`, `#`, and `-` are treated as term _separators_, creating multiple terms that are part of the same literal. For example, the following literals all define two terms, `john` and `smith` – the separator character is not part of either term:
+In a term, the characters `_`, `@`, `#`, and `-` are treated as term _separators_, creating multiple terms that are part of the same literal. For example, the following literals all define two terms, `john` and `smith` – the separator character is not part of either term:
 
 ```  
-john\_smith
+john_smith
 john@smith
 john#smith
 john-smith  
 ```
 
-The characters `?` and `\*` are single- and multi-character wildcards: `?` matches any single character and `\*` matches any sequence of characters.
+The characters `?` and `*` are single- and multi-character wildcards: `?` matches any single character and `*` matches any sequence of characters.
 
 See the discussion on [Text _Contains_ Clauses](https://github.com/dell-oss/Doradus/wiki/Text-Contains-Clauses) for more details about using terms in searches.
 
@@ -91,11 +91,11 @@ When the string consists of multiple terms or contains characters not allowed in
 Note that to Doradus, object IDs are also strings. Therefore, when used in DQL queries, object ID literals may be provided as a single unquoted term or as a quoted string. Examples:
 
 ```  
-\_ID=ISBN1234
+_ID=ISBN1234
 Sender='cihSptpZrCM6oXaVQH6dwA=='  
 ```
 
-In a string, the characters `?` and `\*` are treated as wildcards as they are in terms. If a string needs a `?` or `\*` that must be used literally, they must be escaped. Escaping can also be used for non-printable or other characters. Doradus uses the backslash for escaping, and there are two escape formats:
+In a string, the characters `?` and `*` are treated as wildcards as they are in terms. If a string needs a `?` or `*` that must be used literally, they must be escaped. Escaping can also be used for non-printable or other characters. Doradus uses the backslash for escaping, and there are two escape formats:
 
 - `\x`: Where `x` can be one of these characters: `t` (tab character), `b` (backspace), `n` (newline or LF), `r` (carriage return), `f` (form feed), `'` (single quote), `"` (double quote), or `\` (backslash).
 - `\uNNNN`: This escape sequence can be used for any Unicode character. `NNNN` must consist of four hex characters 0-F.
