@@ -2,7 +2,7 @@
 <br>
 [Doradus Query Language](https://github.com/dell-oss/Doradus/wiki/Doradus-Query-Language): Range Clauses
 <hr />
-Range clauses can be used to select a scalar field whose value falls within a specific range. (Range clauses are not allowed on link fields or the `\_ID` field.) The math operators `=`, `<`, `<=`, and `>=` are allowed for numeric fields:
+Range clauses can be used to select a scalar field whose value falls within a specific range. (Range clauses are not allowed on link fields or the `_ID` field.) The math operators `=`, `<`, `<=`, and `>=` are allowed for numeric fields:
 
 ```
 Size > 10000
