@@ -6,7 +6,7 @@ A field can be tested for membership in a set of values using the IN clause. Exa
 
 ```
 Size IN (512,1024,2048,4096,8192,16384,32768,65536)
-LastName IN (Jones, Smi\*, Vledick)
+LastName IN (Jones, Smi*, Vledick)
 Manager IN (shf637, dhs729, fjj901)
 _ID IN (sjh373,whs873,shc729)
 ```
