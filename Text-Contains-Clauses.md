@@ -22,7 +22,7 @@ Be sure to enclose multi-term clauses in parentheses! The following query looks 
 
 But, this sequence is actually interpreted as two clauses that are AND-ed together:
 
-`Name:John AND \*:Smith`
+`Name:John AND *:Smith`
 
 Matching objects must have `John` in the `Name` field and `Smith` in any field. In OLAP applications, this query isn't allowed because the second "all fields" clause type is not supported.
 
