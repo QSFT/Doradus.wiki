@@ -19,7 +19,7 @@ Below is an example alias declaration:
 
 Here, the alias named `$SalesEmails` is assigned the expression `Sender.Person.WHERE(Department:sales)`. If the following object query is submitted:
 
-`GET /Email/Message/\_query?q=$SalesEmails.LastName:powell&range=0`
+`GET /Email/Message/_query?q=$SalesEmails.LastName:powell&range=0`
 
 The alias name `$Sender` it replaced with its expression text, which causes the query to be parsed as:
 
