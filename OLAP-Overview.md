@@ -13,7 +13,7 @@ Doradus OLAP supports complex analytical queries but employs unique storage and 
 
 
 
-- **Doradus Query Language**: DQL is used for *object queries*, which retrieve specific objects and their values, and for *aggregate queries*, which perform statistical computations across large object sets. DQL features include *full text* *searching*, *path expressions*, *quantifiers*, *transitive *relationship searches, *multi-level grouping*, and other advanced search features.
+- **Doradus Query Language**: DQL is used for *object queries*, which retrieve specific objects and their values, and for *aggregate queries*, which perform statistical computations across large object sets. DQL features include *full text* *searching*, *path expressions*, *quantifiers*, *transitive relationship searches*, *multi*-*level grouping*, and other advanced search features.
 
 
 
