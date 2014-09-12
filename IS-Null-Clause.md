@@ -2,7 +2,7 @@
 <br>
 [Doradus Query Language](https://github.com/dell-oss/Doradus/wiki/Doradus-Query-Language): IS Null Clause
 <hr />
-A scalar or link field can be tested for nullity by using the clause _`field_ IS NULL_`_. Examples:
+A scalar or link field can be tested for nullity by using the clause _`field IS NULL`_. Examples:
 
 ```  
 LastName IS NULL
