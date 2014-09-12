@@ -82,7 +82,7 @@ The `PERIOD` function generates a timestamp value range, computed relative to th
 
 `field = PERIOD([<timezone>]).<range>`
 
-With no parameter, the `PERIOD` function computes a timestamp range relative to a snapshot of the current time in UTC. If a  parameter is provided, the UTC time is adjusted up or down to the specified time zone. The  can be an abbreviation (`PST`) or a name (`America/Los\_Angeles`). The allowable values for a  abbreviation or name are those recognized by the Java function `java.util.TimeZone.getAvailableIDs()`.
+With no parameter, the `PERIOD` function computes a timestamp range relative to a snapshot of the current time in UTC. If a  parameter is provided, the UTC time is adjusted up or down to the specified time zone. The  can be an abbreviation (`PST`) or a name (`America/Los_Angeles`). The allowable values for a  abbreviation or name are those recognized by the Java function `java.util.TimeZone.getAvailableIDs()`.
 
 The  parameter is a mnemonic that chooses how the range is computed relative to the "now" snapshot. There are two types of range mnemonics: `THIS` mnemonics and `LAST` mnemonics. All mnemonics must be uppercase.
 
