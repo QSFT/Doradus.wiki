@@ -80,7 +80,7 @@ Because the `NOW` function computes a timestamp relative to the time the query i
 
 The `PERIOD` function generates a timestamp value range, computed relative to the current time. It is a shortcut for commonly-used range clauses that occur close to (or relative to) the current date/time. A timestamp field can be compared to a `PERIOD` function to see if its value falls within the corresponding range. A timestamp range clause using the `PERIOD` function uses the following form:
 
-_`field = _PERIOD([]).`
+`field = PERIOD([<timezone>]).<range>`
 
 With no parameter, the `PERIOD` function computes a timestamp range relative to a snapshot of the current time in UTC. If a  parameter is provided, the UTC time is adjusted up or down to the specified time zone. The  can be an abbreviation (`PST`) or a name (`America/Los\_Angeles`). The allowable values for a  abbreviation or name are those recognized by the Java function `java.util.TimeZone.getAvailableIDs()`.
 
