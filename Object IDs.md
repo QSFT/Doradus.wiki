@@ -2,7 +2,7 @@
 <br>
 [OLAP Data Model](https://github.com/dell-oss/Doradus/wiki/OLAP-Data-Model): Object IDs
 <hr />
-Every object has a unique, immutable ID, stored in a system-defined field called `\_ID`. Object IDs behave as follows:
+Every object has a unique, immutable ID, stored in a system-defined field called `_ID`. Object IDs behave as follows:
 
 - IDs are variable length. Objects in the same table can have different ID lengths as long as every value is unique.
 - User applications set an object's ID by assigning the `\_ID` field when the object is created. It is the application's responsibility to generate unique ID values. If two objects are added with the same ID, they are *merged* into a single object. That is, one "add" is treated as an "update" of an existing object.
