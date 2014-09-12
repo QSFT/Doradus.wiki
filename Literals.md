@@ -47,7 +47,7 @@ In search clauses, multiple terms can be used, and each term can contain wildcar
 
 ```  
 John
-Fo\*
+Fo*
 a?c
 Event_413  
 ```
