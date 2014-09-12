@@ -106,7 +106,7 @@ This value means that the seconds component is a whole value (51). If a seconds 
 
 The following object query requests the MV scalar field `Tags`:
 
-GET /Email/Message/_query?q=*&f=Tags&shards=2014-06-18
+    GET /Email/Message/_query?q=*&f=Tags&shards=2014-06-18
 
 A typical result is shown below:
 
