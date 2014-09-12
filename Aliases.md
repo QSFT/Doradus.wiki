@@ -23,6 +23,6 @@ Here, the alias named `$SalesEmails` is assigned the expression `Sender.Person.W
 
 The alias name `$Sender` it replaced with its expression text, which causes the query to be parsed as:
 
-`GET /Email/Message/\_query?q=Sender.Person.WHERE(Department:sales).LastName:powell&range=0`
+`GET /Email/Message/_query?q=Sender.Person.WHERE(Department:sales).LastName:powell&range=0`
 
 Because the expression text is expanded and evaluated in the context where it is used, alias declarations are not evaluated at schema definition time. When used in queries, an alias will generate an error if its expansion results in an invalid query.
