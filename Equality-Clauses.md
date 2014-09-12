@@ -10,7 +10,7 @@ This searches the Name field for objects that exactly match the string "John Smi
 
 For text fields, wildcards can be used to define patterns. For example:
 
-`Name="J\* Sm?th"`
+`Name="J* Sm?th"`
 
 This clause matches "`John Smith`", "`Joe Smyth`", etc.
 
@@ -28,11 +28,11 @@ In a timestamp literal, elements can be omitted from right-to-left, but the clau
 
 This clause actually searches for the exact timestamp value `2010-08-05 05:40:00.000`. However, timestamps can be used in range clauses. See also the section **Subfield Clauses** , which describes clauses that search for timestamp subfields.
 
-Link fields and the `\_ID` field can also be used in equal searches by comparing to an object ID. For example:
+Link fields and the `_ID` field can also be used in equal searches by comparing to an object ID. For example:
 
 ```  
 Manager=sqs284
-\_ID='kUNaqNJ2ymmb07jHY9OPOw=='
+_ID='kUNaqNJ2ymmb07jHY9OPOw=='
 ```
 _Not equals_ is written by negating an equality clause with the keyword `NOT`. Example:
 
