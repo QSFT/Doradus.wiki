@@ -22,7 +22,7 @@ Links can also be used in _path expressions_, which are described in the followi
 A clause can search a field of an object that is related to the perspective object by using a _link path_. The general form of a link path is:
 
 
-    *field1.field2...fieldN*
+    field1.field2...fieldN
 
 The field names used in a link path must follow these rules:
 
