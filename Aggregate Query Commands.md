@@ -8,7 +8,7 @@ Doradus OLAP supports two commands for submitting aggregate queries. Details of 
 
 An aggregate query can submit all parameters in the URI of a GET request. The REST command is:
 
-	`GET /{application}/{table}/_aggregate?{params}`
+	GET /{application}/{table}/_aggregate?{params}
 
 where `{application}` is the application name, `{table}` is the perspective table, and `{params}` are URI parameters separated by ampersands (&). The following parameters are supported:
 
