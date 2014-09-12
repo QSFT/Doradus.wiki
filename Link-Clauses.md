@@ -51,7 +51,7 @@ Sometimes we need multiple selection clauses for the objects in a link path, but
 
 ```  
 // Doesn't do what we want
-GET /Email/Message/\_query?q=InternalRecipients.Person.Department='R&D' AND  
+GET /Email/Message/_query?q=InternalRecipients.Person.Department='R&D' AND  
 InternalRecipients.Person.Office='Kanata'&range=0  
 ```
 
@@ -59,7 +59,7 @@ But the problem is that the two InternalRecipients.Person paths are separately q
 
 ```  
 // Still not what we want
-GET /Email/Message/\_query?q=ALL(InternalRecipients.Person).Department='R&D' AND  
+GET /Email/Message/_query?q=ALL(InternalRecipients.Person).Department='R&D' AND  
 ALL(InternalRecipients.Person).Office='Kanata'&range=0  
 ```
 
@@ -70,33 +70,33 @@ What we really need is for the two `InternalRecipient.Person` clauses to be _bou
 The `WHERE` filter can be used for this scenario, as shown below:
 
 ```  
-GET /Email/Message/\_query?q=InternalRecipients.Person.WHERE(Department='R&D' AND Office='Kanata')  
+GET /Email/Message/_query?q=InternalRecipients.Person.WHERE(Department='R&D' AND Office='Kanata')  
 &range=0  
 ```
 
 The `WHERE` function is appended to the portion of the link path for which we need multiple selection clauses, and the clauses are specified as a parameter. The field names referenced in the `WHERE` expression are qualified to the object to the left of the `WHERE` clause. In the example above, `Department` and `Office` are qualified to `Person`, so they must be fields belonging to those objects. Note that implicit quantification takes places in the example above, hence it is identical to the following query:
 
 ```  
-GET /Email/Message/\_query?q=ANY(InternalRecipients.Person).WHERE(Department='R&D' AND Office='Kanata')&range=0  
+GET /Email/Message/_query?q=ANY(InternalRecipients.Person).WHERE(Department='R&D' AND Office='Kanata')&range=0  
 ```
 
 ### Outer WHERE Filter
 
 The `WHERE` filter usually follows a link name to select _related_ objects connected via that link. However, a link path can begin when a `WHERE` filter, in which case it selects _perspective_ objects. For example:
 
-`GET /Email/Person/\_query?q=WHERE(Department:sales)&range=0`
+`GET /Email/Person/_query?q=WHERE(Department:sales)&range=0`
 
 This `WHERE` filter selects perspective objects, in this case `Person`. The query above is identical to the following:
 
-`GET /Email/Person/\_query?q=Department:sales&range=0`
+`GET /Email/Person/_query?q=Department:sales&range=0`
 
 The _scope_ of an outer `WHERE` filter remains at the perspective object. Hence, multiple, outer `WHERE` filters can be chained together as in the following example:
 
-`GET /Email/Person/\_query?q=WHERE(Department:sales).WHERE(Office:aliso)&range=0`
+`GET /Email/Person/_query?q=WHERE(Department:sales).WHERE(Office:aliso)&range=0`
 
 The outer `WHERE` filters are AND-ed together, so the example above is identical to this query:
 
-`GET /Email/Person/\_query?q=Department:salesANDOffice:aliso&range=0`
+`GET /Email/Person/_query?q=Department:salesANDOffice:aliso&range=0`
 
 Outer `WHERE` filters allow aliases to be defined as link paths that can be used in multiple contexts. For example, assume the following alias is defined:
 
@@ -112,9 +112,9 @@ Outer `WHERE` filters allow aliases to be defined as link paths that can be used
 The alias `$SalesPeople` can be used as a selection expression or link filter whenever the expression scope is `Person`. For example, the alias can be used in the following queries:
 
 ```  
-GET /Email/Person/\_query?q=$SalesPeople&range=0
-GET /Email/Person/\_query?q=$SalesPeople.WHERE(Office:aliso)&range=0
-GET /Email/Message/\_query?q=Sender.Person.$SalesPeople&range=0  
+GET /Email/Person/_query?q=$SalesPeople&range=0
+GET /Email/Person/_query?q=$SalesPeople.WHERE(Office:aliso)&range=0
+GET /Email/Message/_query?q=Sender.Person.$SalesPeople&range=0  
 ```
 
 In the first two cases, the aliases expression `WHERE(Department:sales)` filters perspective `Person` objects. In the third case, the expression filters `Person` objects connected to a perspective `Message` object via `Sender.Person`.
