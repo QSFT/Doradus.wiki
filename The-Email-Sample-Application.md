@@ -18,7 +18,7 @@ The tables in the `Email` application are used as follows:
 
 * `Domain`: Stores unique domain names such as "yahoo.com".
 
-In the diagram, relationships are represented by their link name pairs with arrows pointing to each link’s *extent*. For example, `Sender` is a link owned by `Message`, pointing to `Participant`, and `MessageAsSender` is the inverse link of the same relationship. The `Manager` and `DirectReports` links form a *reflexive* relationship within `Person`, representing an org chart.
+In the diagram, relationships are represented by their link name pairs with arrows pointing to each link’s *extent*. For example, `↓Sender` is a link owned by `Message`, pointing to `Participant`, and `MessageAsSender↑` is the inverse link of the same relationship. The `Manager` and `DirectReports` links form a *reflexive* relationship within `Person`, representing an org chart.
 
 `Message` objects are stored in a shard named `YYYY-MM-DD` based on their `SendDate`. The related `Participant`, `Address`, `Person`, and `Domain` objects are stored in the same shard. This means, for example, that `Person` and `Domain` objects are replicated to every shard in which they are referenced.
 
