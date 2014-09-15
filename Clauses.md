@@ -8,7 +8,7 @@ A DQL query is comprised of one or more Boolean expressions called _clauses_. Ea
 Name:Smith  
 FirstName=John  
 SendDate:[2001 TO "2005-06-31"]  
-NOT Name:Jo\*  
+NOT Name:Jo*  
 ALL(InternalRecipients).ANY(MessageAddress).Domain.Name = "dell.com"  
 Manager^(3).LastName:Wright  
 ```
