@@ -49,9 +49,9 @@ In the first example, the `ANY` quantifier acts the same as if no explicit quant
 Explicit quantification is allowed on SV scalars. An SV scalar is treated as a set of zero or one value, otherwise it is treated the same as an MV scalar. Strictly speaking, quantifiers are not needed on SV scalars because simple comparisons produce the same results. For example:
 
 ```  
-ANY(Name) = Fred// same as Name = Fred
-ALL(Name) = Fred// same as Name = Fred
-NONE(Name) = Fred// same as NOT Name = Fred  
+ANY(Name) = Fred     // same as Name = Fred
+ALL(Name) = Fred     // same as Name = Fred
+NONE(Name) = Fred    // same as NOT Name = Fred  
 ```
 
 ### Quantifiers on Link Fields
