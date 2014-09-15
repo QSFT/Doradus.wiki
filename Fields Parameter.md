@@ -72,8 +72,8 @@ In these queries, the maximum objects returned is 10, the number of values retur
 To control the maximum values of both A and B, either of the following syntaxes can be used:
 
 ```  
-.../_query?f=A[5](B[4](C,D))&s=10&q=...// alternative #1  
-.../_query?f=A[5].B[4](C,D)&s=10&q=...// alternative #2  
+.../_query?f=A[5](B[4](C,D))&s=10&q=...    // alternative #1  
+.../_query?f=A[5].B[4](C,D)&s=10&q=...     // alternative #2  
 ```
 
 These two syntax variations are identical, limiting A to 5 values for each perspective object and B to 4 values for each A value. The maximum object limits is still 10, and the field value limits for C and D is unlimited.
@@ -81,9 +81,9 @@ These two syntax variations are identical, limiting A to 5 values for each persp
 To limit the number of values for C and D (but not A or B), we can use any of the following syntax variations:
 
 ```  
-.../_query?f=A(B(C[4],D[3]))&s=10&q=...// alternative #1  
-.../_query?f=A.B(C[4],D[3])&s=10&q=...// alternative #2  
-.../_query?f=A.B.C[4],A.B.D[3]&s=10&q=...// alternative #3  
+.../_query?f=A(B(C[4],D[3]))&s=10&q=...    // alternative #1  
+.../_query?f=A.B(C[4],D[3])&s=10&q=...     // alternative #2  
+.../_query?f=A.B.C[4],A.B.D[3]&s=10&q=...  // alternative #3  
 ```
 
 When a `WHERE`. filter is used (see previous section), a size limit for the same field should be provided after the `WHERE`. clause. The following examples show the same query with alternate syntax variations:
