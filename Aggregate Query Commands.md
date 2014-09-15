@@ -47,8 +47,8 @@ where `{application}` is the application name, `{table}` is the perspective tabl
 * **`range=shard-from[,shard-to]`** (required*): A starting shard name and optionally an ending shard name. Only shard names in the specified range are searched. If the ending `shard-to` name is omitted, all shards whose name is greater than or equal to the `shard-from` name are searched. Either this or the `shards` parameter must be provided. Examples:
 
 		range=2013-11-01,2013-12-31		// "2013-11-01" <= shard name <= "2013-12-31"
-		range=2013-01-01				   // "2013-01-01" <= shard name
-		range=2013						// "2013" <= shard name
+		range=2013-01-01			    // "2013-01-01" <= shard name
+		range=2013				        // "2013" <= shard name
 
 * **`xshards=shards`** (optional): A comma-separated list of shard names to search for objects referenced by xlinks. If the aggregate query has no xlinks, this parameter is ignored. If this and the `xrange` parameter are both omitted, the scope of xlink searching is the same as the `shards` or `range` parameter. Either this of the `xrange` parameter can be provided, but not both. See the `shards` parameter above for examples.
 
