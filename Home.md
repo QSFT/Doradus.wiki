@@ -6,24 +6,36 @@ See the README file in the root folder for an overview of Doradus and general in
 
 - Doradus History: [The Doradus Story](https://github.com/dell-oss/Doradus/wiki/The-Doradus-Story)
 - Contributors: [Doradus Contributors](https://github.com/dell-oss/Doradus/wiki/Contributors)
+- Doradus OLAP: [Wiki Pages](https://github.com/dell-oss/Doradus/wiki/Doradus%20OLAP%20Databases)
 
-# What's Cooking?
+Wiki pages for Doradus Spider and Doradus Administration are coming!
 
-We're currently working on the Doradus 2.2 release (v2.2). New features planned for this release are summarized below:
+# New in v2.2
 
-- New data types: OLAP will support *float* and *double*, which are 32- and 64-bit floating point types. Floating point constants will be supported in DQL, and queries will return floating-point values when appropriate.
+We're proud to announce the release of Doradus version 2.2 (v2.2). Here's a summary of some of the new features available:
 
-- Additional MV scalar types: OLAP will allow all scalar field types to be multi-valued. MV scalar fields are treated as *sets*, meaning duplicates are not preserved.
-
-- Cassandra upgrade: Doradus will support the Cassandra 2.x release, and the CQL API will be available as an alternative to Thrift. (We'll eventually phase-out support for Thrift as the CQL interface becomes proven.)
-
-- Performance and memory improvements: Several things are being done to improve query/load performance and reduce memory requirements, especially in OLAP.
-
-- Regression tests: With v2.2, the test-processor module was converted to pure Java. It is being added to the open source tree along with our regression tests. We run the regression tests with each build, and we add tests for new features and bugs as needed.
-
-v2.2 will also include bug fixes and other minor new features. Some of these features are already implemented. All of them should be complete by end of July.
-
-A note on CQL: Support for the CQL API should be considered experimental until we get more testing with it. CQL also imposes a one-time backward compatibility break: If you have a pre-v2.2 Doradus database, it will work with v2.2 but only using the Thrift API. If you want to try CQL, you have to start with an empty Cassandra database, start Doradus, and let it create the new Keyspace and ColumnFamilies. Once created, the database can use either Thrift or CQL interchangeably. Initial results show that CQL may be a little faster than CQL.
+## OLAP
+- Several memory and performance improvements have been made, allowing data to be loaded faster with less memory. In one internal load test, we can load **1 billion objects** at an average rate of **500,000 objects/second** -- on a single node!
+- New scalar types `float` and `double` have been added. Correspondingly, DQL has been updated to support floating-point types in equations.
+- All scalar types can now be multi-valued.
+- Several enhancements have been made to aggregate query functions including `INCLUDE`, `EXCLUDE`, `TOP`, and `BOTTOM`.
+- Data batches can now specify `Overwrite=false` to prevent values from replacing existing values. (That is, all values are purely additive.)
+- The aggregate query metric functions `COUNT`, `MINCOUNT`, and `MAXCOUNT` can now be used on scalar fields.
+- The `DISTINCT` metric function is now supported.
+- Link paths can now begin with a `WHERE` filter to narrow perspective objects or those passed to the corresponding metric function or grouping field. Such "zero-level filters" allow schema alias definitions to be used virtually anywhere in object and aggregate queries.
+- Link field names and aggregate groups can be renamed in result documents using the `AS` function.
+- The order parameter (`&o`) used in object queries can use link paths, which means results can be sorted by extended fields.
+- Metric functions can now use the transitive operator (`^`). For example, the metric function `COUNT(DirectReports^)` counts all direct reports recursively down the org chart for each object.
+ 
+## Spider
+- Many of the aggregate query improvements made for OLAP were also added to Spider, such as aggregate query functions enhancements for `INCLUDE`, `EXCLUDE`, `TOP`, and `BOTTOM`.
+ 
+## General
+- Doradus is now tested with the Cassandra 2.0.x release. Tests show that upgrading Cassandra alone yields a roughly 6% improvement in load performance.
+- Doradus now supports the CQL API for communication with Cassandra. See the [Doradus Administrator documentation](https://github.com/dell-oss/Doradus/blob/master/docs/Doradus%20Spider%20Database.pdf) for configuration and caveats.
+- The PDF documentation is now complemented by a growing base of online Wiki pages. This work is ongoing, but check out the [Doradus OLAP Wiki pages](https://github.com/dell-oss/Doradus/wiki/Doradus%20OLAP%20Databases), which are up-to-date for the v2.2 release.
+ 
+More good stuff happening -- stay tuned!
 
 # License
 
@@ -31,4 +43,4 @@ Doradus uses the Apache License version 2.0. See LICENSE.txt or the [Apache Lice
 
 A number of open source third party libraries are also used. See NOTICE.txt for details.
 
-Doradus is Copyright 2014, Dell Inc. For now, we're only allowing Doradus team members to push updates, but anyone can download and fork the code.
+Doradus is Copyright 2014, Dell Inc. For now, we're only allowing Doradus team members to push updates, but anyone can download, fork the code, and send pull requests.
