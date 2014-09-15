@@ -29,25 +29,25 @@ Though timestamp fields will store sub-second precision, there are no subfields 
 
 A timestamp field can be compared to the current time, optionally adjusted by an offset, using the `NOW` function. The `NOW` function dynamically computes a timestamp value, which can be used anywhere a timestamp literal value can be used. The `NOW` function uses the general format:
 
-`NOW([ | ] [])`
+`NOW([<timezone> | <GMT offset>] [<unit adjust>])`
 
 The basic formats supported by the `NOW` function are:
 
 - `NOW()`: Without any parameters, `NOW` creates a timestamp equal to the current time in the UTC (GMT) time zone. (Remember that Doradus considers all timestamp fields values as belonging to the UTC time zone.)
-- `NOW()`: A time zone mnemonic (`PST`) or name (`US/Pacific`) can be passed, which creates a timestamp equal to the current time in the given time zone. The values supported for the  parameter are those returned by the Java function `java.util.TimeZone.getAvailableIDs()`.
-- `NOW()`: This format creates a timestamp equal to the current in UTC, offset by a specific hour/minute value. The  must use the format:
+- `NOW(<timezone>)`: A time zone mnemonic (`PST`) or name (`US/Pacific`) can be passed, which creates a timestamp equal to the current time in the given time zone. The values supported for the  parameter are those returned by the Java function `java.util.TimeZone.getAvailableIDs()`.
+- `NOW(<GMT offset>)`: This format creates a timestamp equal to the current in UTC, offset by a specific hour/minute value. The `<GMT offset>` must use the format:
 
-`GMT[:]<sign><hours>[:<minutes>]`
+`GMT<sign><hours>[:<minutes>]`
 
-where  is a plus ('+') or minus ('-') sign and  is an integer. If provided,  is an integer preceded by a colon.
+where `<sign>` is a plus ('+') or minus ('-') sign and `<hours>` is an integer. If provided, `<minutes>` is an integer preceded by a colon.
 
-- `NOW()`: This format creates a timestamp relative to the current UTC time and adjusts a single unit by a specific amount. The  parameter has the format:
+- `NOW((<unit adjust>)`: This format creates a timestamp relative to the current UTC time and adjusts a single unit by a specific amount. The `<unit adjust>` parameter has the format:
 
 `<sign><amount><unit>`
 
-where  is a plus ('+') or minus ('-') sign,  is an integer, and  is a singular or plural time/date mnemonic (uppercase). Recognized values (in plural form) are `SECONDS`, `MINUTES`, `HOURS`, `DAYS`, `MONTHS`, or `YEARS`.
+where `<sign>` is a plus ('+') or minus ('-') sign, `<amount>` is an integer, and `<unit>` is a singular or plural time/date mnemonic (uppercase). Recognized values (in plural form) are `SECONDS`, `MINUTES`, `HOURS`, `DAYS`, `MONTHS`, or `YEARS`.
 
-- `NOW( )` and `NOW( )`: Both the  and  parameters can be combined with a . In this case, the current UTC time is first adjusted to the specified timezone or GMT offset and then adjusted by the given unit adjustment.
+- `NOW(<timezone> <unit adjust>)` and `NOW(<GMT offset> <unit adjust>)`: Both the `<timezone>` and  `<GMT offset>` parameters can be combined with a `<unit adjust>`. In this case, the current UTC time is first adjusted to the specified timezone or GMT offset and then adjusted by the given unit adjustment.
 
 Below are example `NOW` functions and the values they generate. For illustrative purposes, assume that the current time on the Doradus server to which the `NOW` function is submitted is `2013-12-04 01:24:35.986 UTC`.
 
