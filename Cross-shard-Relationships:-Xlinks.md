@@ -45,7 +45,7 @@ Xlinks form _soft_ relationships, hence no referential integrity is assured. Whe
 
 In aggregate queries, xlinks can be used anywhere regular links are used: query expressions, aggregate grouping expressions, and metric expressions. Doradus OLAP searches the shards defined by the `shards` or `range` parameter for _perspective_ objects, and it searches shards defined by the `xshards` or `xrange` parameter for objects related via xlinks. For example:
 
-`GET /Email/Message/\_aggregate?m=COUNT(\*)&q=_ID=XYZ&shards=2014-01-01&xrange=2014-01-01  
+`GET /Email/Message/_aggregate?m=COUNT(*)&q=_ID=XYZ&shards=2014-01-01&xrange=2014-01-01  
 &f=Responses.Sender.Person.Department&range=0`
 
 This query counts the messages in the thread rooted by the message with `_ID=XYZ`, grouped by the `Sender. Person.Department` of each response. Only shard `2014-01-01` is searched for the root message; all shards named `2014-01-01` or greater are searched for objects related to the xlink `Responses`. See the section [Doradus Query Language (DQL)](https://github.com/dell-oss/Doradus/wiki/Doradus-Query-Language) for more details on query parameters.
