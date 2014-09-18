@@ -20,4 +20,4 @@
 * [Doradus Query Language (DQL)](https://github.com/dell-oss/Doradus/wiki/Doradus-Query-Language)
 * [Spider Object Queries](https://github.com/dell-oss/Doradus/wiki/OLAP-Object-Queries)
 * [Spider Aggregate Queries](https://github.com/dell-oss/Doradus/wiki/OLAP-Aggregate-Queries)
-* [Spider REST Commands](https://github.com/dell-oss/Doradus/wiki/OLAP-REST-Commands)
+* [Spider REST Commands](https://github.com/dell-oss/Doradus/wiki/Spider-REST-Commands)
