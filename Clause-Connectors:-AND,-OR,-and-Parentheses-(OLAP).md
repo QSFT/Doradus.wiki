@@ -1,6 +1,6 @@
 [Table of Contents](https://github.com/dell-oss/Doradus/wiki/OLAP Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Clause Negation NOT (OLAP)) | [Next](https://github.com/dell-oss/Doradus/wiki/Literals (OLAP))
 <br>
-[Doradus Query Language](https://github.com/dell-oss/Doradus/wiki/Doradus-Query-Language): Clause Connectors: AND, OR, and Parentheses
+[Doradus Query Language](https://github.com/dell-oss/Doradus/wiki/Doradus-Query-Language (OLAP)): Clause Connectors: AND, OR, and Parentheses
 <hr />
 Clauses are _implicitly_ connected with "and" semantics by separating them with at least one whitespace character. For example:
 
