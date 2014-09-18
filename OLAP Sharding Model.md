@@ -1,4 +1,4 @@
-[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Tasks-and-Schedules) | [Next](https://github.com/dell-oss/Doradus/wiki/Cross-shard-Relationships:-Xlinks)
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/OLAP Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Tasks-and-Schedules) | [Next](https://github.com/dell-oss/Doradus/wiki/Cross-shard-Relationships:-Xlinks)
 <br>
 [OLAP Data Model](https://github.com/dell-oss/Doradus/wiki/OLAP-Data-Model): OLAP Sharding Model
 <hr />
