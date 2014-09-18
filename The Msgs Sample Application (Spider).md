@@ -20,7 +20,38 @@ In the diagram, relationships are represented by their link name pairs with arro
 
 The schema for the `Msgs` application is shown below in XML:
 
-	<application name="Msgs">		<key>MsgsKey</key>		<options>			<option name="AutoTables">false</option>			<option name="StorageService">SpiderService</option>		</options>		<tables>			<table name="Address">				<fields>					<field name="Domain" type="LINK" inverse="Addresses" table="Domain"/>					<field name="Messages" type="LINK" inverse="MessageAddress" table="Participant" sharded="true"/>					<field name="Name" type="TEXT"/>					<field name="Person" type="LINK" inverse="MessageAddresses" table="Person"/>				</fields>			</table>			<table name="Domain">				<fields>					<field name="Addresses" type="LINK" inverse="Domain" table="Address"/>					<field name="InternalID" type="TEXT" analyzer="NullAnalyzer"/>					<field name="IsInternal" type="BOOLEAN"/>					<field name="Name" type="TEXT"/>				</fields>			</table>			<table name="Message">				<options>					<option name="sharding-field">SendDate</option>					<option name="sharding-granularity">DAY</option>					<option name="retention-age">5 YEARS</option>					<option name="sharding-start">2010-07-17</option>					<option name="aging-field">SendDate</option>				</options>				<fields>
+	<application name="Msgs">
+		<key>MsgsKey</key>
+		<options>
+			<option name="AutoTables">false</option>
+			<option name="StorageService">SpiderService</option>
+		</options>
+		<tables>
+			<table name="Address">
+				<fields>
+					<field name="Domain" type="LINK" inverse="Addresses" table="Domain"/>
+					<field name="Messages" type="LINK" inverse="MessageAddress" table="Participant" sharded="true"/>
+					<field name="Name" type="TEXT"/>
+					<field name="Person" type="LINK" inverse="MessageAddresses" table="Person"/>
+				</fields>
+			</table>
+			<table name="Domain">
+				<fields>
+					<field name="Addresses" type="LINK" inverse="Domain" table="Address"/>
+					<field name="InternalID" type="TEXT" analyzer="NullAnalyzer"/>
+					<field name="IsInternal" type="BOOLEAN"/>
+					<field name="Name" type="TEXT"/>
+				</fields>
+			</table>
+			<table name="Message">
+				<options>
+					<option name="sharding-field">SendDate</option>
+					<option name="sharding-granularity">DAY</option>
+					<option name="retention-age">5 YEARS</option>
+					<option name="sharding-start">2010-07-17</option>
+					<option name="aging-field">SendDate</option>
+				</options>
+				<fields>
 					<field name="Body" type="TEXT"/>
 					<field name="Participants">
 						<fields>
