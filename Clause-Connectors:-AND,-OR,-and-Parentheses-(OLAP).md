@@ -1,4 +1,4 @@
-[Table of Contents](https://github.com/dell-oss/Doradus/wiki/OLAP Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Clauses (OLAP)) | [Next](https://github.com/dell-oss/Doradus/wiki/Clause-Connectors:-AND,-OR,-and-Parentheses (OLAP))
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/OLAP Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Clause Negation NOT (OLAP)) | [Next](https://github.com/dell-oss/Doradus/wiki/Clause-Connectors:-AND,-OR,-and-Parentheses (OLAP))
 <br>
 [Doradus Query Language](https://github.com/dell-oss/Doradus/wiki/Doradus-Query-Language): Clause Connectors: AND, OR, and Parentheses
 <hr />
