@@ -10,7 +10,7 @@ Key components of this architecture are summarized below:
 
 * **DoradusServer**: This core component controls server startup, shutdown, and services. Entry points are provided to run the server as a stand-alone application, as a Windows service (via procrun), or embedded within another application.
 
-* **Services**: Doradus’ architecture encapsulates functions within service modules. Services are initialized based on the server’s **doradus.yaml** configuration. Services provide functions such as the **REST** API (an embedded Jetty server), **Schema** processing, and physical **DB** access. A special class of *storage services *provide storage and access features for specific application types. Doradus currently provides two storage services:
+* **Services**: Doradus’ architecture encapsulates functions within service modules. Services are initialized based on the server’s **doradus.yaml** configuration. Services provide functions such as the **REST** API (an embedded Jetty server), **Schema** processing, and physical **DB** access. A special class of *storage services* provide storage and access features for specific application types. Doradus currently provides two storage services:
 
 
 	* **OLAP Service**: A Doradus database configured to use the OLAP storage service is termed a *Doradus OLAP Database*. OLAP uses online analytical processing techniques to provide dense storage and very fast processing of analytical queries. This service is ideal for applications that use immutable or semi-mutable time-series data.
