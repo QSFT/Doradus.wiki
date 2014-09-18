@@ -1,4 +1,4 @@
-[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Doradus%20OLAP%20Databases) | [Next](https://github.com/dell-oss/Doradus/wiki/OLAP-Database-Overview)
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/OLAP Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Doradus%20OLAP%20Databases) | [Next](https://github.com/dell-oss/Doradus/wiki/OLAP-Database-Overview)
 <br>
 [Doradus OLAP Databases](https://github.com/dell-oss/Doradus/wiki/Doradus%20OLAP%20Databases): Architecture
 <hr />
