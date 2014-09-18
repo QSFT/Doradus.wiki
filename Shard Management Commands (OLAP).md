@@ -1,4 +1,4 @@
-[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Object-Update-Commands) | [Next](https://github.com/dell-oss/Doradus/wiki/Object-Query-Commands)
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/OLAP Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Object-Update-Commands (OLAP)) | [Next](https://github.com/dell-oss/Doradus/wiki/Object-Query-Commands (OLAP))
 <br>
 [OLAP REST Commands](https://github.com/dell-oss/Doradus/wiki/OLAP-REST-Commands): Shard Management Commands
 <hr />
