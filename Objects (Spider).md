@@ -1,4 +1,4 @@
-[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Spider Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Table(Spider)) | [Next](https://github.com/dell-oss/Doradus/wiki/Object IDs (Spider))
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Spider Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Table (Spider)) | [Next](https://github.com/dell-oss/Doradus/wiki/Object IDs (Spider))
 <br>
 [Spider Data Model](https://github.com/dell-oss/Doradus/wiki/Spider-Data-Model): Objects
 <hr />
