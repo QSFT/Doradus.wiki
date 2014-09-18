@@ -1,3 +1,7 @@
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Spider Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/When OLAP Works Best) | [Next](https://github.com/dell-oss/Doradus/wiki/Spider Data Model)
+<br>
+[Spider Database Overview](https://github.com/dell-oss/Doradus/wiki/Spider-Database-Overview): The Msgs Sample Application
+  <hr />
 To illustrate features, a sample application called `Msgs` is used. The `Msgs` application schema is depicted below:
 
 ![image alt text](image_2.png)
