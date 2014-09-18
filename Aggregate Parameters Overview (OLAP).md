@@ -26,4 +26,4 @@ How parameters are passed depends on the REST command. OLAP supports two command
 
 * **Entity command**: All parameters are passed in an entity (XML or JSON document) submitted with the command.
 
-Details of each command are described in the section [OLAP Aggregate Queries](https://github.com/dell-oss/Doradus/wiki/OLAP-Aggregate-Queries (OLAP)). In the examples used in this section, the URI command is used. The following sections describe the more complex parameters used by aggregate queries.
+Details of each command are described in the section [OLAP Aggregate Queries](https://github.com/dell-oss/Doradus/wiki/OLAP-Aggregate-Queries). In the examples used in this section, the URI command is used. The following sections describe the more complex parameters used by aggregate queries.
