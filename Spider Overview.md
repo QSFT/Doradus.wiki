@@ -1,4 +1,4 @@
-[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Spider Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Starting a Spider-Database) | [Next](https://github.com/dell-oss/Doradus/wiki/Spider-Overview)
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Spider Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Starting a Spider-Database) | [Next](https://github.com/dell-oss/Doradus/wiki/When Spider Works Best)
 <br>
 [Spider Database Overview](https://github.com/dell-oss/Doradus/wiki/Spider-Database-Overview): Spider Overview
   <hr />
