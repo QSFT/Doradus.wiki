@@ -1,4 +1,4 @@
-[Table of Contents](https://github.com/dell-oss/Doradus/wiki/OLAP Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Objects) | [Next](https://github.com/dell-oss/Doradus/wiki/Fields)
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/OLAP Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Objects (OLAP)) | [Next](https://github.com/dell-oss/Doradus/wiki/Fields (OLAP))
 <br>
 [OLAP Data Model](https://github.com/dell-oss/Doradus/wiki/OLAP-Data-Model): Object IDs
 <hr />
