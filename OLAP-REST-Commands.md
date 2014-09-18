@@ -1,4 +1,4 @@
-[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Pair-Parameter) | [Next](https://github.com/dell-oss/Doradus/wiki/REST-API-Overview)
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/OLAP Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Pair-Parameter (OLAP)) | [Next](https://github.com/dell-oss/Doradus/wiki/REST-API-Overview (OLAP))
 <br>
 [Doradus OLAP Databases](https://github.com/dell-oss/Doradus/wiki/Doradus%20OLAP%20Databases): OLAP REST Commands
 <hr />
