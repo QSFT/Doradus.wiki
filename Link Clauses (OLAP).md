@@ -1,4 +1,4 @@
-[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Timestamp-Clauses) | [Next](https://github.com/dell-oss/Doradus/wiki/Quantifier-Functions)
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/OLAP Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Timestamp-Clauses (OLAP)) | [Next](https://github.com/dell-oss/Doradus/wiki/Quantifier-Functions (OLAP))
 <br>
 [Doradus Query Language](https://github.com/dell-oss/Doradus/wiki/Doradus-Query-Language): Link Clauses
 <hr />
