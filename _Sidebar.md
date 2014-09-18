@@ -12,3 +12,12 @@
 * [OLAP Object Queries](https://github.com/dell-oss/Doradus/wiki/OLAP-Object-Queries)
 * [OLAP Aggregate Queries](https://github.com/dell-oss/Doradus/wiki/OLAP-Aggregate-Queries)
 * [OLAP REST Commands](https://github.com/dell-oss/Doradus/wiki/OLAP-REST-Commands)
+
+[Doradus Spider Databases](https://github.com/dell-oss/Doradus/wiki/Doradus-Spider-Databases)
+* [Architecture](https://github.com/dell-oss/Doradus/wiki/Architecture(Spider))
+* [Spider Database Overview](https://github.com/dell-oss/Doradus/wiki/Spider-Database-Overview)
+* [Spider Data Model](https://github.com/dell-oss/Doradus/wiki/Spider-Data-Model)
+* [Doradus Query Language (DQL)](https://github.com/dell-oss/Doradus/wiki/Doradus-Query-Language)
+* [Spider Object Queries](https://github.com/dell-oss/Doradus/wiki/Spider-Object-Queries)
+* [Spider Aggregate Queries](https://github.com/dell-oss/Doradus/wiki/Spider-Aggregate-Queries)
+* [Spider REST Commands](https://github.com/dell-oss/Doradus/wiki/Spider-REST-Commands)
