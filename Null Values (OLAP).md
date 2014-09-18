@@ -1,6 +1,6 @@
 [Table of Contents](https://github.com/dell-oss/Doradus/wiki/OLAP Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Literals (OLAP)) | [Next](https://github.com/dell-oss/Doradus/wiki/IS-NULL-Clause (OLAP))
 <br>
-[Doradus Query Language](https://github.com/dell-oss/Doradus/wiki/Doradus-Query-Language): Null Values
+[Doradus Query Language](https://github.com/dell-oss/Doradus/wiki/Doradus-Query-Language (OLAP)): Null Values
 <hr />
 A field that has no value for a given object is _null_. Doradus treats null as a "value" that will not match any literal. For example, the clause `Size=0` will be false if the `Size` field is null. This means that `NOT(clause)` will be true if _`clause`_ references a null field.
 
