@@ -1,4 +1,4 @@
-[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Multi-metric-Aggregate-Queries) | [Next](https://github.com/dell-oss/Doradus/wiki/OLAP-REST-Commands)
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/OLAP Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Multi-metric-Aggregate-Queries (OLAP)) | [Next](https://github.com/dell-oss/Doradus/wiki/OLAP-REST-Commands)
 <br>
 [OLAP Aggregate Queries](https://github.com/dell-oss/Doradus/wiki/OLAP-Aggregate-Queries): Pair Parameter
 <hr />
