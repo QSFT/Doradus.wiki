@@ -1,5 +1,5 @@
 [Doradus OLAP Databases](https://github.com/dell-oss/Doradus/wiki/Doradus OLAP Databases)
-* [Architecture](https://github.com/dell-oss/Doradus/wiki/Architecture)
+* [Architecture](https://github.com/dell-oss/Doradus/wiki/Architecture (OLAP))
 * [OLAP Database Overview](https://github.com/dell-oss/Doradus/wiki/OLAP-Database-Overview)
    * [Starting an OLAP Database](https://github.com/dell-oss/Doradus/wiki/Starting-an-OLAP-Database)
    * [OLAP Overview](https://github.com/dell-oss/Doradus/wiki/OLAP-Overview)
