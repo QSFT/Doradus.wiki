@@ -1,4 +1,4 @@
-[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Transitive-Function) | [Next](https://github.com/dell-oss/Doradus/wiki/OLAP-Object-Queries)
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/OLAP Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Transitive-Function (OLAP)) | [Next](https://github.com/dell-oss/Doradus/wiki/OLAP-Object-Queries)
 <br>
 [Doradus Query Language](https://github.com/dell-oss/Doradus/wiki/Doradus-Query-Language): Count (link path)
 <hr />
