@@ -1,4 +1,4 @@
-[Table of Contents](https://github.com/dell-oss/Doradus/wiki/OLAP Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Shard-Aging (OLAP)) | [Next](https://github.com/dell-oss/Doradus/wiki/Query-Perspective)
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/OLAP Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Shard-Aging (OLAP)) | [Next](https://github.com/dell-oss/Doradus/wiki/Query-Perspective (OLAP))
 <br>
 [Doradus OLAP Databases](https://github.com/dell-oss/Doradus/wiki/Doradus%20OLAP%20Databases): Doradus Query Language
 <hr />
