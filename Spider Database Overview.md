@@ -1,4 +1,4 @@
-[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Spider Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Doradus-Spider-Databases) | [Next](https://github.com/dell-oss/Doradus/wiki/Spider-Database-Overview)
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Spider Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Architecture (Spider)) | [Next](https://github.com/dell-oss/Doradus/wiki/Spider-Database-Overview)
 <br>
 [Doradus Spider Databases](https://github.com/dell-oss/Doradus/wiki/Doradus-Spider-Databases): Spider Database Overview
 <hr />
