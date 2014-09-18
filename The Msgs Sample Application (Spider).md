@@ -1,5 +1,3 @@
-## The `Msgs` Sample Application
-
 To illustrate features, a sample application called `Msgs` is used. The `Msgs` application schema is depicted below:
 
 ![image alt text](image_2.png)
