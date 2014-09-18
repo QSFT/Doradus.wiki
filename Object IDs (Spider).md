@@ -1,6 +1,6 @@
 [Table of Contents](https://github.com/dell-oss/Doradus/wiki/Spider Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Objects (Spider)) | [Next](https://github.com/dell-oss/Doradus/wiki/Fields (Spider))
 <br>
-[Spider Data Model](https://github.com/dell-oss/Doradus/wiki/Spider-Data-Model): Objects IDs
+[Spider Data Model](https://github.com/dell-oss/Doradus/wiki/Spider-Data-Model): Object IDs
 <hr />
 
 Every object has a unique, immutable ID, stored in a system-defined field called `_ID`. Object IDs behave as follows:
