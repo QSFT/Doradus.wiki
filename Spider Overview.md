@@ -1,3 +1,7 @@
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Spider Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Starting a Spider-Database) | [Next](https://github.com/dell-oss/Doradus/wiki/Spider-Overview)
+<br>
+[Spider Database Overview](https://github.com/dell-oss/Doradus/wiki/Spider-Database-Overview): Spider Overview
+  <hr />
 Doradus is a server application that runs on top of a NoSQL database, providing high-value features that make the database easier to use and more valuable to applications. Doradus currently runs on top of the Cassandra database, though its architecture allows it to use other persistence engines. The architecture also allows different *storage services* to be used, each offering indexing, storage, and query techniques that benefit specific application types.
 
 Spider is a one of the available storage services: the other is the OLAP service. Spider supports the core Doradus data model and query language (DQL) and extends these with the following unique features:
