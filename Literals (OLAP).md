@@ -1,6 +1,6 @@
 [Table of Contents](https://github.com/dell-oss/Doradus/wiki/OLAP Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Clause-Connectors:-AND,-OR,-and-Parentheses (OLAP)) | [Next](https://github.com/dell-oss/Doradus/wiki/Null-Values (OLAP))
 <br>
-[Doradus Query Language](https://github.com/dell-oss/Doradus/wiki/Doradus-Query-Language): Literals
+[Doradus Query Language](https://github.com/dell-oss/Doradus/wiki/Doradus-Query-Language (OLAP)): Literals
 <hr />
 Most clauses contain a comparison that include a literal. When the comparison uses a predefined field whose type is known, the literal _should_ use a format compatible with that type. However, Doradus does not strictly enforce this. For example, if `Size` is declared as an integer, the following clause is allowed:
 
