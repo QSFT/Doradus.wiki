@@ -1,4 +1,4 @@
-[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/IS-NULL-Clause) | [Next](https://github.com/dell-oss/Doradus/wiki/Range-Clauses)
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/OLAP Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/IS-NULL-Clause (OLAP)) | [Next](https://github.com/dell-oss/Doradus/wiki/Range-Clauses (OLAP))
 <br>
 [Doradus Query Language](https://github.com/dell-oss/Doradus/wiki/Doradus-Query-Language): Text Contains Clauses
 <hr />
