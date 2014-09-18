@@ -1,3 +1,7 @@
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Spider Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Spider Overview) | [Next](https://github.com/dell-oss/Doradus/wiki/3.4 The Msgs Sample Application)
+<br>
+[Spider Database Overview](https://github.com/dell-oss/Doradus/wiki/Spider-Database-Overview): When Spider Works Best
+  <hr />
 Doradus Spider databases are designed to support applications with one or more of the following needs:
 
 * **Fine-grained searching**: Spider provides rich any-field and field-specific searches for terms, phrases, and wildcards. Efficient equality and range searches are provided for all scalar fields, even with large object populations. Indexing can be disabled for stored-only fields. With these features, Spider is ideal for applications that require fine-grained multi-field searching.
