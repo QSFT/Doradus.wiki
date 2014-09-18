@@ -16,7 +16,7 @@
 [Doradus Spider Databases](https://github.com/dell-oss/Doradus/wiki/Doradus-Spider-Databases)
 * [Architecture](https://github.com/dell-oss/Doradus/wiki/Architecture(Spider))
 * [Spider Database Overview](https://github.com/dell-oss/Doradus/wiki/OLAP-Database-Overview)
-* [Spider Data Model](https://github.com/dell-oss/Doradus/wiki/OLAP-Data-Model)
+* [Spider Data Model](https://github.com/dell-oss/Doradus/wiki/Spider-Data-Model)
 * [Doradus Query Language (DQL)](https://github.com/dell-oss/Doradus/wiki/Doradus-Query-Language)
 * [Spider Object Queries](https://github.com/dell-oss/Doradus/wiki/OLAP-Object-Queries)
 * [Spider Aggregate Queries](https://github.com/dell-oss/Doradus/wiki/OLAP-Aggregate-Queries)
