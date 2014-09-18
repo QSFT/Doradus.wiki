@@ -1,4 +1,4 @@
-[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Count-(link-path)) | [Next](https://github.com/dell-oss/Doradus/wiki/Query-Parameters-Overview)
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/OLAP Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Count-(link-path) (OLAP)) | [Next](https://github.com/dell-oss/Doradus/wiki/Query-Parameters-Overview (OLAP))
 <br>
 [Doradus OLAP Databases](https://github.com/dell-oss/Doradus/wiki/Doradus%20OLAP%20Databases): OLAP Object Queries
 <hr />
