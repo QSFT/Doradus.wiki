@@ -1,4 +1,4 @@
-[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Range-Clauses) | [Next](https://github.com/dell-oss/Doradus/wiki/IN-Clause)
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/OLAP Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Range-Clauses (OLAP)) | [Next](https://github.com/dell-oss/Doradus/wiki/IN-Clause (OLAP))
 <br>
 [Doradus Query Language](https://github.com/dell-oss/Doradus/wiki/Doradus-Query-Language): Equality Clauses
 <hr />
