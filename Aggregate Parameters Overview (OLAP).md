@@ -1,4 +1,4 @@
-[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/OLAP-Aggregate-Queries) | [Next](https://github.com/dell-oss/Doradus/wiki/Metric-Parameter)
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/OLAP Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/OLAP-Aggregate-Queries) | [Next](https://github.com/dell-oss/Doradus/wiki/Metric-Parameter (OLAP))
 <br>
 [OLAP Aggregate Queries](https://github.com/dell-oss/Doradus/wiki/OLAP-Aggregate-Queries): Aggregate Parameters Overview
 <hr />
