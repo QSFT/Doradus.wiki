@@ -1,4 +1,4 @@
-[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Text-Contains-Clauses) | [Next](https://github.com/dell-oss/Doradus/wiki/Equality-Clauses)
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/OLAP Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Text-Contains-Clauses (OLAP)) | [Next](https://github.com/dell-oss/Doradus/wiki/Equality-Clauses (OLAP))
 <br>
 [Doradus Query Language](https://github.com/dell-oss/Doradus/wiki/Doradus-Query-Language): Range Clauses
 <hr />
