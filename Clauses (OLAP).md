@@ -1,6 +1,6 @@
 [Table of Contents](https://github.com/dell-oss/Doradus/wiki/OLAP Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Query-Perspective (OLAP)) | [Next](https://github.com/dell-oss/Doradus/wiki/Clause-Negation-NOT (OLAP))
 <br>
-[Doradus Query Language](https://github.com/dell-oss/Doradus/wiki/Doradus-Query-Language): Clauses
+[Doradus Query Language](https://github.com/dell-oss/Doradus/wiki/Doradus-Query-Language (OLAP)): Clauses
 <hr />
 A DQL query is comprised of one or more Boolean expressions called _clauses_. Each clause examines a field that is related to perspective objects. The clause evaluates to true for a given object if the examined field matches the clause's condition. Example clauses are shown below:
 
