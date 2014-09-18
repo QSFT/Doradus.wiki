@@ -1,4 +1,4 @@
-[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Link-Clauses) | [Next](https://github.com/dell-oss/Doradus/wiki/Transitive-Function)
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/OLAP Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Link-Clauses (OLAP)) | [Next](https://github.com/dell-oss/Doradus/wiki/Transitive-Function (OLAP))
 <br>
 [Doradus Query Language](https://github.com/dell-oss/Doradus/wiki/Doradus-Query-Language): Quantifier Functions
 <hr />
