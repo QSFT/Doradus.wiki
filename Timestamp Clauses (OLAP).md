@@ -1,6 +1,6 @@
 [Table of Contents](https://github.com/dell-oss/Doradus/wiki/OLAP Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/IN-Clause (OLAP)) | [Next](https://github.com/dell-oss/Doradus/wiki/Link-Clauses (OLAP))
 <br>
-[Doradus Query Language](https://github.com/dell-oss/Doradus/wiki/Doradus-Query-Language): Timestamp Clauses
+[Doradus Query Language](https://github.com/dell-oss/Doradus/wiki/Doradus-Query-Language (OLAP)): Timestamp Clauses
 <hr />
 This section describes special clauses that can be used with timestamp fields.
 
