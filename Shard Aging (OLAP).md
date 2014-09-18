@@ -1,4 +1,4 @@
-[Table of Contents](https://github.com/dell-oss/Doradus/wiki/OLAP Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Cross-shard-Relationships:-Xlinks) | [Next](https://github.com/dell-oss/Doradus/wiki/Doradus-Query-Language)
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/OLAP Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Cross-shard-Relationships:-Xlinks (OLAP)) | [Next](https://github.com/dell-oss/Doradus/wiki/Doradus-Query-Language)
 <br>
 [OLAP Data Model](https://github.com/dell-oss/Doradus/wiki/OLAP-Data-Model): Shard Aging
 <hr />
