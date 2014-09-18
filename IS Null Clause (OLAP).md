@@ -1,6 +1,6 @@
 [Table of Contents](https://github.com/dell-oss/Doradus/wiki/OLAP Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Null-Values (OLAP)) | [Next](https://github.com/dell-oss/Doradus/wiki/Text-Contains-Clauses (OLAP))
 <br>
-[Doradus Query Language](https://github.com/dell-oss/Doradus/wiki/Doradus-Query-Language): IS Null Clause
+[Doradus Query Language](https://github.com/dell-oss/Doradus/wiki/Doradus-Query-Language (OLAP)): IS Null Clause
 <hr />
 A scalar or link field can be tested for nullity by using the clause _`field IS NULL`_. Examples:
 
