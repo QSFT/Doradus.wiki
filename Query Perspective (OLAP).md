@@ -1,6 +1,6 @@
 [Table of Contents](https://github.com/dell-oss/Doradus/wiki/OLAP Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Doradus-Query-Language (OLAP)) | [Next](https://github.com/dell-oss/Doradus/wiki/Clauses (OLAP))
 <br>
-[Doradus Query Language](https://github.com/dell-oss/Doradus/wiki/Doradus-Query-Language): Query Perspective
+[Doradus Query Language](https://github.com/dell-oss/Doradus/wiki/Doradus-Query-Language (OLAP)): Query Perspective
 <hr />
 A DQL instance is a Boolean expression that selects objects from a _perspective_ table. Logically, the query expression is evaluated against each perspective object; if the expression evaluates to "true", the query selects the object.
 
