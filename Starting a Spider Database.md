@@ -1,6 +1,6 @@
 [Table of Contents](https://github.com/dell-oss/Doradus/wiki/Spider Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Spider-Database-Overview) | [Next](https://github.com/dell-oss/Doradus/wiki/Spider-Overview)
 <br>
-[OLAP Database Overview](https://github.com/dell-oss/Doradus/wiki/OLAP-Database-Overview): Starting a Spider Database
+[Spider Database Overview](https://github.com/dell-oss/Doradus/wiki/Spider-Database-Overview): Starting a Spider Database
   <hr />
 The Doradus server is configured as a Spider database when the following option is used in the doradus.yaml file:
 
