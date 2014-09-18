@@ -4,4 +4,4 @@
    * [Starting an OLAP Database](https://github.com/dell-oss/Doradus/wiki/Starting-a Spider-Database)
    * [OLAP Overview](https://github.com/dell-oss/Doradus/wiki/Spider-Overview)
    * [When OLAP Works Best](https://github.com/dell-oss/Doradus/wiki/When-Spider-Works-Best)
-   * [The `Email `Sample Application](https://github.com/dell-oss/Doradus/wiki/The-Msgs-Sample-Application (Spider))
+   * [The `Msgs`Sample Application](https://github.com/dell-oss/Doradus/wiki/The-Msgs-Sample-Application (Spider))
