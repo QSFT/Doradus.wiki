@@ -1,6 +1,6 @@
 [Table of Contents](https://github.com/dell-oss/Doradus/wiki/OLAP Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/IS-NULL-Clause (OLAP)) | [Next](https://github.com/dell-oss/Doradus/wiki/Range-Clauses (OLAP))
 <br>
-[Doradus Query Language](https://github.com/dell-oss/Doradus/wiki/Doradus-Query-Language): Text Contains Clauses
+[Doradus Query Language](https://github.com/dell-oss/Doradus/wiki/Doradus-Query-Language (OLAP)): Text Contains Clauses
 <hr />
 Text fields can be queried for values that _contain_ specific terms. In contrast, equality clauses (described later) compare the entire field value.
 
