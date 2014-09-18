@@ -1,4 +1,4 @@
-[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/REST-API-Overview) | [Next](https://github.com/dell-oss/Doradus/wiki/Application-Management-Commands)
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/OLAP Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/REST-API-Overview (OLAP)) | [Next](https://github.com/dell-oss/Doradus/wiki/Application-Management-Commands (OLAP))
 <br>
 [OLAP REST Commands](https://github.com/dell-oss/Doradus/wiki/OLAP-REST-Commands): OLAP REST Command Summary
 <hr />
