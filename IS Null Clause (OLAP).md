@@ -10,7 +10,7 @@ InternalRecipients IS NULL
 Sender.MessageAddress.Person.Manager IS NULL  
 ```
 
-The last example above uses a link path (described later). See the section [Quantifier Functions](https://github.com/dell-oss/Doradus/wiki/Quantifier-Functions) for examples of how `IS NULL` interacts with implicitly and explicitly quantified link paths.
+The last example above uses a link path (described later). See the section [Quantifier Functions](https://github.com/dell-oss/Doradus/wiki/Quantifier-Functions (OLAP)) for examples of how `IS NULL` interacts with implicitly and explicitly quantified link paths.
 
 An `IS NULL` clause can be negated with `NOT` as a clause prefix:
 
