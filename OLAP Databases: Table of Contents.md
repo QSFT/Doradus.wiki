@@ -52,7 +52,6 @@
    * [Object Update Commands](https://github.com/dell-oss/Doradus/wiki/Object-Update-Commands (OLAP))
    * [Shard Management Commands](https://github.com/dell-oss/Doradus/wiki/Shard-Management-Commands (OLAP))
    * [Object Query Commands](https://github.com/dell-oss/Doradus/wiki/Object-Query-Commands (OLAP))
-   * [Object Update Commands](https://github.com/dell-oss/Doradus/wiki/Object-Update-Commands (OLAP))
    * [Aggregate Query Commands](https://github.com/dell-oss/Doradus/wiki/Aggregate-Query-Commands (OLAP))
    * [Find Duplicates Command](https://github.com/dell-oss/Doradus/wiki/Find-Duplicates-Command (OLAP))
    * [Task Management Commands](https://github.com/dell-oss/Doradus/wiki/Task-Management-Commands (OLAP))
