@@ -1,3 +1,7 @@
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Spider Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Doradus-Spider-Databases) | [Next](https://github.com/dell-oss/Doradus/wiki/Spider-Database-Overview)
+<br>
+[Doradus Spider Databases](https://github.com/dell-oss/Doradus/wiki/Doradus-Spider-Databases): Spider Database Overview
+<hr />
 This section describes usage and unique features of the Spider Database.
 
    * [Starting a Spider Database](https://github.com/dell-oss/Doradus/wiki/Starting-a-Spider-Database)
