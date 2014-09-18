@@ -1,4 +1,4 @@
-[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Aggregate-Query-Commands) | [Next](https://github.com/dell-oss/Doradus/wiki/Task-Management-Commands)
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/OLAP Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Aggregate-Query-Commands (OLAP)) | [Next](https://github.com/dell-oss/Doradus/wiki/Task-Management-Commands (OLAP))
 <br>
 [OLAP REST Commands](https://github.com/dell-oss/Doradus/wiki/OLAP-REST-Commands): Find Duplicates Command
 <hr />
