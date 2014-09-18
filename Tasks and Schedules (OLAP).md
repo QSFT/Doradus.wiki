@@ -1,4 +1,4 @@
-[Table of Contents](https://github.com/dell-oss/Doradus/wiki/OLAP Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Aliases (OLAP)) | [Next](https://github.com/dell-oss/Doradus/wiki/OLAP-Sharding-Model (OLAP))
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/OLAP Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Aliases (OLAP)) | [Next](https://github.com/dell-oss/Doradus/wiki/OLAP-Sharding-Model)
 <br>
 [OLAP Data Model](https://github.com/dell-oss/Doradus/wiki/OLAP-Data-Model): Tasks and Schedules
 <hr />
