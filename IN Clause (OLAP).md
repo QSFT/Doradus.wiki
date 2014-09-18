@@ -1,6 +1,6 @@
 [Table of Contents](https://github.com/dell-oss/Doradus/wiki/OLAP Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Equality-Clauses (OLAP)) | [Next](https://github.com/dell-oss/Doradus/wiki/Timestamp-Clauses (OLAP))
 <br>
-[Doradus Query Language](https://github.com/dell-oss/Doradus/wiki/Doradus-Query-Language): IN Clause
+[Doradus Query Language](https://github.com/dell-oss/Doradus/wiki/Doradus-Query-Language (OLAP)): IN Clause
 <hr />
 A field can be tested for membership in a set of values using the IN clause. Examples:
 
