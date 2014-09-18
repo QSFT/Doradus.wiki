@@ -6,7 +6,7 @@ This document describes the Doradus OLAP database, which is a Doradus server con
 
 Doradus OLAP builds upon the Doradus core data model and query language (DQL). This document provides an overview of these topics and provides OLAP-specific examples. The following documents are also available:
 
-- **Doradus Spider Database**: Describes the features, data model extensions, and REST commands specific to the Doradus Spider Database.
+- **[Doradus Spider Database](https://github.com/dell-oss/Doradus/wiki/Doradus-Spider-Databases)**: Describes the features, data model extensions, and REST commands specific to the Doradus Spider Database.
 - **Doradus Administration**: Describes how to install and configure Doradus for various deployment scenarios, and it describes the JMX commands provided by the Doradus Server.
 
 This document is organized into the following sections:
