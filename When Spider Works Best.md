@@ -1,4 +1,4 @@
-[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Spider Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Spider Overview) | [Next](https://github.com/dell-oss/Doradus/wiki/The Msgs Sample Application)
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Spider Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Spider Overview) | [Next](https://github.com/dell-oss/Doradus/wiki/The Msgs Sample Application (Spider))
 <br>
 [Spider Database Overview](https://github.com/dell-oss/Doradus/wiki/Spider-Database-Overview): When Spider Works Best
   <hr />
