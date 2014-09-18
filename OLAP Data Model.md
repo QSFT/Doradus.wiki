@@ -1,4 +1,4 @@
-[Table of Contents](https://github.com/dell-oss/Doradus/wiki/OLAP Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/The-Email-Sample-Application) | [Next](https://github.com/dell-oss/Doradus/wiki/Motivation)
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/OLAP Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/The-Email-Sample-Application (OLAP)) | [Next](https://github.com/dell-oss/Doradus/wiki/Motivation (OLAP))
 <br>
 [Doradus OLAP Databases](https://github.com/dell-oss/Doradus/wiki/Doradus%20OLAP%20Databases): OLAP Data Model
 <hr />
