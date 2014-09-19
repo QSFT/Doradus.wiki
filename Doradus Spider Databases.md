@@ -10,19 +10,19 @@ Doradus Spider builds upon the Doradus core data model and query language (DQL).
 
 This document is organized into the following sections:
 
-* **Architecture**: An overview of the Doradus architecture. The Doradus OLAP and Doradus Spider databases are compared.
+* **[Architecture](https://github.com/dell-oss/Doradus/wiki/Architecture (Spider))**: An overview of the Doradus architecture. The Doradus OLAP and Doradus Spider databases are compared.
 
-* **Spider Database Overview**: An overview of the Spider database including its unique features and the type of applications it is best suited for.
+* **[Spider Database Overview](https://github.com/dell-oss/Doradus/wiki/Spider-Database-Overview)**: An overview of the Spider database including its unique features and the type of applications it is best suited for.
 
-* **Spider Data Model**: Describes core Doradus data model concepts and describes the extensions specific to Doradus Spider.
+* **[Spider Data Model](https://github.com/dell-oss/Doradus/wiki/Spider-Data-Model)**: Describes core Doradus data model concepts and describes the extensions specific to Doradus Spider.
 
-* **Doradus Query Language (DQL**: A detailed description of DQL concepts including extensions specific to Doradus Spider databases.
+* **[Doradus Query Language (DQL)](https://github.com/dell-oss/Doradus/wiki/Doradus-Query-Language (Spider))**: A detailed description of DQL concepts including extensions specific to Doradus Spider databases.
 
-* **Spider Object Queries**: Describes the Object Query type including parameters and output results in XML and JSON.
+* **[Spider Object Queries](https://github.com/dell-oss/Doradus/wiki/Spider-Object-Queries)**: Describes the Object Query type including parameters and output results in XML and JSON.
 
-* **Spider Aggregate Queries**: Describes the Aggregate Query type including parameters and output results in XML and JSON.
+* **[Spider Aggregate Queries](https://github.com/dell-oss/Doradus/wiki/Spider-Aggregate-Queries)**: Describes the Aggregate Query type including parameters and output results in XML and JSON.
 
-* **Spider REST Commands**: Describes the REST commands supported by Spider databases for application management, updates, queries, and task management.
+* **[Spider REST Commands](https://github.com/dell-oss/Doradus/wiki/Spider-REST-Commands)**: Describes the REST commands supported by Spider databases for application management, updates, queries, and task management.
 
 ## Recent Changes
 
