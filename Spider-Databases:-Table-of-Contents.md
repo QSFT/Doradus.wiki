@@ -34,5 +34,8 @@
    * [Transitive Function](https://github.com/dell-oss/Doradus/wiki/Transitive-Function (Spider))
    * [Count (`<link path>`)](https://github.com/dell-oss/Doradus/wiki/Count-(link-path) (Spider))
 * [Spider Object Queries](https://github.com/dell-oss/Doradus/wiki/Spider-Object-Queries)
+   * [Query Parameters Overview](https://github.com/dell-oss/Doradus/wiki/Query-Parameters (Spider))
+   * [Fields Parameter](https://github.com/dell-oss/Doradus/wiki/Fields-Parameter (Spider))
+   * [Query Results](https://github.com/dell-oss/Doradus/wiki/Query-Results (Spider))
 * [Spider Aggregate Queries](https://github.com/dell-oss/Doradus/wiki/Spider-Aggregate-Queries)
 * [Spider REST Commands](https://github.com/dell-oss/Doradus/wiki/Spider-REST-Commands)
