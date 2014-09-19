@@ -29,7 +29,7 @@ The minimal deployment configuration is a single Doradus instance and a single C
 
 Multiple Doradus and Cassandra instances can be deployed to scale a cluster horizontally. An example of a Doradus/Cassandra multi-node cluster is shown below:
 
-![image alt text](image_1.png)
+![](https://raw.githubusercontent.com/wiki/dell-oss/Doradus/images/MultiDataCenterCluster.png)
 
 This example demonstrates several deployment features:
 
