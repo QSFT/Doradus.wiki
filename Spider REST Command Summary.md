@@ -1,3 +1,7 @@
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Spider Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/REST-API-Overview (Spider)) | [Next](https://github.com/dell-oss/Doradus/wiki/Application-Management-Commands (Spider))
+<br>
+[Spider REST Commands](https://github.com/dell-oss/Doradus/wiki/Spider-REST-Commands): Spider REST Command Summary
+<hr />
 The REST API commands supported by Doradus Spider are summarized below:
 
 | **REST Command** | **Method and URI** |
