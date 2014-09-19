@@ -1,3 +1,9 @@
+
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Spider Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Pair-Parameter (Spider)) | [Next](https://github.com/dell-oss/Doradus/wiki/REST-API-Overview (Spider))
+<br>
+[Doradus Spider Databases](https://github.com/dell-oss/Doradus/wiki/Doradus%20Spider%20Databases): Spider REST Commands
+<hr />
+
 This section provides an overview of the Doradus REST API and describes REST commands supported by Doradus Spider.
 
    * [REST API Overview](https://github.com/dell-oss/Doradus/wiki/REST-API-Overview(Spider))
