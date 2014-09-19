@@ -38,4 +38,8 @@
    * [Fields Parameter](https://github.com/dell-oss/Doradus/wiki/Fields-Parameter (Spider))
    * [Query Results](https://github.com/dell-oss/Doradus/wiki/Query-Results (Spider))
 * [Spider Aggregate Queries](https://github.com/dell-oss/Doradus/wiki/Spider-Aggregate-Queries)
+   * [Aggregate Parameters Overview](https://github.com/dell-oss/Doradus/wiki/Aggregate-Parameters-Overview (Spider))
+   * [Metric Parameter](https://github.com/dell-oss/Doradus/wiki/Metric-Parameter (Spider))
+   * [Grouping Parameter](https://github.com/dell-oss/Doradus/wiki/Grouping-Parameter (Spider))
+   * [Multi-metric Aggregate Queries](https://github.com/dell-oss/Doradus/wiki/Multi-metric-Aggregate-Queries (Spider))
 * [Spider REST Commands](https://github.com/dell-oss/Doradus/wiki/Spider-REST-Commands)
