@@ -21,4 +21,4 @@ How query parameters are passed depends on the REST command. Spider supports obj
 
 * **Entity command**: All query parameters are passed in an input entity (XML or JSON document) submitted with the command.
 
-REST commands and how query parameters are passed are described in the section **Spider REST Commands** The examples in this section use the URI command format.
+REST commands and how query parameters are passed are described in the section [Spider REST Commands](https://github.com/dell-oss/Doradus/wiki/Spider-REST-Commands). The examples in this section use the URI command format.
