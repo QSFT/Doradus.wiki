@@ -26,7 +26,7 @@ A schedule declaration has the following properties:
 
 	* `data-aging`: Defines a schedule for a table’s data aging tasks. The `table` property is required.
 
-	* `data-checks`: Defines a schedule for an optional background data integrity task. The `table` property is required. The `data-checks` task is described in more detail in the section **Task Management Commands**
+	* `data-checks`: Defines a schedule for an optional background data integrity task. The `table` property is required. The `data-checks` task is described in more detail in the section **[Task Management Commands](https://github.com/dell-oss/Doradus/wiki/Task-Management-Commands (Spider))**
 
 * `value` (required): Defines the task schedule as a five-part cron expression (described below).
 
