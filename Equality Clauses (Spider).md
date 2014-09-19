@@ -25,7 +25,7 @@ In a timestamp literal, elements can be omitted from right-to-left, but the clau
 
 `ModifiedDate="2010-08-05 05:40"`
 
-This clause actually searches for the exact timestamp value `2010-08-05 05:40:00.000`. However, timestamps can be used in range clauses. See also the section **Subfield Clauses** which describes clauses that search for timestamp subfields.
+This clause actually searches for the exact timestamp value `2010-08-05 05:40:00.000`. However, timestamps can be used in range clauses. See also the section [Timestamp Clauses](https://github.com/dell-oss/Doradus/wiki/Timestamp-Clauses (Spider)) which describes clauses that search for timestamp subfields.
 
 Link fields and the `_ID` field can also be used in equal searches by comparing to an object ID. For example:
 
