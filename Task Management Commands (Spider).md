@@ -13,7 +13,7 @@ On multi-node clusters, tasks are distributed between Doradus server instances s
 
 ### Start Data Cleanup Task
 
-As described in the section [Application Management Commands](https://github.com/dell-oss/Doradus/wiki/Application-Management-Commands (Spider)) Doradus Spider adds and deletes stores (ColumnFamilies) as needed for new and obsolete tables. However, Spider does not automatically reorganize data for some changes such as removing a field or changing its type. Leaving obsolete data in the database may be acceptable for some situations. However, if you decide that obsolete data should be removed or re-indexed, you can use a REST command to request a one-time (on-demand) data cleanup task.
+As described in the section [Application Management Commands](https://github.com/dell-oss/Doradus/wiki/Application-Management-Commands (Spider)), Doradus Spider adds and deletes stores (ColumnFamilies) as needed for new and obsolete tables. However, Spider does not automatically reorganize data for some changes such as removing a field or changing its type. Leaving obsolete data in the database may be acceptable for some situations. However, if you decide that obsolete data should be removed or re-indexed, you can use a REST command to request a one-time (on-demand) data cleanup task.
 
 A data cleanup task is started by issuing the following REST command:
 
