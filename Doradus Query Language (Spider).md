@@ -4,10 +4,10 @@ The Doradus query language (DQL) is used in object and aggregate queries. DQL is
 
 This section describes DQL, including extensions supported by Doradus Spider.
 
-   * [Query Perspective](https://github.com/dell-oss/Doradus/wiki/Query-Perspective (Spider))
-   * [Clauses](https://github.com/dell-oss/Doradus/wiki/Clauses (Spider))
-   * [Clause Negation: NOT](https://github.com/dell-oss/Doradus/wiki/Clause-Negation-NOT (Spider))
-   * [Clause Connectors: AND, OR, and Parentheses](https://github.com/dell-oss/Doradus/wiki/Clause-Connectors:-AND,-OR,-and-Parentheses (Spider))
+   * [Query Perspective](https://github.com/dell-oss/Doradus/wiki/Query-Perspective(Spider))
+   * [Clauses](https://github.com/dell-oss/Doradus/wiki/Clauses(Spider))
+   * [Clause Negation: NOT](https://github.com/dell-oss/Doradus/wiki/Clause-Negation-NOT(Spider))
+   * [Clause Connectors: AND, OR, and Parentheses](https://github.com/dell-oss/Doradus/wiki/Clause-Connectors:-AND,-OR,-and-Parentheses(Spider))
    * [Literals](https://github.com/dell-oss/Doradus/wiki/Literals(Spider))
    * [Null Values](https://github.com/dell-oss/Doradus/wiki/Null-Values(Spider))
    * [IS NULL Clause](https://github.com/dell-oss/Doradus/wiki/IS-NULL-Clause(Spider))
