@@ -15,7 +15,7 @@ The request must include the application’s schema as an input entity in XML or
 
 Because Doradus uses *idempotent* update semantics, using this command for an existing application is not an error and treated as a Modify Application command. If the identical schema is added twice, the second command is treated as a no-op.
 
-See **The Sample Application** section for an example schema in XML and JSON.
+See [The `Msgs`Sample Application](https://github.com/dell-oss/Doradus/wiki/The-Msgs-Sample-Application (Spider)) section for an example schema in XML and JSON.
 
 ### Modify Application
 
