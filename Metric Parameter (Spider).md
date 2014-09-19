@@ -1,4 +1,4 @@
-[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Spider Databases: /Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Aggregate-Parameters-Overview (Spider)) | [Next](https://github.com/dell-oss/Doradus/wiki/Grouping-Parameter (Spider))
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Spider Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Aggregate-Parameters-Overview (Spider)) | [Next](https://github.com/dell-oss/Doradus/wiki/Grouping-Parameter (Spider))
 <br>
 [Spider Aggregate Queries](https://github.com/dell-oss/Doradus/wiki/Spider-Aggregate-Queries): Metric Parameter Overview
 <hr />
