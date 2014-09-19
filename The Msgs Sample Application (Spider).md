@@ -2,7 +2,8 @@
 <br>
 [Spider Database Overview](https://github.com/dell-oss/Doradus/wiki/Spider-Database-Overview): The Msgs Sample Application
   <hr />
-To illustrate features, a sample application called `Msgs` is used. The `Msgs` application schema is depicted below:<br>
+To illustrate features, a sample application called `Msgs` is used. The `Msgs` application schema is depicted below:
+<br>
 
 ![](https://raw.githubusercontent.com/wiki/dell-oss/Doradus/images/MsgsDBSchema.png)
 
