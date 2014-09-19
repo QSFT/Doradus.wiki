@@ -12,12 +12,12 @@ Doradus OLAP builds upon the Doradus core data model and query language (DQL). T
 This document is organized into the following sections:
 
 - **[Architecture](https://github.com/dell-oss/Doradus/wiki/Architecture (OLAP))**: An overview of the Doradus architecture. The Doradus OLAP and Doradus Spider databases are compared.
-- [OLAP Database Overview](https://github.com/dell-oss/Doradus/wiki/OLAP-Database-Overview): An overview of an OLAP database including its architecture, unique features, the types of applications it is best suited for, and an example application schema.
-- [OLAP Data Model](https://github.com/dell-oss/Doradus/wiki/OLAP-Data-Model): Describes core Doradus data model concepts and extensions specific to Doradus OLAP such as xlinks.
-- [Doradus Query Language (DQL)](https://github.com/dell-oss/Doradus/wiki/Doradus-Query-Language (OLAP)): A detailed description of DQL: perspectives, clauses, link paths, etc.
-- [OLAP Object Queries](https://github.com/dell-oss/Doradus/wiki/OLAP-Object-Queries): Describes the Object Query type including parameters and output results in XML and JSON.
-- [OLAP Aggregate Queries](https://github.com/dell-oss/Doradus/wiki/OLAP-Aggregate-Queries): Describes the Aggregate Query type including parameters and output results in XML and JSON.
-- [OLAP REST Commands](https://github.com/dell-oss/Doradus/wiki/OLAP-REST-Commands): Describes the REST commands supported by OLAP databases for schema definition, updates, queries, and shard management.
+- **[OLAP Database Overview](https://github.com/dell-oss/Doradus/wiki/OLAP-Database-Overview)**: An overview of an OLAP database including its architecture, unique features, the types of applications it is best suited for, and an example application schema.
+- **[OLAP Data Model](https://github.com/dell-oss/Doradus/wiki/OLAP-Data-Model)**: Describes core Doradus data model concepts and extensions specific to Doradus OLAP such as xlinks.
+- **[Doradus Query Language (DQL)](https://github.com/dell-oss/Doradus/wiki/Doradus-Query-Language (OLAP))**: A detailed description of DQL: perspectives, clauses, link paths, etc.
+- **[OLAP Object Queries](https://github.com/dell-oss/Doradus/wiki/OLAP-Object-Queries)**: Describes the Object Query type including parameters and output results in XML and JSON.
+- **[OLAP Aggregate Queries](https://github.com/dell-oss/Doradus/wiki/OLAP-Aggregate-Queries)**: Describes the Aggregate Query type including parameters and output results in XML and JSON.
+- **[OLAP REST Commands](https://github.com/dell-oss/Doradus/wiki/OLAP-REST-Commands)**: Describes the REST commands supported by OLAP databases for schema definition, updates, queries, and shard management.
 
 ## **Recent Changes**
 
