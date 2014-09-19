@@ -1,6 +1,6 @@
-[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Spider Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Clauses (Spider)) | [Next](https://github.com/dell-oss/Doradus/wiki/Clause Negation NOT (Spider))
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Spider Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Query Perspective (Spider)) | [Next](https://github.com/dell-oss/Doradus/wiki/Clause Negation NOT (Spider))
 <br>
-[Doradus Query Language](https://github.com/dell-oss/Doradus/wiki/Doradus-Query-Language (Spider)): Query Perspective
+[Doradus Query Language](https://github.com/dell-oss/Doradus/wiki/Doradus-Query-Language (Spider)): Clauses
 <hr />
 
 A DQL query is comprised of one or more Boolean expressions called *clauses*. Each clause examines a field that is related to perspective objects. The clause evaluates to true for a given object if the examined field matches the clause’s condition. Example clauses are shown below:
