@@ -1,4 +1,4 @@
-[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Spider Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Task Schedules (Spider)) | [Next](https://github.com/dell-oss/Doradus/wiki/Motivation (Spider))
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Spider Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Task Schedules (Spider)) | [Next](https://github.com/dell-oss/Doradus/wiki/Query Perspective (Spider))
 <br>
 [Doradus Spider Databases](https://github.com/dell-oss/Doradus/wiki/Doradus-Spider-Databases): Doradus Query Language
 <hr />
