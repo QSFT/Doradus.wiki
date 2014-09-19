@@ -1,4 +1,4 @@
-[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Spider Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Grouping-Parameter (Spider)) | [Next](https://github.com/dell-oss/Doradus/wiki/Spider-REST-Commands
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Spider Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Grouping-Parameter (Spider)) | [Next] (https://github.com/dell-oss/Doradus/wiki/Spider-REST-Commands
 <br>
 [Spider Aggregate Queries](https://github.com/dell-oss/Doradus/wiki/Spider-Aggregate-Queries): Multi-metric Aggregate Queries
 <hr />
