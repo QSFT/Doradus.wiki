@@ -1,6 +1,6 @@
-[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Spider Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Application-Management-Commands (Spider)) | [Next](https://github.com/dell-oss/Doradus/wiki/Shard-Management-Commands (Spider))
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Spider Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Object Update Commands (Spider)) | [Next](https://github.com/dell-oss/Doradus/wiki/Object Query-Commands (Spider))
 <br>
-[Spider REST Commands](https://github.com/dell-oss/Doradus/wiki/Spider-REST-Commands): Object Update Commands
+[Spider REST Commands](https://github.com/dell-oss/Doradus/wiki/Spider-REST-Commands): Get Object Command
 <hr />
 
 
