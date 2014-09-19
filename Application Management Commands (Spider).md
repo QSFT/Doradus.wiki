@@ -1,6 +1,6 @@
-[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Spider Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Application-Management-Commands (Spider)) | [Next](https://github.com/dell-oss/Doradus/wiki/Shard-Management-Commands (Spider))
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Spider Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Spider-REST-Command-Summary) | [Next](https://github.com/dell-oss/Doradus/wiki/Object-Update-Commands (Spider))
 <br>
-[Spider REST Commands](https://github.com/dell-oss/Doradus/wiki/Spider-REST-Commands): Object Update Commands
+[Spider REST Commands](https://github.com/dell-oss/Doradus/wiki/Spider-REST-Commands): Application Management Commands
 <hr />
 
 REST commands that create, modify, and list applications are sent to the `_applications` resource. Application management REST commands supported by Doradus Spider are described in this section.
