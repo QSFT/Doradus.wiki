@@ -2,7 +2,7 @@ This section provides an overview of the Doradus REST API and describes REST com
 
    * [REST API Overview](https://github.com/dell-oss/Doradus/wiki/REST-API-Overview(Spider))
    * [Spider Rest Command Summary](https://github.com/dell-oss/Doradus/wiki/Spider-REST-Command-Summary)
-   * [Application Management Commands](https://github.com/dell-oss/Doradus/wiki/Application-Management-Commands (Spider))
+   * [Application Management Commands](https://github.com/dell-oss/Doradus/wiki/Application-Management-Commands(Spider))
    * [Object Update Commands](https://github.com/dell-oss/Doradus/wiki/Object-Update-Commands(Spider))
    * [Get Object Command](https://github.com/dell-oss/Doradus/wiki/Get-Object-Command(Spider))
    * [Object Query Commands](https://github.com/dell-oss/Doradus/wiki/Object-Query-Commands(Spider))
