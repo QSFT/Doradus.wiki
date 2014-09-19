@@ -3,7 +3,7 @@
 [Spider REST Commands](https://github.com/dell-oss/Doradus/wiki/Spider-REST-Commands): Object Query Commands
 <hr />
 
-Doradus Spider supports two commands for submitting object queries. Details of object query parameters and the output formats returned by object queries are described in the section **Spider Object Queries**.
+Doradus Spider supports two commands for submitting object queries. Details of object query parameters and the output formats returned by object queries are described in the section [Spider Object Queries](https://github.com/dell-oss/Doradus/wiki/Spider-Object-Queries).
 
 ### Object Query via URI
 
