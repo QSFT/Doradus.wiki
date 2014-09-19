@@ -37,7 +37,7 @@ Modifying an application *replaces* its current schema. All schema changes are a
 
 * **Deleting a field**: When an existing scalar field is deleted, existing data is not disturbed, so it acts like an undefined field. The field’s existing values can be returned in queries, but the field can no longer be used as a grouping field in aggregate queries. When a link field (and its inverse) are deleted, existing link values are not deleted. For these cases, a field cleanup task should be requested to remove obsolete data.
 
-Requesting a field cleanup task is discussed in the section **Task Management Commands**
+Requesting a field cleanup task is discussed in the section [Task Management Commands](https://github.com/dell-oss/Doradus/wiki/Task-Management-Commands (Spider)).
 
 ### List Application
 
