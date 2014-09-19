@@ -6,7 +6,7 @@ Doradus is a Java server application that leverages and extends the Cassandra No
 
 An overview of Doradus architecture is depicted below:
 
-![image alt text](image_0.png)
+![](https://raw.githubusercontent.com/wiki/dell-oss/Doradus/images/DoradusArchitectureOverview.png)
 
 Key components of this architecture are summarized below:
 
