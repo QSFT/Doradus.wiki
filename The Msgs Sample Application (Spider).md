@@ -4,7 +4,8 @@
   <hr />
 To illustrate features, a sample application called `Msgs` is used. The `Msgs` application schema is depicted below:
 
-![image alt text](image_2.png)
+![](https://raw.githubusercontent.com/wiki/dell-oss/Doradus/images/MsgsDBSchema.png)
+
 
 The tables in the `Msgs` application are used as follows:
 
