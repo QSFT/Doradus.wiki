@@ -1,4 +1,4 @@
-[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Spider Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Object-Query-Commands (Spider)) | [Next](https://github.com/dell-oss/Doradus/wiki/Statistic-Command (Spider))
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Spider Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Object-Query-Commands (Spider)) | [Next](https://github.com/dell-oss/Doradus/wiki/Statistic-Commands (Spider))
 <br>
 [Spider REST Commands](https://github.com/dell-oss/Doradus/wiki/Spider-REST-Commands): Aggregate Query Commands
 <hr />
