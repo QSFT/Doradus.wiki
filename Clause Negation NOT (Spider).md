@@ -1,4 +1,4 @@
-[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Spider Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Clauses (Spider)) | [Next](https://github.com/dell-oss/Doradus/wiki/Clause-Connectors:-AND,-OR,-and-Parentheses (Spider))
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Spider Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Clauses (Spider)) | [Next](https://github.com/dell-oss/Doradus/wiki/Clause-Connectors-AND,-OR,-and-Parentheses (Spider))
 <br>
 [Doradus Query Language](https://github.com/dell-oss/Doradus/wiki/Doradus-Query-Language (Spider)): Clause Negation NOT
 <hr />
