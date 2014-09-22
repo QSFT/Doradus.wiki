@@ -1,4 +1,4 @@
-[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Spider Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/When OLAP Works Best) | [Next](https://github.com/dell-oss/Doradus/wiki/Spider Data Model)
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Spider Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/When Spider Works Best) | [Next](https://github.com/dell-oss/Doradus/wiki/Spider Data Model)
 <br>
 [Spider Database Overview](https://github.com/dell-oss/Doradus/wiki/Spider-Database-Overview): The Msgs Sample Application
   <hr />
