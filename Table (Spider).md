@@ -80,8 +80,8 @@ Table sharding improves the performance of certain queries for tables with large
 
 * To benefit from a sharded table, queries must include an *equality clause* or *range clause* that uses the sharding field. For example, both of the following queries select objects in specific time frames:
 
-GET /Msgs/Message/_query?q=SendDate=PERIOD().LASTWEEK AND ...
-GET /Msgs/Message/_query?q=SendDate=[2014-01-01 TO 2014-03-01] AND ...`
+   GET /Msgs/Message/_query?q=SendDate=PERIOD().LASTWEEK AND ...
+   GET /Msgs/Message/_query?q=SendDate=[2014-01-01 TO 2014-03-01] AND ...
 
 Normally, Doradus Spider creates a single *term vector* for each field/term combination. For example, the term vector with key "`Body/the`" holds references to all objects that use the term “the” in the field `Body`. For common terms, the term vector may point to every object in the table, and very large term vectors slow query performance. When sharding is enabled, separate term vectors are created for objects in each *shard*. Faster searching occurs when the sharding field is then included in queries.
 
