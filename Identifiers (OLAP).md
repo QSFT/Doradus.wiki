@@ -1,4 +1,4 @@
-[Table of Contents](https://github.com/dell-oss/Doradus/wiki/OLAP Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Motivation (OLAP)) | [Next](https://github.com/dell-oss/Doradus/wiki/Application)
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/OLAP Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Motivation (OLAP)) | [Next](https://github.com/dell-oss/Doradus/wiki/Application (OLAP))
 <br>
 [OLAP Data Model](https://github.com/dell-oss/Doradus/wiki/OLAP-Data-Model): Identifiers
 <hr />
