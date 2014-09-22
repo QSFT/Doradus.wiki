@@ -43,7 +43,7 @@ In same structure in JSON is shown below:
 
 ### Table Options
 
-Spider applications support table-level options, which engage two different features: automatic *data aging *and *sharding*. Below is an example in XML:
+Spider applications support table-level options, which engage two different features: automatic *data aging* and *sharding*. Below is an example in XML:
 
 	<table name="Message">
 		<options>
