@@ -1,4 +1,4 @@
-[Table of Contents](https://github.com/dell-oss/Doradus/wiki/OLAP Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/OLAP-Overview) | [Next](https://github.com/dell-oss/Doradus/wiki/The-Email-Sample-Application)
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/OLAP Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/OLAP-Overview) | [Next](https://github.com/dell-oss/Doradus/wiki/The Email Sample Application)
 <br>
 [OLAP Database Overview](https://github.com/dell-oss/Doradus/wiki/OLAP-Database-Overview): When OLAP Works Best
   <hr />
