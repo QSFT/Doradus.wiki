@@ -1,4 +1,4 @@
-[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Spider Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Count-(link-path) (Spider)) | [Next](https://github.com/dell-oss/Doradus/wiki/Query-Parameters-Overview (Spider))
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Spider Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Count-(link-path) (Spider)) | [Next](https://github.com/dell-oss/Doradus/wiki/Query-Parameters (Spider))
 <br>
 [Doradus OLAP Databases](https://github.com/dell-oss/Doradus/wiki/Doradus%20Spider%20Databases): Spider Object Queries
 <hr />
