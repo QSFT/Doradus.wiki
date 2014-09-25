@@ -9,13 +9,13 @@ Cassandra supports the JMX protocol to provide monitoring capabilities. In addit
 
 Generic JMX tools can be used to monitor Cassandra, including the JConsole tool that is bundled with the Java JDK. To use JConsole, install the Java SE 6 JDK and run `jconsole.exe` from the bin directory. JConsole will automatically find all Java processes on the current machine and offer to connect to them. If the Cassandra process you want to monitor is executing on a remote machine, select the Remote Process button and enter the host name or IP address and JMX port number of the remote Cassandra process you want to connect to. Example:
 
-![image alt text](image_8.png)
+![](https://raw.githubusercontent.com/wiki/dell-oss/Doradus/images/image_8.png)
 
 **Figure 9 - JConsole New Connection Dialog**
 
 If the remote JMX process is secured with authentication, enter the Username and Password with which JMX has been configured. When JConsole connects, it offers several panes for examining generic Java metrics as well as the Cassandra-specific MBeans. Below is an example of the Overview pane for a Cassandra process:
 
-![image alt text](image_9.png)
+![](https://raw.githubusercontent.com/wiki/dell-oss/Doradus/images/image_9.png)
 
 **Figure 10 - JConsole Overview Pane**
 
