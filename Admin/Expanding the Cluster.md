@@ -2,7 +2,7 @@
 
 Additional nodes can be added to a cluster to increase processing and storage capacity. With a 3-node cluster, the recommended configuration is to use RF=2. Cassandra will distribute the data evenly within the cluster using a random partition scheme. An example 3-node cluster is illustrated below:
 
-![image alt text](image_4.png)
+![](https://raw.githubusercontent.com/wiki/dell-oss/Doradus/images/image_4.png)
 
 **Figure 5 – Expanded Cluster: 3 Nodes, RF=2**
 
@@ -10,7 +10,7 @@ In this configuration, every record is stored on a primary node according to its
 
 Going further up the scalability ladder, below is an example of a 5-node configuration with RF=3:
 
-![image alt text](image_5.png)
+![](https://raw.githubusercontent.com/wiki/dell-oss/Doradus/images/image_5.png)
 
 **Figure 6 – Expanded Cluster: 5 Nodes, RF=3**
 
