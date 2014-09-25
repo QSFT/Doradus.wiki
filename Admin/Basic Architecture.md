@@ -1,4 +1,7 @@
-## Basic Architecture
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Doradus Administration: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Deployment Guidelines) | [Next](https://github.com/dell-oss/Doradus/wiki/Minimal Configuration)
+<br>
+[Deployment Guidelines](https://github.com/dell-oss/Doradus/wiki/Doradus%20OLAP%20Databases): Basic Architecture
+<hr />
 
 The basic components used by Doradus are illustrated below:
 
