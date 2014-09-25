@@ -1,6 +1,6 @@
-[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Doradus Administration: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Expanding the Cluster) | [Next](https://github.com/dell-oss/Doradus/wiki/Hardware Recommendations)
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Doradus Administration: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Hardware Recommendations) | [Next](https://github.com/dell-oss/Doradus/wiki/Doradus Configuration and Operation)
 <br>
-[Deployment Guidelines](https://github.com/dell-oss/Doradus/wiki/Doradus%20OLAP%20Databases): Multi Data Center Deployments
+[Deployment Guidelines](https://github.com/dell-oss/Doradus/wiki/Doradus%20OLAP%20Databases): Security Considerations
 <hr />
 This section describes security considerations that should be observed when Doradus is used to store sensitive data. Details on configuring specific Doradus and Cassandra options, such as enabling TLS for the Doradus REST protocol, are described later in sections **Doradus Security Options** and **Cassandra Security Options**.
 
