@@ -21,4 +21,4 @@ On Windows, Doradus can also be installed and managed as a service using the Apa
 
 Doradus assumes that Cassandra is started independently. Doradus connects to Cassandra at the `dbhost` address(es) and `dbport` number defined in `doradus.yaml`. If no configured Cassandra nodes are available when Doradus starts, it will reattempt to connect every 30 seconds. Until a connection is successful, most REST API calls will return a `503 Service Unavailable` response.
 
-Doradus expects Cassandra version 2.0 or higher. It can connect to Cassandra using either the Thrift or CQL API, but there are upgrade limitations for existing databases created with previous Doradus versions. Cassandra API options are described in the section **Configuration Parameters in doradus.yaml**.
+Doradus expects Cassandra version 2.0 or higher. It can connect to Cassandra using either the Thrift or CQL API, but there are upgrade limitations for existing databases created with previous Doradus versions. Cassandra API options are described in the section [Doradus Configuration Files](https://github.com/dell-oss/Doradus/wiki/Doradus Configuration Files).
