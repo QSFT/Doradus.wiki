@@ -1,4 +1,4 @@
-[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Doradus Administration: Table-of-Contents) | Previous | [Next](https://github.com/dell-oss/Doradus/wiki/Installing and Running Doradus)
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Doradus Administration: Table-of-Contents) | [Next](https://github.com/dell-oss/Doradus/wiki/Installing and Running Doradus)
 <hr />
 This document provides configuration and operation guidelines for the Doradus database management system. It provides information on the following topics:
 
