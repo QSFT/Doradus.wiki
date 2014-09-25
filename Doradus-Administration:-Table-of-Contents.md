@@ -1,1 +1,1 @@
-Doradus
+[Doradus Administration](https://github.com/dell-oss/Doradus/wiki/Doradus-Administration)
