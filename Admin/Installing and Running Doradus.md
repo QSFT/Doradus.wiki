@@ -12,3 +12,6 @@ Doradus currently does not have source or binary bundles ready to download. (Com
        /lib	   - for doradus.jar and other dependent jar files
 
 In this example, the folder `/Doradus` is the home folder, referred to throughout this document as `{doradus_home}`. Java 1.7 and Cassandra must be installed independently. In this document, Cassandra’s home folder is referred to as `{cassandra_home}`.
+
+* [Running Doradus Stand-Alone](https://github.com/dell-oss/Doradus/wiki/Running Doradus Stand-Alone)
+* [Embedding Doradus In Another Application](https://github.com/dell-oss/Doradus/wiki/Embedding Doradus In Another Application)
