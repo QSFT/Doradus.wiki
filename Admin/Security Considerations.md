@@ -4,7 +4,7 @@ This section describes security considerations that should be observed when Dora
 
 Within the Doradus architecture, application data is stored on disk and transferred across a network. Additionally, certain configuration files contain options such as passwords and must thereby be treated as sensitive. The following diagram illustrates the files and protocols (APIs) that have potential security considerations:
 
-![image alt text](image_7.png)
+![](https://raw.githubusercontent.com/wiki/dell-oss/Doradus/images/image_7.png)
 
 **Figure 8 - Files and Protocols with Security Considerations**
 
