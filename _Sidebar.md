@@ -21,3 +21,5 @@
 * [Spider Object Queries](https://github.com/dell-oss/Doradus/wiki/Spider-Object-Queries)
 * [Spider Aggregate Queries](https://github.com/dell-oss/Doradus/wiki/Spider-Aggregate-Queries)
 * [Spider REST Commands](https://github.com/dell-oss/Doradus/wiki/Spider-REST-Commands)
+
+[Doradus Administration](https://github.com/dell-oss/Doradus/wiki/Doradus-Administration)
