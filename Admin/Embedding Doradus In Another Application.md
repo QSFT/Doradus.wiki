@@ -1,5 +1,7 @@
-## Embedding Doradus In Another Application
-
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Doradus Administration: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Running Doradus Stand-Alone) | [Next](https://github.com/dell-oss/Doradus/wiki/Deployment Guidelines)
+<br>
+[Installing and Running Doradus](https://github.com/dell-oss/Doradus/wiki/Doradus%20OLAP%20Databases): Embedding Doradus In Another Application
+<hr />
 Some applications may want to embed Doradus in the same JVM process. One way to do this is to call the static `main` method, passing a `String[]` that provides runtime arguments. Example:
 
 	import com.dell.doradus.core.DoradusServer;
