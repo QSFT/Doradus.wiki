@@ -23,4 +23,4 @@
 * [Spider REST Commands](https://github.com/dell-oss/Doradus/wiki/Spider-REST-Commands)
 
 [Doradus Administration](https://github.com/dell-oss/Doradus/wiki/Doradus-Administration)
-* [Doradus Administration](https://github.com/dell-oss/Doradus/wiki/Doradus-Administration)
+* [Installing and Running Doradus](https://github.com/dell-oss/Doradus/wiki/Installing and Running Doradus)
