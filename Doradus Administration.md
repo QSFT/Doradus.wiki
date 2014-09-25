@@ -12,9 +12,9 @@ This document provides configuration and operation guidelines for the Doradus da
 
 The following documents are also available:
 
-* **Doradus OLAP Database**: Describes the features, data model extensions, and REST commands specific to the Doradus OLAP service.
+* **[Doradus OLAP Databases](https://github.com/dell-oss/Doradus/wiki/Doradus OLAP Databases)**: Describes the features, data model extensions, and REST commands specific to the Doradus OLAP service.
 
-* **Doradus Spider Database**: Describes the features, data model extensions, and REST commands specific to the Doradus Spider service.
+* **[Doradus Spider Databases](https://github.com/dell-oss/Doradus/wiki/Doradus Spider Databases)**: Describes the features, data model extensions, and REST commands specific to the Doradus Spider service.
 
 ## Recent Changes
 
