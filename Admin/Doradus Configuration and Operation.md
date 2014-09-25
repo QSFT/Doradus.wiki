@@ -1,6 +1,6 @@
-[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Doradus Administration: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Expanding the Cluster) | [Next](https://github.com/dell-oss/Doradus/wiki/Hardware Recommendations)
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Doradus Administration: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Security Considerations) | [Next](https://github.com/dell-oss/Doradus/wiki/Runtime Memory)
 <br>
-[Deployment Guidelines](https://github.com/dell-oss/Doradus/wiki/Doradus%20OLAP%20Databases): Multi Data Center Deployments
+[Doradus Administration](https://github.com/dell-oss/Doradus/wiki/Doradus Administration): Doradus Configuration and Operation
 <hr />
 
 This section provides recommendations for runtime and configuration options for the Doradus server.
