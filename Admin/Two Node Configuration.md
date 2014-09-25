@@ -5,7 +5,7 @@
 
 To provide failure resiliency in a production deployment, at least two nodes should be used. Each node requires a Cassandra Server instance and local disk, and Cassandra must be configured with a *replication factor* of 2 (RF=2). In this configuration, there is no need for mirrored disks since each node contains a complete copy of all data. At least one node must run a Doradus Server instance. This configuration is illustrated below:
 
-![image alt text](image_2.png)
+![](https://raw.githubusercontent.com/wiki/dell-oss/Doradus/images/image_2.png)
 
 **Figure 3 – Basic 2 Node Cluster: RF=2**
 
@@ -13,7 +13,7 @@ As shown, the single Doradus Server instance receives all REST commands and JMX 
 
 Multiple Doradus instances can be used in the same cluster. A typical configuration is to deploy a Doradus instance on each node but configure it to use all Cassandra instances. In a 2-node configuration, this provides full redundancy and protection against any single process or machine failure. A fully redundant 2-node configuration is show below:
 
-![image alt text](image_3.png)
+![](https://raw.githubusercontent.com/wiki/dell-oss/Doradus/images/image_3.png)
 
 **Figure 4 – Fully Redundant 2 Node Cluster: RF=2**
 
