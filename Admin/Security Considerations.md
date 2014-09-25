@@ -32,7 +32,7 @@ The configuration and data files used by Doradus and Cassandra and their securit
 
 * **Cassandra configuration files**: The primary Cassandra configuration file is `cassandra.yaml`. This file and other secondary configuration files are stored in the folder `{cassandra_home}/conf`. These files should be considered sensitive and secured from unauthorized access.
 
-* **Cassandra data files**: All application data is stored in Cassandra data files, which reside in various folders as described in the section **Setting Cassandra Data File Locations**. The data in these files is unencrypted and should be secured from unauthorized access.
+* **Cassandra data files**: All application data is stored in Cassandra data files, which reside in various folders as described in the section **Setting Cassandra Data File Locations** under [Cassandra Configuration Files](https://github.com/dell-oss/Doradus/wiki/Cassandra Configuration Files). The data in these files is unencrypted and should be secured from unauthorized access.
 
 ### Best Practices
 
