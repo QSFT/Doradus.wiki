@@ -1,3 +1,5 @@
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Doradus Administration: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Doradus Administration) | [Next](https://github.com/dell-oss/Doradus/wiki/Running Doradus Stand-Alone)
+<br>
 Doradus and Cassandra are both pure Java applications and can run on Windows, Linux, and OS X as console applications. On Windows, both can run as Windows services. Doradus can also be embedded within another application, meaning it runs in the same JVM. Though not documented here, Doradus and Cassandra can be set up to run as daemon services on Linux and OS X.
 
 Doradus currently does not have source or binary bundles ready to download. (Coming soon: Maven builds!) The source code is available on Github: see the README file for general information about the project structure. When Doradus is compiled, it assumes a folder structure such as this:
