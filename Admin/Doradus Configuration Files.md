@@ -108,7 +108,7 @@ This causes the JMX port to bind to address 10.1.82.121.
 
 #### Using a Secured Thrift API
 
-As described in the section **Securing the Thrift Protocol**, by default Cassandra’s Thrift API is not secured. Encrypted communication for this protocol is available, but Doradus currently does not support it. Instead, basic user id/password authentication can be added to the Thrift API.
+As described in the section **Securing the Thrift Protocol** under [Cassandra Configuration Files](https://github.com/dell-oss/Doradus/wiki/Cassandra Configuration Files), by default Cassandra’s Thrift API is not secured. Encrypted communication for this protocol is available, but Doradus currently does not support it. Instead, basic user id/password authentication can be added to the Thrift API.
 
 To use basic authentication, Doradus must be configured to use user ID and password that Cassandra will recognize. By default, in the Doradus script `{doradus_home}/bin/doradus-server.bat` sets the following JVM define to identify the file that contains the Cassandra database user ID and password:
 
@@ -129,7 +129,7 @@ Once these parameters are set and Cassandra is appropriately configured, Doradus
 
 ### Configuring Doradus for Clusters
 
-Multiple instances of Cassandra and/or Doradus can be used in the same cluster. As described in the section **Deployment Guidelines**, a recommended practice is to deploy an instance of both Doradus and Cassandra on each node. Then, each Doradus instance should be configured to contact all Cassandra nodes. This provides load balancing and fault tolerance in case a Cassandra node fails.
+Multiple instances of Cassandra and/or Doradus can be used in the same cluster. As described in the section [Deployment Guidelines](https://github.com/dell-oss/Doradus/wiki/Deployment Guidelines), a recommended practice is to deploy an instance of both Doradus and Cassandra on each node. Then, each Doradus instance should be configured to contact all Cassandra nodes. This provides load balancing and fault tolerance in case a Cassandra node fails.
 
 The Cassandra instance(s) to which each Doradus instance connects is defined in the `dbhost` parameter in its `doradus.yaml` file. This parameter should be set to a comma-separated list of host names or (preferably) IP addresses of Cassandra instance hosts. For example:
 
