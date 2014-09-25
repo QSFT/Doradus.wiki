@@ -18,7 +18,7 @@ The protocols used by Doradus and Cassandra and their security considerations ar
 
 * **Doradus JMX API**: Doradus uses the standard Java Management Extensions (JMX) protocol for monitoring and to perform operational functions such as backup and recovery. Though application data is not transferred over the JMX API, access to it can be restricted to prevent unintended operational functions. The JMX API can be secured with authentication and/or TLS.
 
-* **Cassandra API**: There are two application protocols for Cassandra: Thrift and CQL. Doradus can use either protocol: see the section **[Doradus Configuration Files](https://github.com/dell-oss/Doradus/wiki/Doradus Configuration Files)**. Both protocols support TLS for encryption, however Doradus does not yet support this. If protected Doradus-to-Cassandra communication is desired, Doradus can be configured to use simple user/password-based authorization.
+* **Cassandra API**: There are two application protocols for Cassandra: Thrift and CQL. Doradus can use either protocol: see the section [Doradus Configuration Files](https://github.com/dell-oss/Doradus/wiki/Doradus Configuration Files). Both protocols support TLS for encryption, however Doradus does not yet support this. If protected Doradus-to-Cassandra communication is desired, Doradus can be configured to use simple user/password-based authorization.
 
 * **Cassandra JMX API**: Cassandra also uses the JMX protocol for monitoring and to perform certain operational functions. JMX can be configured to require authorization and/or to encrypt data using TLS.
 
