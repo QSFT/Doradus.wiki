@@ -40,13 +40,13 @@ The recommendation best practices for security Doradus and Cassandra protocols a
 
 * **Cluster subset**: Deploy Doradus/Cassandra nodes on a subnet that is restricted from outside access. If applications reside outside of the subset, enable routing rules that restrict access to the Doradus REST API port.
 
-* **Doradus REST API**: Secure the Doradus REST API by configuring it to use TLS. Create a client certificate that is used to restrict access to authorized applications as describe in the section **Securing the Doradus REST API**.
+* **Doradus REST API**: Secure the Doradus REST API by configuring it to use TLS. Create a client certificate that is used to restrict access to authorized applications as describe in the section **Securing the Doradus REST API** under [Doradus Configuration Files](https://github.com/dell-oss/Doradus/wiki/Doradus Configuration Files).
 
-* **Doradus JMX API**: Use basic user ID/password authentication as described in section **Securing the Doradus JMX API**.
+* **Doradus JMX API**: Use basic user ID/password authentication as described in section **Securing the Doradus JMX API** under [Doradus Configuration Files](https://github.com/dell-oss/Doradus/wiki/Doradus Configuration Files).
 
-* **Cassandra Thrift API**: Use basic authentication as described in section **Securing the Thrift Protocol**.
+* **Cassandra Thrift API**: Use basic authentication as described in section **Securing the Thrift Protocol** under [Cassandra Configuration Files](https://github.com/dell-oss/Doradus/wiki/Cassandra Configuration Files).
 
-* **Cassandra JMX API**: Use basic user ID/password authentication as described in section **Securing the Cassandra JMX Protocol**.
+* **Cassandra JMX API**: Use basic user ID/password authentication as described in section **Securing the Cassandra JMX Protocol** under [Cassandra Configuration Files](https://github.com/dell-oss/Doradus/wiki/Cassandra Configuration Files).
 
 * **Doradus and Cassandra configuration files**: Secure the folders in which Doradus and Cassandra are installed, including their bin and conf or config folders.
 
