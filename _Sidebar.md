@@ -24,3 +24,6 @@
 
 [Doradus Administration](https://github.com/dell-oss/Doradus/wiki/Doradus-Administration)
 * [Installing and Running Doradus](https://github.com/dell-oss/Doradus/wiki/Installing and Running Doradus)
+* [Deployment Guidelines](https://github.com/dell-oss/Doradus/wiki/Deployment Guidelines)
+* [Doradus Configuration and Operation](https://github.com/dell-oss/Doradus/wiki/Doradus Configuration and Operation)
+* [Cassandra Configuration and Operation](https://github.com/dell-oss/Doradus/wiki/Cassandra Configuration and Operation)
