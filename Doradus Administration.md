@@ -12,8 +12,6 @@ This document provides configuration and operation guidelines for the Doradus da
 
 The following documents are also available:
 
-* **Doradus Data Model and Query Language**: Provides a detailed description of the core Doradus data model, query language (DQL), and object and aggregate query commands.
-
 * **Doradus OLAP Database**: Describes the features, data model extensions, and REST commands specific to the Doradus OLAP service.
 
 * **Doradus Spider Database**: Describes the features, data model extensions, and REST commands specific to the Doradus Spider service.
