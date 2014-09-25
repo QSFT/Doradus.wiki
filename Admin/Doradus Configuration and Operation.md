@@ -4,3 +4,7 @@
 <hr />
 
 This section provides recommendations for runtime and configuration options for the Doradus server.
+
+* [Runtime Memory](https://github.com/dell-oss/Doradus/wiki/Runtime Memory)
+* [Doradus Configuration Files](https://github.com/dell-oss/Doradus/wiki/Doradus Configuration Files)
+* [Managing Doradus via JMX](https://github.com/dell-oss/Doradus/wiki/Managing Doradus via JMX)
