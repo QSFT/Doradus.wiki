@@ -1,4 +1,7 @@
-## Cassandra Configuration Files
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Doradus Administration: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Expanding the Cluster) | [Next](https://github.com/dell-oss/Doradus/wiki/Hardware Recommendations)
+<br>
+[Deployment Guidelines](https://github.com/dell-oss/Doradus/wiki/Doradus%20OLAP%20Databases): Multi Data Center Deployments
+<hr />
 
 The following are the primary Cassandra configuration files in the `{cassandra_home}/conf` folder:
 
