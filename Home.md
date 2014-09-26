@@ -2,13 +2,21 @@ Welcome to the Doradus wiki! Below are links to topics about Doradus. We'll add 
 
 See the README file in the root folder for an overview of Doradus and general information such as how to build Doradus, dependencies, and how to start the server. More pages with client examples are coming -- links to these will be posted here.
 
-# General Information
+# Background Information
 
 - Doradus History: [The Doradus Story](https://github.com/dell-oss/Doradus/wiki/The-Doradus-Story)
 - Contributors: [Doradus Contributors](https://github.com/dell-oss/Doradus/wiki/Contributors)
-- Doradus OLAP: [Wiki Pages](https://github.com/dell-oss/Doradus/wiki/Doradus%20OLAP%20Databases)
 
-Wiki pages for Doradus Spider and Doradus Administration are coming!
+We'll add more background pages over time.
+
+# Wiki Pages
+
+The [docs](https://github.com/dell-oss/Doradus/tree/master/docs) folder has PDF versions of our latest docs, but you can browse the same information as  wiki pages. Here are the root wiki pages of the major Doradus subjects:
+
+- [Doradus OLAP](https://github.com/dell-oss/Doradus/wiki/Doradus%20OLAP%20Databases)
+- [Doradus Spider](https://github.com/dell-oss/Doradus/wiki/Doradus-Spider-Databases)
+- [Doradus Administration](https://github.com/dell-oss/Doradus/wiki/Doradus-Administration)
+
 
 # New in v2.2
 
@@ -16,7 +24,7 @@ We're proud to announce the release of Doradus version 2.2 (v2.2). Here's a summ
 
 ## OpenShift Cartridge
 
-Doradus is available as an [OpenShift](https://www.openshift.com/) cartridge! See the Github project [doradus-openshift-quickstart](https://github.com/dell-oss/doradus-openshift-quickstart) for cartridge scripts and instructions. This experimental project allows you to create do-it-yourself (DIY) cartridge that runs a single Doradus+Cassandra instance.
+Doradus is available as an [OpenShift](https://www.openshift.com/) cartridge! See the Github project [doradus-openshift-quickstart](https://github.com/dell-oss/doradus-openshift-quickstart) for cartridge scripts and instructions. This experimental project allows you to create a do-it-yourself (DIY) cartridge that runs a single Doradus+Cassandra instance.
 
 ## OLAP
 - Several memory and performance improvements have been made, allowing data to be loaded faster with less memory. In one internal load test, we can load **1 billion objects** at an average rate of **500,000 objects/second** -- on a single node!
@@ -38,8 +46,6 @@ Doradus is available as an [OpenShift](https://www.openshift.com/) cartridge! Se
 - Doradus is now tested with the Cassandra 2.0.x release. Tests show that upgrading Cassandra alone yields a roughly 6% improvement in load performance.
 - Doradus now supports the CQL API for communication with Cassandra. See the [Doradus Administrator documentation](https://github.com/dell-oss/Doradus/blob/master/docs/Doradus%20Spider%20Database.pdf) for configuration and caveats.
 - The PDF documentation is now complemented by a growing base of online Wiki pages. This work is ongoing, but check out the [Doradus OLAP Wiki pages](https://github.com/dell-oss/Doradus/wiki/Doradus%20OLAP%20Databases), which are up-to-date for the v2.2 release.
- 
-More good stuff happening -- stay tuned!
 
 # License
 

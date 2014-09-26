@@ -37,9 +37,11 @@ The following sections look more closely at explicit quantifiers in certain inst
 
 Explicit quantifiers can be used with a single MV scalar as shown in these examples:
 
-`ANY(Tags) = Confidential
+````
+ANY(Tags) = Confidential
 ALL(Tags) : (Priority, Internal)
-NONE(Tags) = "Do Not Forward"`
+NONE(Tags) = "Do Not Forward"
+````
 
 In the first example, the `ANY` quantifier acts the same as if no explicit quantifier was given. That is, an object is selected if *at least one *`Tags` value is `Confidential`. In the second example, *all* of an object's `Tags` values must have one of the terms in the set {`Priority`, `Internal`} in order to be selected. In the last example, *none* of the object's* *`Tags` can equal the value `"Do Not Forward"` (case-insensitive). The `NONE` quantifier is true if the quantified field is null.
 
@@ -47,17 +49,21 @@ In the first example, the `ANY` quantifier acts the same as if no explicit quant
 
 Explicit quantification is allowed on SV scalars. An SV scalar is treated as a set of zero or one value, otherwise it is treated the same as an MV scalar. Strictly speaking, quantifiers are not needed on SV scalars because simple comparisons produce the same results. For example:
 
-`ANY(Name) = Fred	// same as Name = Fred
+````
+ANY(Name) = Fred	// same as Name = Fred
 ALL(Name) = Fred	// same as Name = Fred
-NONE(Name) = Fred	// same as NOT Name = Fred`
+NONE(Name) = Fred	// same as NOT Name = Fred
+````
 
 ### Quantifiers on Link Fields
 
 When a clause’s comparison field is a single link field, explicit quantifiers have similar semantics as with MV scalars. Examples:
 
-`ANY(Manager) = ABC
+````
+ANY(Manager) = ABC
 ALL(DirectReports) = (DEF, GHI) // same as ALL(DirectReports) IN (DEF, GHI)
-NONE(MessageAddresses) = XYZ`
+NONE(MessageAddresses) = XYZ
+````
 
 The first case is the same as implicit quantification: an object is selected if it has at least one `Manager` whose object ID is `ABC`. In the second case, the object is selected all `DirectReports` values point to either of the objects with IDs `DEF` or `GHI`. In the third example, the object must not have any `MessageAddresses` values equal to `XYZ`.
 
@@ -65,7 +71,9 @@ The first case is the same as implicit quantification: an object is selected if 
 
 Special semantics are applied when a link path is used with the `IS NULL` clause. When quantified with `ANY`, a link path is null if the resulting value set is empty. In the following example, each link is implicitly qualified with `ANY`:
 
-`InternalRecipients.Person.LastName IS NULL`
+````
+InternalRecipients.Person.LastName IS NULL
+````
 
 This clause is true for a perspective object if:
 
@@ -79,27 +87,37 @@ In other words, if at least one `InternalRecipients.Person.LastName` exists, `IS
 
 If a link path used with `IS NULL` is quantified with `ALL`, the clause is true only if (1) the quantified portion of the path is not empty but (2) the remainder of the path produces an empty set. For example:
 
-`ALL(InternalRecipients).Person.LastName IS NULL`
+````
+ALL(InternalRecipients).Person.LastName IS NULL
+````
 
 This clause is true if `InternalRecipients` is not null but `Person.LastName` is null for every `InternalRecipients` value. Either `Person` can be null or a `Person`’s `LastName` can be null to satisfy the second condition. Alternatively, consider this `ALL` quantification:
 
-`ALL(InternalRecipients.Person).LastName IS NULL`
+````
+ALL(InternalRecipients.Person).LastName IS NULL
+````
 
 In this case, `InternalRecipients` cannot be null, at least one `InternalRecipients` must have a `Person`, but no `Person` objects have a `LastName`. Essentially, `ALL` adds an existential requirement to the quantified portion of the link path.
 
 If the quantifier `NONE` is used, the quantified portion of the link path can be empty. For example:
 
-`NONE(InternalRecipients).Person.LastName IS NULL`
+````
+NONE(InternalRecipients).Person.LastName IS NULL
+````
 
 This clause is true for an object if either `InternalRecipients` is null or if `LastName` is not null for every `InternalRecipients.Person`.
 
 When a quantified `IS NULL` clause is negated, it selects the opposite objects than without negation. This means that all objects selected by the following clause:
 
-`Q(X).Y IS NULL`
+````
+Q(X).Y IS NULL
+````
 
 are selected by the clause:
 
-`NOT Q(X).Y IS NULL`
+````
+NOT Q(X).Y IS NULL
+````
 
 where `Q` is a quantifier and `X` and `Y` are field paths.
 
@@ -113,19 +131,27 @@ Doradus Spider allows quantifiers (`ANY`, `ALL`, and `NONE`) on group fields. Gr
 
 When a group field is quantified, the quantifier is applied to the union of the leaf field values. That is, the quantifier Q on the group field G:
 
-`Q(G)`
+````
+Q(G)
+````
 
 This is interpreted as:
 
-`Q(*union*(F1, F2, ..., Fn))`
+````
+Q(*union*(F1, F2, ..., Fn))
+````
 
 In our example `Msgs` schema, the `Message` table’s group field `Participants` contains three links that all refer to the `Participant` table: `ExternalRecipients`, `InternalRecipients`, and `Sender`. Consider the following query:
 
-`ANY(Participants.ReceiptDate) = [2013-01-01 TO 2013-01-31]`
+````
+ANY(Participants.ReceiptDate) = [2013-01-01 TO 2013-01-31]
+````
 
 This is evaluated as the following equivalent expression:
 
-`ANY(*union*(ExternalRecipients, InternalRecipients, Sender).ReceiptDate) = [2013-01-01 TO 2013-01-31]`
+````
+ANY(*union*(ExternalRecipients, InternalRecipients, Sender).ReceiptDate) = [2013-01-01 TO 2013-01-31]
+````
 
 The "union" function does not actually exist – it is shown for illustrative purposes. It semantically combines all link values into a single set. If any linked object has a `ReceiptDate` within the given range, the entire expression is true. The `ANY` quantifier is false when all three links are null since `ANY` on an empty set is false.
 
@@ -135,6 +161,8 @@ If `NONE` is used, the overall expression is true if none of the objects in the 
 
 Quantifiers can also be used on group fields whose leaf fields are scalars of the same type. In the example schema, the `Person` table’s `Location` field is a group containing the scalar text fields `Department` and `Office`. The following query:
 
-`GET /Msgs/Person/_query?q=NONE(Location):Sales`
+````
+GET /Msgs/Person/_query?q=NONE(Location):Sales
+````
 
 Finds people for which neither `Department` nor `Office` contains the term `Sales`.

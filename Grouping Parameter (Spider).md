@@ -9,7 +9,9 @@ When a grouping parameter is provided, it causes the aggregate query to compute 
 
 Without a grouping parameter, an aggregate query returns a single value: the metric function computed across all selected objects. Consider the following aggregate query URI REST command:
 
-`GET /Msgs/Message/_aggregate?m=MAX(Size)`
+````
+GET /Msgs/Message/_aggregate?m=MAX(Size)
+````
 
 This aggregate query returns the largest `Size` value among all messages. The response in XML is:
 
@@ -29,11 +31,15 @@ As shown, an `aggregate` element lists the parameters used for the aggregate que
 
 When the grouping field is multi-valued with respect to the perspective table, the metric is applied across all values for each perspective object. For example, in this query:
 
-`GET /Msgs/Message/_aggregate?m=COUNT(Tags)`
+````
+GET /Msgs/Message/_aggregate?m=COUNT(Tags)
+````
 
 If `Tags` is an MV scalar, all values for each message are counted, so the total returned may be more than the number of objects. Furthermore, an object related to a perspective object may be processed more than once. Consider this query:
 
-`GET /Msgs/Message/_aggregate?m=COUNT(ExternalRecipients.MessageAddress.Domain)`
+````
+GET /Msgs/Message/_aggregate?m=COUNT(ExternalRecipients.MessageAddress.Domain)
+````
 
 Some messages are likely to have multiple external recipients linked to the same domain. Therefore, `ExternalRecipients.MessageAddress.Domain` will count the same domain multiple times for those messages.
 
@@ -41,7 +47,7 @@ Some messages are likely to have multiple external recipients linked to the same
 
 When the grouping parameter consists of a single grouping field, objects are divided into sets based on the distinct values found for the grouping field. A separate metric value is computed for each group. For example, this aggregate query uses a single-valued scalar as the grouping field:
 
-`GET /Msgs/Message/_aggregate?m=MAX(Size)&f=Tags`
+	GET /Msgs/Message/_aggregate?m=MAX(Size)&f=Tags
 
 The Tags field logically partitions objects into groups: one for each field value. Each object is included in each group for which is has a Tags value. If an object has no Tags value, it is placed in a (null) group. The maximum Size is then computed for each group. A typical result in XML is shown below:
 
@@ -64,6 +70,7 @@ The Tags field logically partitions objects into groups: one for each field valu
 			</group>
 		</groups>
 	</results>
+
 
 In JSON:
 
@@ -93,7 +100,9 @@ For grouped aggregate queries, the `results` element contains a `groups` element
 
 By default, aggregate query group results use the fully-qualified path name of each grouping field. You can shorten the output result by using an *alias* for each grouping field. The alias name is used instead of the fully-qualified name. For example:
 
-`GET /Msgs/Message/_aggregate?m=COUNT(*)&f=TOP(3,Sender.Person.Name)`
+````
+GET /Msgs/Message/_aggregate?m=COUNT(*)&f=TOP(3,Sender.Person.Name)
+````
 
 This query produces a result such as the following:
 
@@ -118,10 +127,11 @@ This query produces a result such as the following:
 		</groups>
 	</results>
 
-
 The fully-qualified field name `Sender.Person.Name` is used for the field parameter in each group element. An alias can be substituted for a grouping field by appending `AS *name*` to the grouping field. Example:
 
-`GET /Msgs/Message/_aggregate?m=COUNT(*)&f=TOP(3,Sender.Person.Name) AS Name`
+````
+GET /Msgs/Message/_aggregate?m=COUNT(*)&f=TOP(3,Sender.Person.Name) AS Name
+````
 
 The alias Name is used in the output as shown below:
 
@@ -152,7 +162,9 @@ When many groups are returned and/or the grouping field name is long, the alias 
 
 The grouping parameter can list multiple grouping expressions to form multi-level grouping. Each grouping expression must be a *path* from the perspective table to a link or scalar field. Below is an example multi-level aggregate query:
 
-`GET /Msgs/Message/_aggregate?m=COUNT(*)&f=TRUNCATE(SendDate,DAY),Tags`
+````
+GET /Msgs/Message/_aggregate?m=COUNT(*)&f=TRUNCATE(SendDate,DAY),Tags
+````
 
 In this example, `TRUNCATE(SendDate,DAY)` is the top-level grouping field and `Tags` is the second-level grouping field. The query creates groups based on the cross-product of all grouping field values, and a metric is computed for each combination for which at least one object has a value. A perspective object is included in the metric computation for each group for which it has actual values. A `summary` value is computed for each non-leaf group, and a `totalobjects` value is computed for the top-level group. An example result in XML is shown below:
 
@@ -264,11 +276,15 @@ Doradus Spider supports a special grouping feature called *composite* grouping. 
 
 Composite grouping is requested by using a special grouping parameter instead of the normal grouping parameter. For example, consider the following URI aggregate query:
 
-`GET /Msgs/Message/_aggregate?m=COUNT(*)&f=TRUNCATE(SendDate,DAY),Tags`
+````
+GET /Msgs/Message/_aggregate?m=COUNT(*)&f=TRUNCATE(SendDate,DAY),Tags
+````
 
 Composite grouping can be requested for this 2-level query by using the `&cf` parameter instead of `&f`:
 
-`GET /Msgs/Message/_aggregate?m=COUNT(*)&cf=TRUNCATE(SendDate,DAY),Tags`
+````
+GET /Msgs/Message/_aggregate?m=COUNT(*)&cf=TRUNCATE(SendDate,DAY),Tags
+````
 
 A typical result for this 2-level aggregate query in XML is shown below:
 
@@ -398,7 +414,9 @@ Composite grouping is only meaningful for multi-level grouping.
 
 Doradus Spider allows the aggregate query grouping parameter to consist of multiple *grouping sets*. Each grouping set is enclosed in a `GROUP` function; multiple grouping sets are separated by commas. This feature is known as *compound* grouping. The general syntax is:
 
-`GROUP(<expression 1>),GROUP(<expression 2>),...,GROUP(<expression n>)`
+````
+GROUP(<expression 1>),GROUP(<expression 2>),...,GROUP(<expression n>)
+````
 
 Each `<expression n>` parameter must use one of the following forms:
 
@@ -674,33 +692,33 @@ As shown above in the `<100` group, if no selected object has a value that falls
 
 In an aggregate query, normally all values of a scalar grouping field are used to create groups. For example:
 
-`GET /Email/Message/_aggregate?f=Tags&...`
+	GET /Email/Message/_aggregate?f=Tags&...
 
 All values of the `Tags` field for selected objects are used to create grouping fields. To eliminate specific values from being used for grouping—without affecting the selection of the owning object—the `EXCLUDE` function can be used:
 
-`GET /Email/Message/_aggregate?f=Tags.EXCLUDE('Confidential, 'Internal')&...`
+	GET /Email/Message/_aggregate?f=Tags.EXCLUDE('Confidential, 'Internal')&...
 
 When the grouping field is a text field, the values passed to the EXCLUDE function are whole, case-insensitive values—not terms—and must be enclosed in quotes. In the example above, groups matching the value Confidential or Internal or case variations of these are excluded. The values used for text scalars can contain wildcards ? and *. For example:
 
-`GET /Email/Message/_aggregate?f=Tags.EXCLUDE('*sam?')&...`
+	GET /Email/Message/_aggregate?f=Tags.EXCLUDE('*sam?')&...
 
 This aggregate query excludes all groups that end with the `sam*x*`, where `x` is any letter, or case variations of this sequence.
 
 To generate only groups that match specific scalar values—without affecting the selection of the owning object—the `INCLUDE` function can be used:
 
-`GET /Email/Message/_aggregate?f=Tags.INCLUDE('Confidential, 'Internal')&...`
+	GET /Email/Message/_aggregate?f=Tags.INCLUDE('Confidential, 'Internal')&...
 
 The only groups generated are those matching `Confidential` and `Internal` and case variations of these; all other values are skipped. Again, when the grouping field is a text scalar, the value must be enclosed in quotes, and it can contain wildcards `?` and `*`.
 
 The values passed to `INCLUDE` and `EXCLUDE `must be compatible with the corresponding scalar type field: integers for `integer` or `long` fields, Booleans for `boolean` fields, etc. Additionally, the keyword `NULL` (uppercase) can be used to include or exclude the `(null)` group normally generated when at least one object has a null value for the grouping field. Example:
 
-`GET /Email/Message/_aggregate?f=Tags.EXCLUDE(NULL)&...`
+	GET /Email/Message/_aggregate?f=Tags.EXCLUDE(NULL)&...
 
 #### TERMS Function
 
 Groups can be created from the *terms* used within a specific field. The general format of the `TERMS` function is:
 
-`TERMS(<field name> [, (<stop term 1> <stop term 2> ...)])`
+	TERMS(<field name> [, (<stop term 1> <stop term 2> ...)])
 
 Any predefined scalar field can be used, but `TERMS` is most effective with text fields. The optional *stop term* list is a list of terms, enclosed in parentheses, that are excluded from the unique set of terms found within the specified field.
 
@@ -783,7 +801,7 @@ If the terms "sundae" and “tillage” were considered uninteresting, they coul
 
 By default, all group values are returned at each grouping level, and the groups are returned in ascending order of the grouping field value. The `TOP` and `BOTTOM` functions can be used to return groups in the order of the metric value. Optionally, they can also be used to limit the number of groups returned to the *highest* or *lowest* metric values. The `TOP` and `BOTTOM` functions *wrap* a grouping field expression and specify a *limit* parameter. For example:
 
-`GET /Msgs/Message/_aggregate?m=SUM(Size)&f=TOP(3,InternalRecipients.Person.Name)`
+	GET /Msgs/Message/_aggregate?m=SUM(Size)&f=TOP(3,InternalRecipients.Person.Name)
 
 The first parameter to TOP/BOTTOM is the limit value; the second parameter is the grouping field expression. This aggregate query sums the `Size` field of message objects, grouped by internal recipient names, but it only returns the groups with the three highest `SUM` values. Typical results for the example above in XML:
 
@@ -840,13 +858,13 @@ When the limit parameter is 0, all groups are returned, but they are returned in
 
 When the aggregate query has multiple grouping fields, a `TOP` or `BOTTOM` function can be used with each grouping field. In secondary groups, `TOP` and `BOTTOM` return groups whose metric values are computed relative to their parent groups. Below is an example aggregate query 2-level grouping using `TOP` for the outer level and `BOTTOM` for the inner level:
 
-`GET /Msgs/Message/_aggregate?m=COUNT(*)&f=TOP(3,Sender.Person),BOTTOM(2,TRUNCATE(SendDate,DAY))`
+	GET /Msgs/Message/_aggregate?m=COUNT(*)&f=TOP(3,Sender.Person),BOTTOM(2,TRUNCATE(SendDate,DAY))`
 
 #### TRUNCATE Function
 
 The `TRUNCATE` function truncates a timestamp field to a given granularity, yielding a value that can be used as a grouping field. Before the timestamp field is truncated, the `TRUNCATE` function can optionally *shift* the value to another time first. The syntax for the function is:
 
-`TRUNCATE(<timestamp field>, <precision> [, <time shift>])`
+	TRUNCATE(<timestamp field>, <precision> [, <time shift>])
 
 For example:
 
@@ -871,11 +889,11 @@ The <precision> value must be one of the following mnemonics:
 
 The optional <time shift> parameter adds or subtracts a specific amount to each object’s timestamp value before truncating it to the requested granularity. Optionally, the parameter can be quoted in single or double quotes. The syntax of the <time shift> parameter is:
 
-`<timezone> | <GMT offset>`
+	<timezone> | <GMT offset>
 
 Where <GMT offset> uses the same format as the NOW function:
 
-`GMT<sign><hours>[:<minutes>]`
+	GMT<sign><hours>[:<minutes>]
 
 The meaning of each format is summarized below:
 
@@ -911,7 +929,6 @@ When a grouping field uses the `TRUNCATE` function, the truncated value is used 
 		<summary>6030</summary>
 	</results>
 
-
 In JSON:
 
 	{"results": {
@@ -941,13 +958,13 @@ In JSON:
 
 When a text field is used as a grouping field in an aggregate query, *actual* field values are used to form each group value. For example, in this query:
 
-`.../_aggregate?m=COUNT(*)&f=Extension&...`
+	.../_aggregate?m=COUNT(*)&f=Extension&...
 
 If the field `Extension` has identical but differently-cased values such as ".jpg" and “.JPG”, a group is created for each one and the metric function (`COUNT`) is applied to each one.
 
 When a text field is used as the grouping field, values can be case-normalized as they are used as grouping field values. This can be done with the `UPPER` and `LOWER` functions, which translate each text field accordingly as it is sorted into aggregated groups. Example:
 
-`.../_aggregate?m=COUNT(*)&f=LOWER(Extension)&...`
+	.../_aggregate?m=COUNT(*)&f=LOWER(Extension)&...
 
 This causes the `Extension` field to be down-cased before it is sorted into its metric group. Hence, both values ".jpg" and “.JPG” are counted in a single group.
 

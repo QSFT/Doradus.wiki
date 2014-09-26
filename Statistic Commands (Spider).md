@@ -9,13 +9,13 @@ Once declared, statistics do not have a value until they are automatically refre
 
 All statistics owned by a given table can be explicitly refreshed by issuing the following REST command:
 
-`PUT /{application}/{table}/_statistics/_refresh`
+	PUT /{application}/{table}/_statistics/_refresh
 
 Where `{application}` is the Spider application name and `{table}` is the table name whose statistics are to be refreshed. This command is allowed on all Spider applications, though it is a no-op if the table does not own any statistics. It returns a `200 OK` response with no response message.
 
 Alternatively, a single statistic can be explicitly refreshed using the following command:
 
-`PUT /{application}/{table}/_statistics/{stat}/_refresh`
+	PUT /{application}/{table}/_statistics/{stat}/_refresh
 
 Where `{stat}` is the statistic’s name. An error is returned if the given statistic name is unknown. Otherwise, it returns a `200 OK` response.
 
@@ -75,15 +75,15 @@ As shown, the response indicates if each statistic has been refreshed and if so 
 
 A statistic’s metric value(s) are retrieved with the following REST command:
 
-`GET /{application}/{table}/_statistics/{stat}?{params}`
+	GET /{application}/{table}/_statistics/{stat}?{params}
 
 Where `{application}` is the Spider application name, `{table}` is the table name that owns the statistic, and `{stat}` is the statistic’s name. If the `{params}` parameter is omitted, all of the statistic’s metric values are retrieved. If the statistic has a grouping parameter, `{params}` can be used to retrieve a subset of the available metrics corresponding to specific groups. The value for `{params}` is an ampersand-separated list of `GROUP` functions that use one of the following patterns:
 
-`GROUP(n):<range>`
+	GROUP(n):<range>
 
 or:
 
-`GROUP(n)=<value>`
+	GROUP(n)=<value>
 
 where `n` is a group level and `:<range>` and `=<value>` are expressions to select a range of values or a single value for the corresponding groups.
 
@@ -105,7 +105,7 @@ Examples for fetching global and grouped statistics that have values are shown i
 
 If the statistic has no grouping parameter, no `{params}` are allowed; the single metric value computed is returned. For example:
 
-`GET /Msgs/Message/_statistics/TotalCount`
+	GET /Msgs/Message/_statistics/TotalCount
 
 This command returns the statistic’s single metric value in a `results` group as shown below in XML:
 
@@ -118,7 +118,7 @@ In JSON:
 
 	{"results": {
 		"statistic": {"metric": "COUNT(*)", "name": "TotalCount"},
-		"value":"6030"
+		"value": "6030"
 	}}
 
 As shown, the `statistic` definition is returned for reference. The global metric value is returned in a `value` element.
@@ -127,7 +127,7 @@ As shown, the `statistic` definition is returned for reference. The global metri
 
 When a statistic has a grouping parameter, by default the metric values for all group levels are returned in the response. For example:
 
-`GET /Msgs/Message/_statistics/EmailsPerDay`
+	GET /Msgs/Message/_statistics/EmailsPerDay
 
 This returns all groups in the `EmailsPerDay` statistics such as those shown below in XML:
 
@@ -169,7 +169,7 @@ These results are very similar to those returned if the equivalent aggregate que
 
 A subset of the available groups can be fetched by passing a `GROUP` parameter that selects the desired group(s). For example, to fetch the computation of the group "2010-07-17 00:00:00" only:
 
-`GET /Msgs/Message/_statistics/EmailsPerDay?GROUP(1)="2010-07-17 00:00:00"`
+	GET /Msgs/Message/_statistics/EmailsPerDay?GROUP(1)="2010-07-17 00:00:00"
 
 The value of the `GROUP` function must be compatible with the grouping field type. In this case, it is a timestamp value because the grouping field is a timestamp field. A subset response is returned such as the following:
 

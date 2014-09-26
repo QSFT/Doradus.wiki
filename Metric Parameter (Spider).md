@@ -4,7 +4,7 @@
 <hr />
 The metric parameter is a comma-separated list of *metric functions*. Each function performs a statistical calculation on a scalar or link field. The general syntax of a metric function is:
 
-*`function*(*field*)`
+*function*(*field*)
 
 Where *function* is a metric function name and *field* defines what the metric function is computed on. The field must be a scalar or link defined in the application’s schema. It can belong to the perspective table, or it can be a path to a field linked to the perspective table (e.g., ``DirectReports.Name``). The supported metric functions are summarized below:
 

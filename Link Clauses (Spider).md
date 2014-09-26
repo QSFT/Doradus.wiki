@@ -50,15 +50,13 @@ In order, these examples are interpreted as follows:
 
 Sometimes we need multiple selection clauses for the objects in a link path, but we need the clauses to be "bound" to the same instances. To illustrate this concept, consider this query: Suppose we want to find messages where an internal recipient is within the R&D department and in an office in Kanata. We might try to write the query like this:
 
-`// Doesn't do what we want
-GET /Msgs/Message/_query?q=InternalRecipients.Person.Department='R&D' AND
-	InternalRecipients.Person.Office='Kanata'`
+	// Doesn't do what we want
+	GET /Msgs/Message/_query?q=InternalRecipients.Person.Department='R&D' AND InternalRecipients.Person.Office='Kanata'`
 
 But the problem is that the two `InternalRecipients.Person` paths are separately quantified with `ANY`, so the query will return messages that have at least one internal recipient in R&D (but not necessarily in Kanata) while another internal recipient is in Kanata (but not necessarily in R&D). It might be tempting to quantify the two `InternalRecipient.Person` paths with `ALL`:
 
 	// Still not what we want
-	GET /Msgs/Message/_query?q=ALL(InternalRecipients.Person).Department='R&D' AND
-		ALL(InternalRecipients.Person).Office='Kanata'
+	GET /Msgs/Message/_query?q=ALL(InternalRecipients.Person).Department='R&D' AND ALL(InternalRecipients.Person).Office='Kanata'
 
 Now the problem is that the query won't select messages that have one or more internal recipients who are not in R&D/Kanata, even though there might be another recipient who is.
 
@@ -66,43 +64,59 @@ What we really need is for the two `InternalRecipient.Person` clauses to be *bou
 
 The `WHERE` filter can be used for this scenario, as shown below:
 
-`GET /Msgs/Message/_query?q=InternalRecipients.Person.WHERE(Department='R&D' AND Office='Kanata')`
+````
+GET /Msgs/Message/_query?q=InternalRecipients.Person.WHERE(Department='R&D' AND Office='Kanata')
+````
 
 The `WHERE` function is appended to the portion of the link path for which we need multiple selection clauses, and the clauses are specified as a parameter. The field names referenced in the `WHERE` expression are qualified to the object to the left of the `WHERE` clause. In the example above, `Department` and `Office` are qualified to `Person`, so they must be fields belonging to those objects. Note that implicit quantification takes places in the example above, hence it is identical to the following query:
 
-`GET /Msgs/Message/_query?q=ANY(InternalRecipients.Person).WHERE(Department='R&D' AND Office='Kanata')`
+````
+GET /Msgs/Message/_query?q=ANY(InternalRecipients.Person).WHERE(Department='R&D' AND Office='Kanata')
+````
 
 ### Outer WHERE Filter
 
 The `WHERE` filter usually follows a link name to select *related* objects connected via that link. However, a link path can begin when a `WHERE` filter, in which case it selects *perspective* objects. For example:
 
-`GET /Msgs/Person/_query?q=WHERE(Department:sales)`
+````
+GET /Msgs/Person/_query?q=WHERE(Department:sales)
+````
 
 This `WHERE` filter selects perspective objects, in this case `Person`. The query above is identical to the following:
 
-`GET /Msgs/Person/_query?q=Department:sales`
+````
+GET /Msgs/Person/_query?q=Department:sales
+````
 
 The *scope* of an outer `WHERE` filter remains at the perspective object. Hence, multiple, outer `WHERE` filters can be chained together as in the following example:
 
-`GET /Msgs/Person/_query?q=WHERE(Department:sales).WHERE(Office:aliso)`
+````
+GET /Msgs/Person/_query?q=WHERE(Department:sales).WHERE(Office:aliso)
+````
 
 The outer `WHERE` filters are AND-ed together, so the example above is identical to this query:
 
-`GET /Msgs/Person/_query?q=Department:sales AND Office:aliso`
+````
+GET /Msgs/Person/_query?q=Department:sales AND Office:aliso
+````
 
 Outer `WHERE` filters allow aliases to be defined as link paths that can be used in multiple contexts. For example, assume the following alias is defined:
 
-`"Person": {
-aliases: {
-"$SalesPeople": {"expression": "WHERE(Department:sales)"}
+````
+"Person": {
+	aliases: {
+		"$SalesPeople": {"expression": "WHERE(Department:sales)"}
+	}
+	...
 }
-...
-}`
+````
 
 The alias `$SalesPeople` can be used as a selection expression or link filter whenever the expression scope is `Person`. For example, the alias can be used in the following queries:
 
-`GET /Msgs/Person/_query?q=$SalesPeople
+````
+GET /Msgs/Person/_query?q=$SalesPeople
 GET /Msgs/Person/_query?q=$SalesPeople.WHERE(Office:aliso)
-GET /Msgs/Message/_query?q=Sender.Person.$SalesPeople`
+GET /Msgs/Message/_query?q=Sender.Person.$SalesPeople
+````
 
 In the first two cases, the aliases expression `WHERE(Department:sales)` filters perspective `Person` objects. In the third case, the expression filters `Person` objects connected to a perspective `Message` object via `Sender.Person`.

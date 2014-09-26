@@ -1,4 +1,4 @@
-[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Spider Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Statistic-Commands (Spider)) 
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Spider Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Statistic-Commands (Spider) 
 <br>
 [Spider REST Commands](https://github.com/dell-oss/Doradus/wiki/Spider-REST-Commands): Task Management Commands
 <hr />
@@ -17,7 +17,7 @@ As described in the section [Application Management Commands](https://github.com
 
 A data cleanup task is started by issuing the following REST command:
 
-`POST /_tasks/{application}/{table}/{task}/{field}[?{params}]`
+	POST /_tasks/{application}/{table}/{task}/{field}[?{params}]
 
 Where:
 
@@ -39,7 +39,7 @@ The possible values for `{task}` and the associated cleanup task process are des
 
 Examples:
 
-`POST /_tasks/Msgs/Message/delete-link/ExternalRecipients`
+	POST /_tasks/Msgs/Message/delete-link/ExternalRecipients
 
 or:
 
@@ -60,7 +60,7 @@ For case 2), the delete-link task should be given one link as the `{field}` para
 
 Example:
 
-`POST /_tasks/Msgs/Message/delete-scalar/ThreadID`
+	POST /_tasks/Msgs/Message/delete-scalar/ThreadID
 
 This cleanup task deletes all values and all index data for a scalar field. It can be used to remove obsolete data for a deleted scalar, or it can be used to nullify values for a current scalar (e.g., if its type has changed). The specified `{field}` does not have to exist in the current schema. The cleanup tasks scans all objects in the table and removes both field values and index data found for the field.
 
@@ -68,7 +68,7 @@ This cleanup task deletes all values and all index data for a scalar field. It c
 
 Example:
 
-`POST /_tasks/Msgs/Message/re-index/Tags`
+	POST /_tasks/Msgs/Message/re-index/Tags
 
 This cleanup task can be used for a scalar field whose type has changed. This includes scalar fields that were originally undeclared in the schema, assigned values (which were indexed with the `TextAnalyzer`), and later declared in the schema with a type other than Text. The specified `{field}` must be defined in the current schema, and it must be a scalar field. The cleanup task scans all existing object values and re-indexes the field with the analyzer currently defined for it.
 
@@ -138,7 +138,7 @@ In JSON:
 
 As shown, each task has a hierarchical name that follows the format:
 
-`{application}/{table}/{task}[/{name}]`
+	{application}/{table}/{task}[/{name}]
 
 `{task}` can be one any of the scheduled task types (`data-aging`, `data-checks`, or `stat-refresh`) or an on-demand task type (`delete-link`, `delete-scalar`, or `re-index`). The `{name}` is a statistic name for the `stat-refresh` task or the scalar or link field name for an on-demand cleanup task. For schedulable tasks, the respons includes the `schedule` definition of each task.
 

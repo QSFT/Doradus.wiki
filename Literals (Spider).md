@@ -95,4 +95,4 @@ In a string, the characters `?` and `*` are treated as wildcards as they are in 
 
 * `\uNNNN`: This escape sequence can be used for any Unicode character. `NNNN` must consist of four hex characters 0-F.
 
-For example, the string `"Hello!World"` can also be specified as "`Hello\u0021World"`.
+For example, the string `"Hello!World"` can also be specified as `"Hello\u0021World"`.

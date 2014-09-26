@@ -12,7 +12,7 @@ Scalar fields store simple data such as numbers or text. A single-valued (SV) sc
 
 * **Boolean**: A logical *true* or *false* value.
 
-* **Integer **and **Long**: A signed 64-bit integer value. These two types are synonyms. 
+* **Integer** and **Long**: A signed 64-bit integer value. These two types are synonyms. 
 
 * **Float**: A 32-bit floating-point value.
 

@@ -41,4 +41,4 @@ This example demonstrates several deployment features:
 
 * Cassandra can be configured to know which nodes are in the same *rack* and which racks are in the same *data center*. With this knowledge, Cassandra uses replication strategies to balance network bandwidth and recoverability from node-, rack-, and data center-level failures.
 
-Details on installing and configuring Doradus/Cassandra clusters are provided in the **Doradus Administration **document.
+Details on installing and configuring Doradus/Cassandra clusters are provided in the **Doradus Administration** document.
