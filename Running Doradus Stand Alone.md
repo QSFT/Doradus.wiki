@@ -15,7 +15,9 @@ This is assumes Java 1.7 is visible in the script’s `path`. The files `doradus
 
 Most `doradus.yaml` parameters can be overridden with command line arguments by prepending a "-" to the parameter name. For example, `doradus.yaml` defines `restport: 1123`, which sets the REST API listening port number. To override this to 5711, add the command line argument:
 
-`java -cp "../lib/*:../config/*" com.dell.doradus.core.DoradusServer **-restport 5711**`
+<pre>
+java -cp "../lib/*:../config/*" com.dell.doradus.core.DoradusServer <b>-restport 5711</b>
+</pre>
 
 On Windows, Doradus can also be installed and managed as a service using the Apache Commons Daemon component. See [http://commons.apache.org/proper/commons-daemon/procrun.html](http://commons.apache.org/proper/commons-daemon/procrun.html) for more information.
 
