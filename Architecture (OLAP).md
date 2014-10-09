@@ -34,4 +34,4 @@ This example demonstrates several deployment features:
 - Each Doradus instance is typically configured to use all *network near* Cassandra instances. This allows it to distribute requests to local Cassandra instances, providing automatic failover should a Cassandra instance fail.
 - Cassandra can be configured to know which nodes are in the same rack and which racks are in the same *data center*. With this knowledge, Cassandra uses replication strategies to balance network bandwidth and recoverability from node-, rack-, and data center-level failures.
 
-Details on installing and configuring Doradus/Cassandra clusters are provided in the **Doradus Administration** document.
+Details on installing and configuring Doradus/Cassandra clusters are provided in the [Doradus Administration](https://github.com/dell-oss/Doradus/wiki/Doradus-Administration) document.
