@@ -19,6 +19,12 @@ Most `doradus.yaml` parameters can be overridden with command line arguments by 
 java -cp "../lib/*:../config/*" com.dell.doradus.core.DoradusServer <b>-restport 5711</b>
 </pre>
 
+For list value parameters, separate the values with commas and no spaces immediately after the argument name.  For example:
+
+<pre>
+-tls_cipher_suites TLS_ECDH_RSA_WITH_AES_128_CBC_SHA,TLS_ECDH_RSA_WITH_AES_256_CBC_SHA
+</pre>
+
 On Windows, Doradus can also be installed and managed as a service using the Apache Commons Daemon component. See [http://commons.apache.org/proper/commons-daemon/procrun.html](http://commons.apache.org/proper/commons-daemon/procrun.html) for more information.
 
 Doradus assumes that Cassandra is started independently. Doradus connects to Cassandra at the `dbhost` address(es) and `dbport` number defined in `doradus.yaml`. If no configured Cassandra nodes are available when Doradus starts, it will reattempt to connect every 30 seconds. Until a connection is successful, most REST API calls will return a `503 Service Unavailable` response.
