@@ -141,6 +141,30 @@ This example tells the corresponding Doradus instance to use three Cassandra ins
 
 This section describes the parameters that can be set in the `doradus.yaml` file. Except as discussed in the previous sections, most of these parameters can be left at their default value. However, there are some values that you should change for clustered configurations, to enable OLAP caching, etc.
 
+
+#### Default Services Parameter
+Default services define the internal Doradus services that will be started. These are in addition to storage services, which are defined separately. `DBService `and `SchemaService `are required and will always be started even if not listed here. Other services are optional and can be disabled when not needed. Custom services can also be added to this list. Note that the default services parameter is only used by Doradus in stand-alone mode. When Doradus is started as an embedded application, all services (include storage services) must be passed to the `startEmbedded()` method. Each line must contain the full package name of the service class. The optional services are:
+
+ `com.dell.doradus.mbeans.MBeanService`
+
+Provides monitoring and management services via custom Doradus MBeans. Can be disabled if custom JMX commands are not needed.
+
+`com.dell.doradus.service.rest.RESTService`
+
+Provides the REST API via an embedded Jetty server, which listens to the server and port defined by restaddr and restport. It only makes sense to disable this when running Doradus as an embedded service.
+
+`com.dell.doradus.service.taskmanager.TaskManagerService`
+
+Provides background task management for data aging, statistics refreshing (Spider), and other scheduled tasks. Also manages on-demand tasks such as removing obsolete data (Spider). Can be disabled if background tasks are not needed for this Doradus instance.
+
+	default_services:
+     -com.dell.doradus.mbeans.MBeanService
+     -com.dell.doradus.service.db.DBService
+     -com.dell.doradus.service.rest.RESTService
+     -com.dell.doradus.service.schema.SchemaService
+     -com.dell.doradus.service.taskmanager.TaskManagerService`
+
+
 #### Doradus Service Parameters
 
 The `storage_services` parameter defines which storage services are initialized when Doradus is started as a standalone application (e.g., as a service or console app). At least one storage service must be defined. The first storage service listed becomes the default for new applications created without explicitly declaring a storage service. Example:
