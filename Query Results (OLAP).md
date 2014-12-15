@@ -1,4 +1,4 @@
-[Table of Contents](https://github.com/dell-oss/Doradus/wiki/OLAP Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Fields-Parameter (OLAP)) | [Next](https://github.com/dell-oss/Doradus/wiki/OLAP-Aggregate-Queries)
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/OLAP Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Order-Parameter (OLAP)) | [Next](https://github.com/dell-oss/Doradus/wiki/OLAP-Aggregate-Queries)
 <br>
 [OLAP Object Queries](https://github.com/dell-oss/Doradus/wiki/OLAP-Object-Queries): Query Results
 <hr />
