@@ -23,4 +23,4 @@ This document is organized into the following sections:
 
 The following changes were made to reflect new features for the v2.3 release:
 
-- •	In object queries, the order parameter (&o) now supports multiple sort fields. Example: `&o=LastName,FirstName.`
+- In object queries, the order parameter (&o) now supports multiple sort fields. Example: `&o=LastName,FirstName.`
