@@ -1,4 +1,5 @@
-## Order Parameter
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/OLAP Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Query-Parameters-Overview (OLAP)) | [Next](https://github.com/dell-oss/Doradus/wiki/Query-Results (OLAP))
+<br>
 
 The order parameter sorts the perspective objects by a specified field. In the simplest case, a scalar field belonging to the perspective table is chosen. Example:
 
