@@ -38,7 +38,7 @@
 * [OLAP Object Queries](https://github.com/dell-oss/Doradus/wiki/OLAP-Object-Queries (OLAP))
    * [Query Parameters Overview](https://github.com/dell-oss/Doradus/wiki/Query-Parameters-Overview (OLAP))
    * [Fields Parameter](https://github.com/dell-oss/Doradus/wiki/Fields-Parameter (OLAP))
-   * [Order Parameter](https://github.com/dell-oss/Doradus/wiki/Order-Parameter (OLAP)
+   * [Order Parameter](https://github.com/dell-oss/Doradus/wiki/Order-Parameter (OLAP))
    * [Query Results](https://github.com/dell-oss/Doradus/wiki/Query-Results (OLAP))
 * [OLAP Aggregate Queries](https://github.com/dell-oss/Doradus/wiki/OLAP-Aggregate-Queries)
    * [Aggregate Parameters Overview](https://github.com/dell-oss/Doradus/wiki/Aggregate-Parameters-Overview (OLAP))
