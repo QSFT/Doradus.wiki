@@ -32,6 +32,7 @@
 * [Spider Object Queries](https://github.com/dell-oss/Doradus/wiki/Spider-Object-Queries)
    * [Query Parameters](https://github.com/dell-oss/Doradus/wiki/Query-Parameters (Spider))
    * [Fields Parameter](https://github.com/dell-oss/Doradus/wiki/Fields-Parameter (Spider))
+   * [Order Parameter](https://github.com/dell-oss/Doradus/wiki/Order-Parameter (Spider))
    * [Query Results](https://github.com/dell-oss/Doradus/wiki/Query-Results (Spider))
 * [Spider Aggregate Queries](https://github.com/dell-oss/Doradus/wiki/Spider-Aggregate-Queries)
    * [Aggregate Parameters Overview](https://github.com/dell-oss/Doradus/wiki/Aggregate-Parameters-Overview (Spider))
