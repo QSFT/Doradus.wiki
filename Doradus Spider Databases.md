@@ -26,12 +26,6 @@ This document is organized into the following sections:
 
 ## Recent Changes
 
-The following changes were made to reflect new features for the v2.2 release:
+The following changes were made to reflect new features for the v2.3 release:
 
-* The `TOP` and `BOTTOM` functions allow the limit parameter to be 0, which causes all groups to be returned. This allows all groups to be returned in metric-value order instead of grouping-field-value order.
-
-* Link paths in query selection expressions can now begin with a `WHERE` filter. Such outer or "zero level" `WHERE` filters are applied to perspective objects.
-
-* The semantics of using `IS NULL` clauses with link paths has changed. The section **Quantifiers with IS NULL** reflects the new behavior.
-
-* In an aggregate function that uses a text grouping field, the `INCLUDE` and `EXCLUDE` functions now treat the included/excluded values as case-insensitive. Also, text values can use wildcards `?` and `*`.
+- In object queries, the order parameter (&o) now supports multiple sort fields. Example: `&o=LastName,FirstName.`
