@@ -1,4 +1,4 @@
-[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Spider Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Fields-Parameter (Spider)) | [Next](https://github.com/dell-oss/Doradus/wiki/Spider-Aggregate-Queries)
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Spider Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Order-Parameter (Spider)) | [Next](https://github.com/dell-oss/Doradus/wiki/Spider-Aggregate-Queries)
 <br>
 [Spider Object Queries](https://github.com/dell-oss/Doradus/wiki/Spider-Object-Queries): Query Results
 <hr />
