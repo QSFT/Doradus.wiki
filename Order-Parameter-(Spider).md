@@ -6,7 +6,7 @@ The order parameter sorts the perspective objects by one or more fields. In the 
 
 	GET /Email/Message/\_query?q=Tags=Customer&range=0&o=Size
 
-This sorts selected messages by Size in ascending order. The suffix ASC can be added after the sort field to explicitly request ascending order. Alternatively, the suffice DESC can be added to request descending sort order:
+This sorts selected messages by `Size` in ascending order. The suffix `ASC` can be added after the sort field to explicitly request ascending order. Alternatively, the suffice `DESC` can be added to request descending sort order:
 
 	GET /Email/Message/\_query?q=Tags=Customer&range=0&o=Size+DESC
 
