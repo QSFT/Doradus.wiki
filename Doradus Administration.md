@@ -20,6 +20,9 @@ The following documents are also available:
 
 ## Recent Changes
 
-The following changes were made to reflect new features for the v2.2 release:
+The following changes were made to reflect new features for the v2.3 release:
 
-* Doradus now uses Cassandra 2.x and can use either the Thrift or CQL API. Information has been added to configure both Cassandra and Doradus to use CQL.
+* TLS is now supported for the CQL API.
+* The `doradus.yaml` configuration option `dbauthenticator` and the corresponding `SimpleAuthenticator` algorithm is no longer supported for authentication with Cassandra.
+* The Doradus server now supports a “memory” appender for log details. Configuring this option in the log4j.properties file and accessing memory-based log records is described.
+
