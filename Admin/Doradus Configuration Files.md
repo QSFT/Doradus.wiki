@@ -79,8 +79,6 @@ With the steps above, Doradus will use TLS for its REST API port, optionally req
 
 #### Securing the Doradus JMX API
 
-[Doradus Security Options](#DoradusSecurityOptions)
-
 Doradus supports the Java Management Extensions (JMX) protocol for monitoring Doradus and performing certain administrative commands. JMX can be secured with authorization and/or encryption, however, security JMX security is disabled in the `{doradus_home}/bin/doradus-server.bat` file included with Doradus. The common JMX options are defined in variables at the top of the file as shown below:
 
 	set JMX_PORT=9999
@@ -143,7 +141,7 @@ This example tells the corresponding Doradus instance to use three Cassandra ins
 
 This section describes the parameters that can be set in the `doradus.yaml` file. Except as discussed in the previous sections, most of these parameters can be left at their default value. However, there are some values that you should change for clustered configurations, to enable OLAP caching, etc.
 
-
+[Doradus Security Options](#DoradusSecurityOptions)
 #### Default Services Parameter
 Default services define the internal Doradus services that will be started. These are in addition to storage services, which are defined separately. `DBService `and `SchemaService `are required and will always be started even if not listed here. Other services are optional and can be disabled when not needed. Custom services can also be added to this list. Note that the default services parameter is only used by Doradus in stand-alone mode. When Doradus is started as an embedded application, all services (include storage services) must be passed to the `startEmbedded()` method. Each line must contain the full package name of the service class. The optional services are:
 
