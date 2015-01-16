@@ -141,7 +141,6 @@ This example tells the corresponding Doradus instance to use three Cassandra ins
 
 This section describes the parameters that can be set in the `doradus.yaml` file. Except as discussed in the previous sections, most of these parameters can be left at their default value. However, there are some values that you should change for clustered configurations, to enable OLAP caching, etc.
 
-[Doradus Security Options](#DoradusSecurityOptions)
 #### Default Services Parameter
 Default services define the internal Doradus services that will be started. These are in addition to storage services, which are defined separately. `DBService `and `SchemaService `are required and will always be started even if not listed here. Other services are optional and can be disabled when not needed. Custom services can also be added to this list. Note that the default services parameter is only used by Doradus in stand-alone mode. When Doradus is started as an embedded application, all services (include storage services) must be passed to the `startEmbedded()` method. Each line must contain the full package name of the service class. The optional services are:
 
