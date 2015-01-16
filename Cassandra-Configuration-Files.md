@@ -53,7 +53,7 @@ After updates are written to the commit log, they are stored in memory and event
 
 3. The commit log folder should reside on its own disk. Because data is flushed quickly as it is received, the commit log folder can receive a high volume of I/O, hence it should use its own disk to prevent contention with SSTable files. The disk does not have to be large since commit logs are discarded fairly quickly.
 
-### Cassandra Security Options
+### <a name="CassandraSecurityOptions"/>Cassandra Security Options
 
 As described in the **Security Considerations** section, Cassandra does not encrypt its commit log or data files. Disk files must be protected through operating system-level file security or encryption (e.g., Windows EFS). This section describes how to protect Cassandra’s communication protocols: Thrift, CQL, JMX, and Gossip.
 
