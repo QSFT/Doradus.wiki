@@ -2,7 +2,7 @@
 <br>
 [Deployment Guidelines](https://github.com/dell-oss/Doradus/wiki/Doradus%20OLAP%20Databases): Security Considerations
 <hr />
-This section describes security considerations that should be observed when Doradus is used to store sensitive data. Details on configuring specific Doradus and Cassandra options, such as enabling TLS for the Doradus REST protocol, are described later in sections [Doradus Security Options](https://github.com/dell-oss/Doradus/wiki/Doradus-Configuration-Files#DoradusSecurityOptions) and [Cassandra Configuration Files](https://github.com/dell-oss/Doradus/wiki/Cassandra Configuration Files).
+This section describes security considerations that should be observed when Doradus is used to store sensitive data. Details on configuring specific Doradus and Cassandra options, such as enabling TLS for the Doradus REST protocol, are described later in sections [Doradus Security Options](https://github.com/dell-oss/Doradus/wiki/Doradus-Configuration-Files#DoradusSecurityOptions) and [Cassandra Security Options](https://github.com/dell-oss/Doradus/wiki/Cassandra Configuration Files#CassandraSecurityOptions).
 
 Within the Doradus architecture, application data is stored on disk and transferred across a network. Additionally, certain configuration files contain options such as passwords and must thereby be treated as sensitive. The following diagram illustrates the files and protocols (APIs) that have potential security considerations:
 
