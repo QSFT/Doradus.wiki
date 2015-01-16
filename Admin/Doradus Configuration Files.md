@@ -32,7 +32,7 @@ Two other options to consider:
 
 These options cause the log file to grow up to 20MB, at which point it is renamed with a numeric extension (.1, .2, etc.) and a new file is started. Up to 50 files are retained (up to 1GB total log data), at which point the oldest file is removed. Modify these options to increase or decrease the number and size of log files stored.
 
-### <a name="DoradusSecurityOptions">Doradus Security Options</a>
+<a name="DoradusSecurityOptions">### Doradus Security Options</a>
 
 Doradus does not store any application data; all data is stored by the Cassandra database service. Securing Doradus from unauthorized access requires securing its configuration files at the network protocols.
 
