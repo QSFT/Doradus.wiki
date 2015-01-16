@@ -32,7 +32,7 @@ Two other options to consider:
 
 These options cause the log file to grow up to 20MB, at which point it is renamed with a numeric extension (.1, .2, etc.) and a new file is started. Up to 50 files are retained (up to 1GB total log data), at which point the oldest file is removed. Modify these options to increase or decrease the number and size of log files stored.
 
-<a name="DoradusSecurityOptions"/>### Doradus Security Options
+### <a name="DoradusSecurityOptions"/>Doradus Security Options
 
 Doradus does not store any application data; all data is stored by the Cassandra database service. Securing Doradus from unauthorized access requires securing its configuration files at the network protocols.
 
@@ -78,6 +78,8 @@ Custom algorithms can also be used as long as installed with the JVM used to run
 With the steps above, Doradus will use TLS for its REST API port, optionally requiring mutual authentication. Clients must connect to the REST port using TLS. If client authentication is enabled, they must submit a certificate that was added to the truststore. Each client must also support one of the configured cipher algorithms.
 
 #### Securing the Doradus JMX API
+
+[Doradus Security Options](#DoradusSecurityOptions)
 
 Doradus supports the Java Management Extensions (JMX) protocol for monitoring Doradus and performing certain administrative commands. JMX can be secured with authorization and/or encryption, however, security JMX security is disabled in the `{doradus_home}/bin/doradus-server.bat` file included with Doradus. The common JMX options are defined in variables at the top of the file as shown below:
 
