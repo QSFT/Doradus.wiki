@@ -43,10 +43,11 @@ Although xlinks are similar to regular links, there are differences in how they 
 Xlinks form _soft _relationships, hence no referential integrity is assured. When a junction field is assigned a value, there may or may not exist any foreign objects with a matching value. Likewise, if two objects are related, the relationship may be broken by altering the junction field value, deleting one of the objects, or shard aging. Traversing an xlink whose junction field doesn’t match any foreign objects acts as if the xlink is null.
 
 In aggregate queries, xlinks can be used anywhere regular links are used: query expressions, aggregate grouping expressions, and metric expressions. Doradus OLAP searches the shards defined by the `shards` or `range` parameter for _perspective _objects, and it searches shards defined by the `xshards` or `xrange` parameter for objects related via xlinks. For example:
-     ```
+     
+```
      GET /Email/Message/_aggregate?m=COUNT(*)&q=_ID=XYZ&shards=2014-01-01&xrange=2014-01-01
      &f=Responses.Sender.Person.Department&range=0
-     ```
+```
 This query counts the messages in the thread rooted by the message with `_ID=XYZ`, grouped by the `Sender. Person.Department` of each response. Only shard `2014-01-01` is searched for the root message; all shards named `2014-01-01` or greater are searched for objects related to the xlink Responses. See the section Doradus Query Language (DQL) for more details on query parameters.
 
 Using xlinks in queries is slower than regular links. Consequently, they should be used only in those cases where normal links are not feasible.
