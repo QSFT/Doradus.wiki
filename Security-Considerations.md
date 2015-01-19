@@ -40,7 +40,7 @@ The recommendation best practices for security Doradus and Cassandra protocols a
 
 * **Cluster subset**: Deploy Doradus/Cassandra nodes on a subnet that is restricted from outside access. If applications reside outside of the subset, enable routing rules that restrict access to the Doradus REST API port.
 
-* **Doradus REST API**: Secure the Doradus REST API by configuring it to use TLS. Create a client certificate that is used to restrict access to authorized applications as describe in the section **Securing the Doradus REST API** under [Doradus Configuration Files](https://github.com/dell-oss/Doradus/wiki/Doradus Configuration Files).
+* **Doradus REST API**: Secure the Doradus REST API by configuring it to use TLS. Create a client certificate that is used to restrict access to authorized applications as describe in the section **Securing the Doradus REST API** under [Doradus Configuration Files](https://github.com/dell-oss/Doradus/wiki/Doradus Configuration Files#SecuringDoradusREST).
 
 * **Doradus JMX API**: Use basic user ID/password authentication as described in section **Securing the Doradus JMX API** under [Doradus Configuration Files](https://github.com/dell-oss/Doradus/wiki/Doradus Configuration Files).
 
