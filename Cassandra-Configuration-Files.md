@@ -75,14 +75,14 @@ The general steps for enabling TLS for CQL are described below:
         truststore_password: cassandra
         cipher_suites: [TLS_RSA_WITH_AES_128_CBC_SHA]
 ```
-1. Create a certificate that will be used by Doradus and add it to the Cassandra truststore on each node.
-1. In the doradus.yaml file for each Doradus instance: enable the CQL API by setting `use_cql` to true. Enable TLS for CQL by setting `dbtls` to true. Finally, set `dbtls_cipher_suites` to the same cipher(s) defined for Cassandra. An example of these settings is shown below:
+2. Create a certificate that will be used by Doradus and add it to the Cassandra truststore on each node.
+3. In the doradus.yaml file for each Doradus instance: enable the CQL API by setting `use_cql` to true. Enable TLS for CQL by setting `dbtls` to true. Finally, set `dbtls_cipher_suites` to the same cipher(s) defined for Cassandra. An example of these settings is shown below:
 ```
     use_cql: true
     dbtls: true
     dbtls_cipher_suites: [TLS_RSA_WITH_AES_128_CBC_SHA]
 ```
-1. Add the certificate created in step 2 to the keystore for each Doradus instance. This requires that the `keystore` and `keystorepassword` in each doradus.yaml file is also set.
+4. Add the certificate created in step 2 to the keystore for each Doradus instance. This requires that the `keystore` and `keystorepassword` in each doradus.yaml file is also set.
 
 More information about enabling TLS for CQL and creating certificates can be found in documentation such as the following:
 http://www.datastax.com/documentation/cassandra/2.0/cassandra/security/secureSSLClientToNode_t.html
