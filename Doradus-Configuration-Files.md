@@ -36,7 +36,7 @@ These options cause the log file to grow up to 20MB, at which point it is rename
 
 Doradus does not store any application data; all data is stored by the Cassandra database service. Securing Doradus from unauthorized access requires securing its configuration files at the network protocols.
 
-#### Securing the Doradus REST API
+#### <a name="SecuringDoradusREST"/> Securing the Doradus REST API
 
 By default, the Doradus REST API uses unencrypted HTTP. Because Doradus provides no application-level security, any process that connect to the Doradus REST port is allowed to perform all schema, update, and query commands. The REST API can be secured by enabling TLS (SSL), which encrypts all traffic and uses mutual authentication to restrict access to specific clients. Optionally, client authentication can be enabled to restrict connections to only those whose certificates have been registered at the server. The process for securing the REST port with TLS is defined below:
 
