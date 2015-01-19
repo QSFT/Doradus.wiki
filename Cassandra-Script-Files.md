@@ -5,7 +5,7 @@
 
 Within the folder `{cassandra_home}/bin`, the following are the key scripts that can be used to launch Cassandra and various tools:
 
-* **`cassandra.bat`**: This is the script file bundled with Cassandra to launch it from a command console. You can use this instead of `{doradus_home}/bin/doradus-cassandra.bat` file that is bundled with the Doradus (see the section Error! Reference source not found.). If you run Cassandra with this file, it defines Java runtime parameters you may wish to change such as memory usage and JMX protocol authentication.
+* **`cassandra.bat`**: This is the script file bundled with Cassandra to launch it from a command console.
 
 * **`cassandra-cli.bat`**: This script file runs the Cassandra command line interface (CLI) tool. It can be used to perform low-level queries and to modify certain Cassandra schema options.
 
