@@ -77,7 +77,7 @@ Custom algorithms can also be used as long as installed with the JVM used to run
 
 With the steps above, Doradus will use TLS for its REST API port, optionally requiring mutual authentication. Clients must connect to the REST port using TLS. If client authentication is enabled, they must submit a certificate that was added to the truststore. Each client must also support one of the configured cipher algorithms.
 
-#### <"SecuringDoradusJMX"/>Securing the Doradus JMX API
+#### <"SecuringDoradusJMX"/> Securing the Doradus JMX API
 
 Doradus supports the Java Management Extensions (JMX) protocol for monitoring Doradus and performing certain administrative commands. JMX can be secured with authorization and/or encryption, however, security JMX security is disabled in the `{doradus_home}/bin/doradus-server.bat` file included with Doradus. The common JMX options are defined in variables at the top of the file as shown below:
 
