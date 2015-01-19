@@ -57,7 +57,7 @@ After updates are written to the commit log, they are stored in memory and event
 
 As described in the **Security Considerations** section, Cassandra does not encrypt its commit log or data files. Disk files must be protected through operating system-level file security or encryption (e.g., Windows EFS). This section describes how to protect Cassandra’s communication protocols: Thrift, CQL, JMX, and Gossip.
 
-#### Securing the Thrift Protocol
+#### <a name="SecuringCassandraAPI"/>Securing the Cassandra API
 
 The Thrift API is the primary protocol that applications such as Doradus use to communicate with Doradus. By default, Thrift uses an unencrypted connection and allows any process to connect and authenticate. To prevent unauthorized applications from directly accessing Cassandra, you should secure the Thrift API. Cassandra supports TLS-encrypted communication for the Thrift protocol, but Doradus does not currently support it. However, there are two ways to prevent unauthorized access to Cassandra’s Thrift API.
 
