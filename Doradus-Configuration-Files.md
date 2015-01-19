@@ -9,8 +9,6 @@ The following are the primary Doradus configuration files within the `{doradus_h
 
 * **`log4j.properties`**: This file controls logging features of the Doradus instance.
 
-* **`passwd.properties`**: This file contains the user ID and password used when the Thrift protocol is configured to require authentication.
-
 ### Setting Doradus Logging Options
 
 Doradus logs messages about its operation using the log4j logging facility. Logging options are define in the file `log4j-server.properties`. One option you might consider changing is:
