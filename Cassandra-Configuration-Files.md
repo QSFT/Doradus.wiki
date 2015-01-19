@@ -138,7 +138,7 @@ For more information on using the `PasswordAuthenticator`, see Cassandra documen
 
 The CQL API offers encryption via TLS, but Doradus does not yet support it. This section will be updated when Doradus can use CQL over TLS.
 
-#### Securing the Cassandra JMX Protocol
+#### <a name="SecuringCassandraJMX"/>Securing the Cassandra JMX Protocol
 
 Cassandra supports the Java Management Extensions (JMX) protocol for monitoring and controlling Cassandra processes. JMX can be secured with authorization and/or encryption, however, JMX security is disabled in the `{cassandra_home}/bin/cassandra.bat` file that is included with Doradus. The common JMX options are defined in the JAVA_OPTS environment variable as shown below:
 
