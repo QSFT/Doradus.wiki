@@ -13,11 +13,11 @@ The following are the primary Doradus configuration files within the `{doradus_h
 
 Doradus logs messages about its operation using the log4j logging facility. Logging options are defined in the file `log4j-server.properties`. The high-level logging options are shown below:
 
-> log4j.rootLogger=DEBUG, console, file, memory
-> log4j.logger.org.eclipse.jetty=INFO
-> log4j.appender.console.Threshold=INFO
-> log4j.appender.file.Threshold=INFO
-> log4j.appender.memory.Threshold=DEBUG
+`log4j.rootLogger=DEBUG, console, file, memory
+log4j.logger.org.eclipse.jetty=INFO
+log4j.appender.console.Threshold=INFO
+log4j.appender.file.Threshold=INFO
+log4j.appender.memory.Threshold=DEBUG`
 
 This sets the global logging level to INFO, and it sends log messages to both the console (stdout) and a "file" appender. If Doradus is run as a service, the duplicate output to "console" is unnecessary, so this parameter should be removed. Also, in diagnostic situations, you might want to change the INFO keyword to DEBUG to generate additional logging messages. Note that DEBUG log level causes log files to grow more quickly.
 
