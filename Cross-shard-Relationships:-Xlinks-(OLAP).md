@@ -1,3 +1,8 @@
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/OLAP Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Tasks-and-Schedules (OLAP)) | [Next](https://github.com/dell-oss/Doradus/wiki/Cross-shard-Relationships:-Xlinks (OLAP))
+<br>
+[OLAP Data Model](https://github.com/dell-oss/Doradus/wiki/OLAP-Data-Model): Cross-shard-Relationships:-Xlinks (OLAP)
+<hr />
+
 With Doradus OLAP, links can only reference objects in the same shard. A link such as Person.Manager cannot reference an object in another shard. (In fact, setting Person.Manager to a given object ID implicitly creates the inverse object in the same shard if it does not already exist.) This means that some objects may need to be duplicated in multiple shards so that each shard is a complete graph, allowing queries to work efficiently. Because OLAP stores data compactly, the duplication is worthwhile since same-shard link path evaluation is extremely fast.
 However, sometimes object duplication is not practical, and relationships must span shards. For example, suppose we want to track messages in the same conversation thread. Since replies and forwards can be sent at any future date, messages in the same thread may reside in any shard. We could add a scalar field ThreadID that identifies messages in the same thread and query for a given value across shards. For some scenarios, this may be sufficient.
 But in some cases, we may want to treat the object relationships in a way that allows us to use link paths. For these cases, Doradus OLAP supports a cross-shard field type called an xlink.
