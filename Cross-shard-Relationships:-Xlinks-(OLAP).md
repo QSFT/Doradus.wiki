@@ -48,6 +48,6 @@ In aggregate queries, xlinks can be used anywhere regular links are used: query 
 GET /Email/Message/_aggregate?m=COUNT(*)&q=_ID=XYZ&shards=2014-01-01&xrange=2014-01-01
 &f=Responses.Sender.Person.Department&range=0
 ```
-This query counts the messages in the thread rooted by the message with `_ID=XYZ`, grouped by the `Sender. Person.Department` of each response. Only shard `2014-01-01` is searched for the root message; all shards named `2014-01-01` or greater are searched for objects related to the xlink Responses. See the section Doradus Query Language (DQL) for more details on query parameters.
+This query counts the messages in the thread rooted by the message with `_ID=XYZ`, grouped by the `Sender. Person.Department` of each response. Only shard `2014-01-01` is searched for the root message; all shards named `2014-01-01` or greater are searched for objects related to the xlink Responses. See the section [Doradus Query Language (OLAP)](https://github.com/dell-oss/Doradus/wiki/Doradus Query Language (OLAP)) for more details on query parameters.
 
 Using xlinks in queries is slower than regular links. Consequently, they should be used only in those cases where normal links are not feasible.
