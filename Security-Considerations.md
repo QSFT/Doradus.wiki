@@ -40,14 +40,14 @@ The recommendation best practices for security Doradus and Cassandra protocols a
 
 * **Cluster subset**: Deploy Doradus/Cassandra nodes on a subnet that is restricted from outside access. If applications reside outside of the subset, enable routing rules that restrict access to the Doradus REST API port.
 
-* **Doradus REST API**: Secure the Doradus REST API by configuring it to use TLS. Create a client certificate that is used to restrict access to authorized applications as describe in the section **Securing the Doradus REST API** under [Doradus Configuration Files](https://github.com/dell-oss/Doradus/wiki/Doradus Configuration Files#SecuringDoradusREST).
+* **Doradus REST API**: Secure the Doradus REST API by configuring it to use TLS. Create a client certificate that is used to restrict access to authorized applications as described in the section [Securing the Doradus REST API](https://github.com/dell-oss/Doradus/wiki/Doradus Configuration Files#SecuringDoradusREST).
 
-* **Doradus JMX API**: Use basic user ID/password authentication as described in section **Securing the Doradus JMX API** under [Doradus Configuration Files](https://github.com/dell-oss/Doradus/wiki/Doradus Configuration Files).
+* **Doradus JMX API**: Use basic user ID/password authentication as described in section [Securing the Doradus JMX API](https://github.com/dell-oss/Doradus/wiki/Doradus Configuration Files#SecuringDoradusJMX).
 
-* **Cassandra Thrift API**: Use basic authentication as described in section **Securing the Thrift Protocol** under [Cassandra Configuration Files](https://github.com/dell-oss/Doradus/wiki/Cassandra Configuration Files).
+* **Cassandra API**: Since Doradus is intended to run on the same machine or subset as Cassandra, the Cassandra API (CQL or Thrift) does not normally need to be secured. However, when CQL, TLS can be used as described in section [Securing the Cassandra API](https://github.com/dell-oss/Doradus/wiki/Cassandra Configuration Files#SecuringCassandraAPI).
 
-* **Cassandra JMX API**: Use basic user ID/password authentication as described in section **Securing the Cassandra JMX Protocol** under [Cassandra Configuration Files](https://github.com/dell-oss/Doradus/wiki/Cassandra Configuration Files).
+* **Cassandra JMX API**: Use basic user ID/password authentication as described in section under [Securing the Cassandra JMX Protocol](https://github.com/dell-oss/Doradus/wiki/Cassandra Configuration Files#SecuringCassandraJMX).
 
 * **Doradus and Cassandra configuration files**: Secure the folders in which Doradus and Cassandra are installed, including their bin and conf or config folders.
 
-* **Cassandra data files**: Secure the Cassandra data file folders with permissions that restrict access to the user ID under which the Cassandra  process executes. For stronger security, encrypt the data within the file system, e.g., by using the Encrypted File System (EFS) on Windows.
+* **Cassandra data files**: Secure the Cassandra data file folders with permissions that restrict access to the user ID under which the Cassandra process executes. For stronger security, encrypt the data within the file system, e.g., by using the Encrypted File System (EFS) on Windows.
