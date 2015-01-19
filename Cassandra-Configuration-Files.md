@@ -25,7 +25,7 @@ The other option you may want to modify under specific situations is:
 
 This line sets the global logging level to INFO. In certain diagnostic situations, you might want to change the INFO keyword to DEBUG to generate additional logging messages. Note that DEBUG log level causes log files to grow quickly and slow down Cassandra.
 
-### Setting Cassandra Data File Locations
+### <a name="SettingCassandraDataFile"/> Setting Cassandra Data File Locations
 
 Cassandra creates three kinds of data files: commit logs, SSTables, and saved caches. (Somewhat confusingly, the SSTable files are sometimes called "data files" even though all three kinds of files hold data.) The folder path of each file kind is defined in `cassandra.yaml`. You should change all of the following folder options:
 
