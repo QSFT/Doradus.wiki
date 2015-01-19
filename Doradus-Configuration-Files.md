@@ -19,13 +19,20 @@ Doradus logs messages about its operation using the log4j logging facility. Logg
     log4j.appender.file.Threshold=INFO
     log4j.appender.memory.Threshold=DEBUG`
 
-This sets the global logging level to INFO, and it sends log messages to both the console (stdout) and a "file" appender. If Doradus is run as a service, the duplicate output to "console" is unnecessary, so this parameter should be removed. Also, in diagnostic situations, you might want to change the INFO keyword to DEBUG to generate additional logging messages. Note that DEBUG log level causes log files to grow more quickly.
+This sets the global logging level to DEBUG and defines multiple “appenders”: console (stdout), a disk file, and memory. Although DEBUG-level log records are generated, only INFO-level entries (and above) are sent to the console and file appenders. DEBUG entries are only collected by the memory appender. This minimizes the output to the console- and file-based logs, but it allows the most recent DEBUG records to be retrieved via the REST command: `GET /_logs`.
 
-The `log4j-server.properties` file also defines the following option:
+If Doradus is run as a service, the output to console is unnecessary, so this parameter should be removed. Additionally, the lines that begin with `log4j.appender.console` should be deleted or commented-out.
+
+Because the memory appender only retains the most recent log entries, in diagnostic situations, you might want to capture DEBUG entries in the file log as well. Note that this causes log files to grow more quickly. DEBUG entries can be captured in the file appender by changing the following line:
+
+`log4j.appender.console.Threshold=DEBUG`
+
+The log4j-server.properties file also defines the following option:
 
 `log4j.appender.file.File=doradus.log`
 
-This option sends the "file" log appender to a log file called `doradus.log` in the Doradus server’s runtime directory. If you wish log files to be stored with another name and/or in another location, modify this option with a new relative or absolute file name.
+
+This option sends the file log appender to a log file called `doradus.log` in the Doradus server’s runtime directory. If you wish log files to be stored with another name and/or in another location, modify this option with a new relative or absolute file name.
 
 Two other options to consider:
 	
