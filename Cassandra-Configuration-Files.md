@@ -65,7 +65,7 @@ The general steps for enabling TLS for CQL are described below:
 
 1. In the cassandra.yaml file on each Cassandra node: enable TLS by setting enabled to true under client_encryption_options. Require client authentication by setting require_client_auth to true. When client authentication is enabled, the truststore and truststore_password options must also be set. Finally, cipher_suites should be set to one or more cipher suites that are accessible to the JRE. An example of the required settings is shown below:
        
- `client_encryption_options:
+    client_encryption_options:
         enabled: true
         keystore: ../conf/.keystore
         keystore_password: cassandra
