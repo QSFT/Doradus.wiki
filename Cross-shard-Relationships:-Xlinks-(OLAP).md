@@ -25,21 +25,26 @@ Xlinks are similar to regular links: a pair of xlinks are defined in the schema 
 Here is how the xlinks InReplyTo and Responses work:
 * The `_ID` of a _root _message that begins a new conversation thread is used as the thread ID.
 * When a new message is created that is **not **part of another thread, we set its ThreadID to its own _ID. That is, every root message is the initially the only member of its own thread.
-* When other messages are created (replies or forwards) in the same message thread, we set their ThreadID to the root message’s `_ID`, even if the root message resides in another shard.
-* We can then traverse Message.Responses to navigate from the root message to other messages in the same thread. To do this, Doradus takes the root message’s _ID (because it is the junction field for Responses) and searches for messages in other shards whose ThreadID matches (because it is the junction field for the inverse link, InReplyTo).
-* Similarly, we can traverse Message.InReplyTo to navigate from any message back to the root message. In this case, Doradus takes the message’s ThreadID and searches for another message with a matching _ID.
-One consideration used in this example is shard merging. In an OLAP database that uses time-oriented shards, we generally want to add data to new shards, which are then merged. We don’t want to modify data in older shards if possible because this requires extra merging. In the example above, message threads are formed by simply setting the ThreadID of newer messages. Older messages in the thread, including the root message, are never modified, hence we don’t need to merge older shards.
+* When other messages are created (replies or forwards) in the same message thread, we set their `ThreadID` to the root message’s `_ID`, even if the root message resides in another shard.
+* We can then traverse `Message.Responses` to navigate from the root message to other messages in the same thread. To do this, Doradus takes the root message’s `_ID` (because it is the junction field for `Responses`) and searches for messages in other shards whose `ThreadID` matches (because it is the junction field for the inverse link, `InReplyTo`).
+* Similarly, we can traverse `Message.InReplyTo` to navigate from any message back to the root message. In this case, Doradus takes the message’s `ThreadID` and searches for another message with a matching `_ID`.
+
+One consideration used in this example is _shard merging_. In an OLAP database that uses time-oriented shards, we generally want to add data to **new **shards, which are then merged. We don’t want to modify data in older shards if possible because this requires extra merging. In the example above, message threads are formed by simply setting the `ThreadID` of newer messages. Older messages in the thread, including the root message, are never modified, hence we don’t need to merge older shards.
+
 Although xlinks are similar to regular links, there are differences in how they are declared and used:
-•	The inverse of an xlink must also be an xlink. In the example above, Responses and InReplyTo are inverses. Although these xlinks both belong to Message, in general xlinks can relate objects between any tables.
-•	Each xlink identifies a junction field, which must be a text field belonging to the same table or the _ID field. The junction field is a foreign key to related objects. In a given relationship, at least one xlink must _ID field as its junction field. If the junction field is not explicitly defined, it defaults to the _ID field.
-•	One xlink can use a text field as its junction field. This is the normal practice for most use cases. In the example above:
-•	The xlink InReplyTo defines ThreadID as its junction field. This means an object is related via InReplyTo to the message(s) whose _ID matches its ThreadID.
-•	The xlink Responses uses _ID as its junction field. This means an object is related via Responses to the message(s) whose ThreadID matches its _ID.
-•	If both xlinks in a relationship use _ID as their junction field, each object is related to objects with the same object ID. This is allowed even if the xlinks are defined in different tables.
-•	A xlink’s junction field can be an MV text field, thereby allowing the xlink to refer to multiple objects in each shard.
+* The inverse of an xlink must also be an xlink. In the example above, Responses and InReplyTo are inverses. Although these xlinks both belong to Message, in general xlinks can relate objects between any tables.
+*  Each xlink identifies a junction field, which must be a text field belonging to the same table or the _ID field. The junction field is a foreign key to related objects. In a given relationship, at least one xlink must _ID field as its junction field. If the junction field is not explicitly defined, it defaults to the _ID field.
+*  One xlink can use a text field as its junction field. This is the normal practice for most use cases. In the example above:
+*  The xlink InReplyTo defines ThreadID as its junction field. This means an object is related via InReplyTo to the message(s) whose _ID matches its ThreadID.
+* The xlink Responses uses _ID as its junction field. This means an object is related via Responses to the message(s) whose ThreadID matches its _ID.
+* If both xlinks in a relationship use _ID as their junction field, each object is related to objects with the same object ID. This is allowed even if the xlinks are defined in different tables.
+* A xlink’s junction field can be an MV text field, thereby allowing the xlink to refer to multiple objects in each shard.
+
 Xlinks form soft relationships, hence no referential integrity is assured. When a junction field is assigned a value, there may or may not exist any foreign objects with a matching value. Likewise, if two objects are related, the relationship may be broken by altering the junction field value, deleting one of the objects, or shard aging. Traversing an xlink whose junction field doesn’t match any foreign objects acts as if the xlink is null.
+
 In aggregate queries, xlinks can be used anywhere regular links are used: query expressions, aggregate grouping expressions, and metric expressions. Doradus OLAP searches the shards defined by the shards or range parameter for perspective objects, and it searches shards defined by the xshards or xrange parameter for objects related via xlinks. For example:
-GET /Email/Message/_aggregate?m=COUNT(*)&q=_ID=XYZ&shards=2014-01-01&xrange=2014-01-01
-&f=Responses.Sender.Person.Department&range=0
+     GET /Email/Message/_aggregate?m=COUNT(*)&q=_ID=XYZ&shards=2014-01-01&xrange=2014-01-01
+     &f=Responses.Sender.Person.Department&range=0
 This query counts the messages in the thread rooted by the message with _ID=XYZ, grouped by the Sender. Person.Department of each response. Only shard 2014-01-01 is searched for the root message; all shards named 2014-01-01 or greater are searched for objects related to the xlink Responses. See the section Doradus Query Language (DQL) for more details on query parameters.
+
 Using xlinks in queries is slower than regular links. Consequently, they should be used only in those cases where normal links are not feasible.
