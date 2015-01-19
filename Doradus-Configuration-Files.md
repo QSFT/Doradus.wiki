@@ -137,7 +137,7 @@ The Cassandra instance(s) to which each Doradus instance connects is defined in 
 
 This example tells the corresponding Doradus instance to use three Cassandra instances. Doradus will distribute connections across these nodes for load balancing.
 
-### Configuration Parameters in `doradus.yaml`
+### <a name="ConfigParameters"/>Configuration Parameters in `doradus.yaml`
 
 This section describes the parameters that can be set in the `doradus.yaml` file. Except as discussed in the previous sections, most of these parameters can be left at their default value. However, there are some values that you should change for clustered configurations, to enable OLAP caching, etc.
 
