@@ -23,4 +23,10 @@ This document is organized into the following sections:
 
 The following changes were made to reflect new features for the v2.3 release:
 
-- In object queries, the order parameter (&o) now supports multiple sort fields. Example: `&o=LastName,FirstName.`
+* In object queries, the order parameter (&o) now supports multiple sort fields. Example: `&o=LastName,FirstName.`
+* The application schema `key` property is now optional. A key is only needed in a schema change or delete request when the applications was originally defined with a key.
+* The transitive function (^) now allows postfix `WHERE` filters as in `Manager^.WHERE(LastName=Smith)`.
+* Doradus OLAP provides new REST commands that allow deeper inspection of shard statistics.
+* Aggregate queries support new `FIRST` and `LAST` grouping functions, which limit group results based on group names instead of metric values.
+* Aggregate queries that use the `TOP`, `BOTTOM`, `FIRST`, or `LAST` functions can be “flattened” by adding the REST parameter `&flat=true`. This allows a more predicable output size for multi-level queries.
+* Object queries now support paged queries using the continuation parameters “continue at” (&e) and “continue greater than” (&g).
