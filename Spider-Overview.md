@@ -16,10 +16,8 @@ Spider is a one of the available storage services: the other is the OLAP service
 
 * **Extended aggregate grouping**: Spider extends Doradus aggregate queries with special *compound* and *composite grouping* features. Compound grouping allows one or more metric functions to be computed with multiple grouping sets using a single pass through the data. Composite grouping performs group-level "roll-up" metric computations for non-leaf groups.
 
-* **Statistics**: Spider allows aggregate queries to be predefined in the schema as *statistics*, which are computed and refreshed in background tasks. Whole or partial statistic sets can then be retrieved quickly via the REST API. This allows complex, longer-running aggregate queries to be computed asynchronously while allowing applications to quickly retrieve the latest values.
-
 * **Table-level sharding**: Traditional inverted indexing techniques experience performance issues when the number of indexed objects grows to millions and beyond. Spider offers table-level, time-based *sharding*, which automatically splits indexing records into time-based shards, which maintain efficient search performance for time-oriented queries. Both scalar and link fields can leverage time-based sharding.
 
 * **Table-level aging**: Spider allows each table to define a timestamp *aging* field, which is used to automatically delete expired objects. Data aging is performed in background tasks with definable schedules.
 
-* **Background tasks**: In addition to statistics refreshing and data aging, Spider uses background tasks to perform data integrity and management tasks. For example, tasks can be requested to re-index a field whose type has changed or to delete obsolete data for a deleted field. All background tasks have independent cron-based schedules, and REST commands are provided to start, stop, and modify individual tasks.
+* **Background tasks**: In addition to data aging, Spider uses background tasks to perform data integrity and management tasks. For example, tasks can be requested to re-index a field whose type has changed or to delete obsolete data for a deleted field. All background tasks have independent cron-based schedules, and REST commands are provided to start, stop, and modify individual tasks.
