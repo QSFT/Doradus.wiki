@@ -58,7 +58,10 @@ where `{application}` is the application name, `{table}` is the perspective tabl
 		range=2013-01-01	// "2013-01-01" <= shard name
 		range=2013	// "2013" <= shard name
 
-To retrieve a secondary page, the same query text should be submitted along with the `&k` parameter to specify the number of objects to skip. Doradus OLAP will re-execute the query and skip the specified number of objects.
+Query results can be _paged _using either of two methods depending on whether or not the results are sorted with the `&o` parameter:
+* **Sorted queries**: To retrieve a secondary page, the same query text should be submitted along with the `&k` parameter to specify the number of objects to skip. Doradus OLAP will re-execute the query and skip the specified number of objects.
+* **Unsorted queries**: To retrieve a secondary page, the same query text should be submitted using either the `&g `or `&e` parameter to pass the continuation token from the previous page. This form of paging is more efficient since Doradus OLAP does not re-execute the entire query but instead _continues _the query from the continuation object.
+.
 
 The following object query selects people whose `LastName` is Powell and returns their full name, their manager's name, and their direct reports' name. The shard named `2014-01-01` is queried:
 
