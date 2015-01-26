@@ -153,7 +153,9 @@ The entity passed in the command must be a JSON or XML document whose root eleme
 
 | **URI Parameter** | **Element name** |
 | --- | --- |
+| `e` | `countinue-at` |
 | `f` | `fields` |
+| `g` | `countinue-after` |
 | `k` | `skip` |
 | `o` | `order` |
 | `q` | `query` |
