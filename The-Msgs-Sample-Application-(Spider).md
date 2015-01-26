@@ -77,12 +77,7 @@ The schema for the `Msgs` application is shown below in XML:
 				<aliases>
 					<alias name="$SalesEmails" expression="Sender.Person.WHERE(Department:Sales)" />
 				</aliases>
-				<statistics>
-					<statistic name="DepartmentTrend" metric="COUNT(*)" group="Sender.Person.Department,TRUNCATE(SendDate,DAY)" />
-					<statistic name="EmailSizes" metric="COUNT(*)" group="BATCH(Size,1000,10000,50000,100000,1000000)" />
-					<statistic name="EmailsPerDay" metric="COUNT(*)" group="TRUNCATE(SendDate,DAY)" />
-					<statistic name="TotalCount" metric="COUNT(*)"/>
-				</statistics>
+				
 			</table>
 			<table name="Participant">
 				<options>
@@ -119,7 +114,6 @@ The schema for the `Msgs` application is shown below in XML:
 		</tables>
 		<schedules>
 			<schedule type="data-aging" value="0 3 * * SAT" table="Message"/>
-			<schedule type="stat-refresh" value="*/30 * * * *" table="Message"/>
 		</schedules>
 	</application>
 
@@ -162,13 +156,6 @@ The same schema in JSON is shown below:
 			},
 				"aliases": {
 					"$SalesEmails": {"expression": "Sender.Person.WHERE(Department:Sales)"}
-			},
-			"statistics": {
-				"TotalCount": {"metric": "COUNT(*)"},
-				"EmailSizes": {"metric": "COUNT(*)", "group": "BATCH(Size,1000,10000,50000,100000,1000000)"},
-				"EmailsPerDay": {"metric": "COUNT(*)", "group": "TRUNCATE(SendDate,DAY)"},
-				"DepartmentTrend": {"metric": "COUNT(*)", "group": "Sender.Person.Department,TRUNCATE(SendDate,DAY)"}
-				}
 			},
 		"Participant": {
 			"options": {
@@ -221,7 +208,6 @@ The same schema in JSON is shown below:
 		},
 		"schedules": [
 			{"schedule": {"table": "Message", "type": "data-aging", "value": "0 3 * * SAT"}},
-			{"schedule": {"table": "Message", "type": "stat-refresh", "value": "*/30 * * * *"}}
 		]
 	}}
 
@@ -239,12 +225,10 @@ Some highlights of this schema (details described later):
 
 * An alias called `$SalesEmails` is assigned the expression `Sender.Person.WHERE(Department:Sales)`. `$SalesEmails` is dynamically expanded when used in DQL queries.
 
-* Four different statistics (stored aggregate queries) are defined: `TotalCount`, `EmailSizes`, `EmailsPerDay`, and `DepartmentTrend`.
-
 * The `Participant` table uses table-level sharding similarly as the `Message` table.
 
 * The `Address` table declares the `Messages` link as `sharded` to leverage its target table’s sharding.
 
 * The `Domain` table declares the `InternalID` field with the non-default `NullAnalyzer`. This means the `InternalID` can be returned in queries but is not indexed and cannot be searched.
 
-* The application defines a `schedule` for the `data-aging` task in the `Message` table, assigning its schedule the cron expression "`0 0 3 * *`", which means “every day at 03:00". The `stat-refresh` task schedule is set to “`*/30 * * * *`”, which means “every 30 minutes”.
+* The application defines a `schedule` for the `data-aging` task in the `Message` table, assigning its schedule the cron expression "`0 0 3 * *`", which means “every day at 03:00".
