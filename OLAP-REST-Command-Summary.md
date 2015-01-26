@@ -11,7 +11,8 @@ The REST API commands supported by Doradus OLAP are summarized below:
 | Modify Application | `PUT /_applications/{application}` |
 | List Application | `GET /_applications/{application}` |
 | List All Applications | `GET /_applications` |
-| Delete Application | `DELETE /_applications/{application}/{key}` |
+| Delete Application | `DELETE	/_applications/{application}`
+`DELETE /_applications/{application}/{key}` |
 | **Object Update Commands** |
 | Add Batch | `POST /{application}/{shard}` |
 | Delete Batch | `DELETE /{application}/{shard}` |
