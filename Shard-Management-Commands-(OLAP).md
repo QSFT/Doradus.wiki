@@ -46,11 +46,13 @@ In JSON:
 
 ### Get Shard Statistics
 
-Statistics for a specific shard can be retrieved with the following REST command:
+Statistics for a specific shard can be retrieved with any of the following REST commands:
 
 	GET /{application}/_shards/{shard}
+        GET /{application}/_statistics/{shard}
+        GET /{application}/_statistics/{shard}?{params}
 
-Statistics will be available for a shard only if at least one batch has been loaded for it and the shard has been merged. A typical response in XML is shown:
+Statistics will be available for the given `{shard}` only if at least one batch has been loaded for it and the shard has been merged. The first command shown returns general information for each table and field. A typical response in XML is shown::
 
 ```
 <stats memory="0.984 MB" storage="1.654 MB" documents="28455">
@@ -102,6 +104,8 @@ In JSON:
 	}}
 
 The command response provides statistics about data contained in the given shard such as the total number of objects, the number of objects per table, the name value range of scalar fields, and so forth.
+
+The second shard statistics command returns more similar information as the first command plus additional details about the virtual files (segments) stored within the shard. The third statistics command dumps the contents of a specific virtual file. These commands are intended for debugging purposes.
 
 ### Merge Shard
 
