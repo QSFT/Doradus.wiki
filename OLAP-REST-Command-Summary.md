@@ -11,14 +11,13 @@ The REST API commands supported by Doradus OLAP are summarized below:
 | Modify Application | `PUT /_applications/{application}` |
 | List Application | `GET /_applications/{application}` |
 | List All Applications | `GET /_applications` |
-| Delete Application | `DELETE	/_applications/{application}` <br> `DELETE /_applications/{application}/{key}` |
+| Delete Application | `DELETE	/_applications/{application}`<br>`DELETE /_applications/{application}/{key}` |
 | **Object Update Commands** |
 | Add Batch | `POST /{application}/{shard}` |
 | Delete Batch | `DELETE /{application}/{shard}` |
 | **Shard Management Commands** |
 | List Shards | `GET /{application}/_shards` |
-| Get Shard Statistics | `GET /{application}/_shards/{shard}` <br> 'GET	/{application}/_statistics/{shard}' <br>
-`GET	/{application}/_statistics/{shard}?{params}`|
+| Get Shard Statistics | `GET /{application}/_shards/{shard}`<br>'GET /{application}/_statistics/{shard}'<br>`GET	/{application}/_statistics/{shard}?{params}`|
 | Merge Shard | `POST /{application}/_shards/{shard}` |
 | Delete Shard | `DELETE /{application}/_shards/{shard}` |
 | **Query Commands** |
