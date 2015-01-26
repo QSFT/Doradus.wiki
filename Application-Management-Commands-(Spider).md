@@ -23,7 +23,7 @@ An existing application’s schema is modified with the following REST command:
 
 `POST /_application/{application}`
 
-where `{application}` is the application’s name. The request must include the modified schema in XML or JSON as specified by the request’s `content-type` header. Because an application’s name cannot be changed, {application} must match the application name in the schema. Note that the application’s key cannot be changed either. If the request is successful, a `200 OK` response is returned with no message body.
+where {`application`} is the application’s name. The request must include the modified schema in XML or JSON as specified by the request’s `content-type` header. Because an application’s name cannot be changed, {application} must match the application name in the schema. An application’s key cannot be changed either, hence if the application was defined with a key, the same key must be provided. If application was defined without a key, a key can be added by including it in the updated schema. If the request is successful, a `200 OK` response is returned with no message body.
 
 Modifying an application *replaces* its current schema. All schema changes are allowed, including adding and removing any schema component type, although there is no way to rename a schema component. However, minimal updates are made to accommodate changes to existing data. Some changes require explicit requests for *data cleanup* tasks to remove or re-index obsolete data. Various schema change scenarios and their data cleanup implications are summarized below:
 
@@ -55,8 +55,9 @@ where `{application}` is the application’s name.
 
 ### Delete Application
 
-An existing application—including all of its data—is deleted with the following command:
+An existing application—including all of its data—is deleted with one the the following commands:
 
-`DELETE /_applications/{application}/{key}`
+    DELETE /_applications/{application}
+    DELETE /_applications/{application}/{key}`
 
-where `{application}` is the application’s name. The `{key}` must match the application’s defined key as a safety mechanism. When an application is deleted, all of its underlying stores (ColumnFamilies) are deleted. No data cleanup tasks are required.
+where {`application`} is the application’s name. If the application’s schema defines a key, the {`key`} must be provided in the command, and it must match. When an application is deleted, all of its underlying stores (ColumnFamilies) are deleted. No data cleanup tasks are required.
