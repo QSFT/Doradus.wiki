@@ -669,3 +669,25 @@ When the grouping field is used with a grouping function such as `BATCH`, `TERMS
 		&f=TERMS(WHERE(Size>100000).Subject),WHERE(Sender.Person.LastName:Cuthill).Tags
 
 If present, the query parameter (&q) is used first to select objects, the total number of which is reflected in the `<totalobjects>` element in the query results. Each outer `WHERE` function is used to further filter objects passed to the calculations of the corresponding aggregate groups.
+
+#### FIRST and LAST Functions
+
+The `FIRST` and `LAST` functions are similar to the `TOP` and `BOTTOM` functions except that a limited set of groups are returned based on the group names instead of the metric values. 
+
+    GET /Email/Person/_aggregate?q=*&m=COUNT(*)&f=FIRST(10,LastName)&range=0
+
+This query returns the first 10 `LastName` groups alphabetically. `LAST` returns the last groups (descending sort). This should help with aggregate queries that must be “paged”.
+
+#### Flattened Multi-level Grouping
+
+An aggregate query with multi-level grouping is returned as a nested document. When the TOP, BOTTOM, FIRST, or LAST functions are used, the limit value is normally applied to the corresponding grouping level only. For example:
+
+    GET /Email/Message/_aggregate?range=0&m=COUNT(*)
+        &f=TOP(10,Sender.Person.LastName),Sender.Person.FirstName
+
+This query returns the first 10 Sender.Person.LastName groups, but it returns all FirstName subgroups for each LastName group. The query can be flattened by adding the REST parameter &flat=true:
+
+GET /Email/Message/_aggregate?range=0&m=COUNT(*)
+&f=TOP(10,Sender.Person.LastName),Sender.Person.FirstName&flat=true
+	
+This returns only the top 10 LastName/FirstName group pairs. This allows a more predictable result size, e.g., when the results will be displayed in a web page.
