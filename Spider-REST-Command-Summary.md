@@ -11,7 +11,7 @@ The REST API commands supported by Doradus Spider are summarized below:
 | Modify Application | `PUT    /_applications/{application}` |
 | List All Applications |` GET    /_applications` |
 | List Application | `GET    /_applications/{application}` |
-| Delete Application | `DELETE    /_applications/{application}/{key}` |
+| Delete Application | `DELETE    /_applications/{application}`<br>`DELETE    /_applications/{application}/{key}` |
 | **Object Update Commands** |
 | Add Batch | `POST    /{application}/{table}` |
 | Update Batch | `PUT    /{application}/{table}` |
@@ -22,11 +22,6 @@ The REST API commands supported by Doradus Spider are summarized below:
 | Object Query via Entity | `GET    /{application}/{table}/_query` <br> `PUT    /{application}`/{table}/_query |
 | Aggregate Query via URI | `GET    /{application}/{table}/_aggregate?{params}` |
 | Aggregate Query via Entity | `GET    /{application}/{table}/_aggregate` <br> `PUT    /{application}/{table}/_aggregate` |
-| **Statistics Commands** |
-| Refresh Table Statistics | `PUT    /{application}/{table}/_statistics/_refresh` |
-| Refresh Single Statistic |` PUT    /{application}/{table}/_statistics/{stat}/_refresh` |
-| Get Refresh Status | `GET    /{application}/{table}/_statistics/_status` |
-| Query Statistic | `GET    /{application}/{table}/_statistics/{stat}?{params}` |
 | **Task Management Commands** |
 | Get All Task Status | `GET    /_tasks` |
 | Get Application Task Status |` GET    /_tasks/{application`} |
