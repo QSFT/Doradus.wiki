@@ -38,7 +38,7 @@ Mainly for testing REST commands in a browser, the following URI query parameter
 These parameters can be used together or independently. They can be added to any other parameters already used by the REST command, if any. Examples:
 
 	GET /_applications?format=json
-	GET /Msgs/Message/_statistics/_status?format=xml&api=2
+	GET /_tasks/Msgs?format=xml&api=2
 	GET /Msgs/Person/_query?q=LastName:Smith&s=5&api=2&format=json
 
 ### Common JSON Rules
