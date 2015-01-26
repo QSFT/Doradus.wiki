@@ -7,7 +7,7 @@ An application is a *tenant* hosted in a Doradus cluster. An application’s nam
 
 Each application is defined in a *schema*. When the schema is first used to create the application, it is assigned to a specific *storage manager*. Depending on the Doradus server’s configuration, multiple storage managers may be available. An application’s schema can use core Doradus data model features plus extensions provided by the assigned storage service. Application schemas have the following components:
 
-* **Key**: A user-defined string that acts as a secondary identifier. The key is required to modify the schema or delete the application, hence it acts as an extra safety mechanism.
+* **Key**: A user-defined string that acts as a secondary identifier. The key is optional and acts as an extra safety mechanism. In application’s schema is defined with a key, the same key must be provided to modify the schema or delete the application.
 
 * **Options**: Application-level options (described below).
 
