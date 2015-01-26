@@ -28,3 +28,9 @@ The transitive function can be combined with quantifiers as shown below:
 `ALL(InternalRecipient.Person).Manager^.Name : Fred`
 
 This clause selects messages whose every internal recipient has a superior (manager, manager's manager, etc.) named `Fred`.
+
+The transitive function can also be used with WHERE filter clauses, as long as the filter appears after the transitive operator. For example:
+
+`Manager^.WHERE(LastName=Smith).FirstName : Do*`
+
+This query searches “up” the org chart for all `Manager` objects. Only managers whose `LastName` is `Smith` and whose `FirstName` begins with the letters `do` are selected.
