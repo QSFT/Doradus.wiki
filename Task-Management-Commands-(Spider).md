@@ -114,13 +114,6 @@ In JSON:
 			"schedule":"0 3 * * SAT",
 			"state": "Undefined"
 		},
-		"Msgs/Message/stat-refresh": {
-			"schedule": "*/30 * * * *",
-			"state": "Succeeded",
-			"last-scheduled-time": "Wed Mar 26 14:00:00 PDT 2014",
-			"last-started-time": "Wed Mar 26 14:00:06 PDT 2014",
-			"last-finished-time": "Wed Mar 26 14:00:07 PDT 2014"
-		},
 		"Msgs/Message/delete-scalar/MessageID": {
 			"state": "Succeeded",
 			"last-scheduled-time": "Wed Mar 26 14:47:00 PDT 2014",
@@ -133,7 +126,7 @@ As shown, each task has a hierarchical name that follows the format:
 
 	{application}/{table}/{task}[/{name}]
 
-`{task}` can be one any of the scheduled task types (`data-aging`, `data-checks`, or `stat-refresh`) or an on-demand task type (`delete-link`, `delete-scalar`, or `re-index`). The `{name}` is a statistic name for the `stat-refresh` task or the scalar or link field name for an on-demand cleanup task. For schedulable tasks, the respons includes the `schedule` definition of each task.
+`{task}` can be one any of the scheduled task types (`data-aging`) or an on-demand task type (`delete-link`, `delete-scalar`, or `re-index`). The `{name}` is a scalar or link field name for an on-demand cleanup task. For schedulable tasks, the response includes the `schedule` definition of each task..
 
 ### Modify Task
 
@@ -143,7 +136,7 @@ The following REST commands modify the current status of, respectively, (1) all 
 	PUT /_tasks/{application}/{table}?{command}
 	PUT /_tasks/{application}/{table}/{task}?{command}
 
-Where `{application}` is the name of an application, `{table}` is the name of a table owned by the application, and `{task}` is a scheduled task type owned by the table. When provided, `{task}` must be one of `data-aging`, `stat-refresh`, or `data-checks`. The given `{command}` must be one of the following:
+Where `{application}` is the name of an application, `{table}` is the name of a table owned by the application, and `{task}` is a scheduled task type owned by the table. When provided, `{task}` must be `data-aging`. The given `{command}` must be one of the following:
 
 * `start`: Immediately starts the affected task if it is not already running. This command can only be used for a single task at a time.
 
