@@ -1,4 +1,4 @@
-[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Spider Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Statistics (Spider)) | [Next](https://github.com/dell-oss/Doradus/wiki/Doradus-Query-Language (Spider))
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Spider Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Aliases (Spider)) | [Next](https://github.com/dell-oss/Doradus/wiki/Doradus-Query-Language (Spider))
 <br>
 [Spider Data Model](https://github.com/dell-oss/Doradus/wiki/Spider-Data-Model): Task Schedules
 <hr />
