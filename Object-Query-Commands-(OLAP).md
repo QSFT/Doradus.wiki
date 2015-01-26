@@ -43,6 +43,10 @@ where `{application}` is the application name, `{table}` is the perspective tabl
 		k=100
 		k=0		// returns first page
 
+
+* **`g=token`** (optional): Returns a secondary page of objects starting with the first object _greater _than the given continuation token. The continuation token must be one returned in a previous query. The `&g` parameter can only be used for queries that are not sorted (no `&o` parameter). The `&g` and `&e` parameters cannot both be used in the same query.
+* **`e=token`** (optional): Returns a secondary page of objects starting with the first object _equal _to the given continuation token. The continuation token must be one returned in a previous query. The `&e` parameter can only be used for queries that are not sorted (no `&o` parameter). The `&g` and `&e` parameters cannot both be used in the same query.
+
 * **`shards=shards`** (required*): A comma-separated list of shard names. Only the specified shards are searched. Either this or the `range` parameter must be provided. Examples:
 
 		shards=2010-01-01
