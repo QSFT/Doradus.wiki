@@ -29,3 +29,6 @@ This document is organized into the following sections:
 The following changes were made to reflect new features for the v2.3 release:
 
 - In object queries, the order parameter (&o) now supports multiple sort fields. Example: `&o=LastName,FirstName.`
+- The application schema `key` property is now optional. A key is only needed in a schema change or delete request when the applications was originally defined with a key.
+- Statistics have been de-implemented since Doradus OLAP provides a better solution for applications requiring complex aggregate queries. Statistics and related task management features have been removed from the documentation.
+- The `data-checks` task type has been removed in favor of the more specific data cleanup tasks.
