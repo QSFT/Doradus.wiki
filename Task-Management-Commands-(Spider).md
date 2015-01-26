@@ -3,7 +3,7 @@
 [Spider REST Commands](https://github.com/dell-oss/Doradus/wiki/Spider-REST-Commands): Task Management Commands
 <hr />
 
-Doradus Spider uses two kinds of background tasks. *Scheduled *tasks such as data aging and statistics refreshing are defined in an application’s schema and execute automatically based on their assigned schedule. Through REST commands, scheduled tasks can be temporarily suspended from normal execution and later resumed. A scheduled task can also be started immediately, or, if it currently executing, it can be stopped.
+Doradus Spider uses two kinds of background tasks. *Scheduled *tasks such as data aging are defined in an application’s schema and execute automatically based on their assigned schedule. Through REST commands, scheduled tasks can be temporarily suspended from normal execution and later resumed. A scheduled task can also be started immediately, or, if it currently executing, it can be stopped.
 
 *On-demand* tasks are requested via REST commands and executed once to perform a data cleanup function. Once started, an on-demand task can be stopped before it finishes via a REST command.
 
@@ -92,25 +92,18 @@ The following REST commands list the status, respectively, of (1) all tasks defi
 	GET /_tasks/{application}/{table}
 	GET /_tasks/{application}/{table}/{task}
 
-Where `{application}` is the name of an application, `{table}` is the name of a table owned by the application, and `{task}` is a scheduled task type owned by the table. When provided, `{task}` must be one of `data-aging`, `stat-refresh`, or `data-checks`. Tasks matching the given request, if any, are returned in a response such as the following. In XML:
+Where `{application}` is the name of an application, `{table}` is the name of a table owned by the application, and `{task}` is a scheduled task type owned by the table. When provided, `{task}` must be `data-aging`. Tasks matching the given request, if any, are returned in a response such as the following. In XML:
 
 	<tasks>
 		<task name="Msgs/Message/data-aging">
 			<schedule>0 3 * * SAT</schedule>
 			<state>Undefined</state>
 		</task>
-			<task name="Msgs/Message/stat-refresh">
-			<schedule>*/30 * * * *</schedule>
-			<state>Succeeded</state>
-			<last-scheduled-time>Wed Mar 26 14:00:00 PDT 2014</last-scheduled-time>
-			<last-started-time>Wed Mar 26 14:00:06 PDT 2014</last-started-time>
-			<last-finished-time>Wed Mar 26 14:00:07 PDT 2014</last-finished-time>
-		</task>
-			<task name="Msgs/Message/delete-scalar/MessageID">
-			<state>Succeeded</state>
-			<last-scheduled-time>Wed Mar 26 14:47:00 PDT 2014</last-scheduled-time>
-			<last-started-time>Wed Mar 26 14:47:14 PDT 2014</last-started-time>
-			<last-finished-time>Wed Mar 26 14:47:16 PDT 2014</last-finished-time>
+		<task name="Msgs/Message/delete-scalar/MessageID">
+		    <state>Succeeded</state>
+		    <last-scheduled-time>Wed Mar 26 14:47:00 PDT 2014</last-scheduled-time>
+		    <last-started-time>Wed Mar 26 14:47:14 PDT 2014</last-started-time>
+		    <last-finished-time>Wed Mar 26 14:47:16 PDT 2014</last-finished-time>
 		</task>
 	</tasks>
 
