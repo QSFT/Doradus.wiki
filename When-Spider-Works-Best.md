@@ -16,7 +16,7 @@ Doradus Spider databases are designed to support applications with one or more o
 
 * **Fine-grained updates**: Both batch and single-object updates are efficient. Frequent updates to single objects and even single fields are quick and immediately reflected in indexes. Data aging allows expiration of each object based on its own schedule.
 
-* **Complex aggregate queries**: DQL extensions such as compound/composite grouping and stored queries (statistics) provide a wide range of ways in which aggregate queries can be used.
+* **Complex aggregate queries**: DQL extensions such as compound/composite grouping provide a wide range of ways in which aggregate queries can be used.
 
 Conversely, Doradus Spider is not a good choice in the following scenarios:
 
