@@ -28,9 +28,9 @@ An existing application’s schema is modified with the following REST command:
 
 	POST /_application/{application}
 
-where `{application}` is the application’s name. The request must include the application’s modified schema in XML or JSON as specified by the request’s `content-type` header. Because an application’s name cannot be changed, {application} must match the application name in the schema. If the request is successful, a `200 OK` response is returned with no message body.
+where `{application}` is the application’s name. The request must include the application’s modified schema in XML or JSON as specified by the request’s `content-type` header. Because an application’s name cannot be changed, {application} must match the application name in the schema. An application’s key cannot be changed either, hence if the application was defined with a key, the same key must be provided. If application was defined without a key, a key can be added by including it in the updated schema. If the request is successful, a `200 OK` response is returned with no message body.
 
-Modifying an application *replaces* its current schema. If any previously-defined tables or fields are omitted in the new schema, those tables/fields can no longer be referenced in queries, but existing data is not modified or deleted. Data is deleted only when an object is explicitly deleted, the owning shard is explicitly deleted, or  shard is automatically deleted due to data aging.
+Modifying an application *replaces* its current schema. If any previously-defined tables or fields are omitted in the new schema, those tables/fields can no longer be referenced in queries, but existing data is not modified or deleted. Data is deleted only when an object is explicitly deleted, the owning shard is explicitly deleted, or  the shard is automatically deleted due to data aging.
 
 ### List Application
 
@@ -48,8 +48,9 @@ where `{application}` is the application’s name.
 
 ### Delete Application
 
-An existing application—including all of its data—is deleted with the following command:
+An existing application—including all of its data—is deleted with one of the following commands:
 
-	DELETE /_applications/{application}/{key}
+	DELETE /_applications/{application}
+        DELETE /_applications/{application}/{key}
 
-where `{application}` is the application’s name. The `{key}` must match the application’s defined key as a safety mechanism.
+where `{application}` is the application’s name. If the application’s schema defines a key, the `{key}` must be provided in the command, and it must match.
