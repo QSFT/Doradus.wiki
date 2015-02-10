@@ -24,7 +24,7 @@ We're proud to announce the release of Doradus version 2.2 (v2.2). Here's a summ
 
 ## OpenShift Cartridge
 
-Doradus is available as an [OpenShift](https://www.openshift.com/) cartridge! See the Github project [doradus-openshift-quickstart](https://github.com/dell-oss/doradus-openshift-quickstart) for cartridge scripts and instructions. This experimental project allows you to create a do-it-yourself (DIY) cartridge that runs a single Doradus+Cassandra instance.
+Doradus is available as an [OpenShift](https://www.openshift.com/) cartridge! See the Github project [doradus-origin-openshift-cartridge](https://github.com/TraDuong1/openshift-origin-cartridge-doradus) for cartridge scripts and instructions. This experimental project allows you to create a do-it-yourself (DIY) cartridge that runs a single Doradus+Cassandra instance.
 
 ## OLAP
 - Several memory and performance improvements have been made, allowing data to be loaded faster with less memory. In one internal load test, we can load **1 billion objects** at an average rate of **500,000 objects/second** -- on a single node!
