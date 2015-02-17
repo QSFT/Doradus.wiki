@@ -31,4 +31,7 @@ The following changes were made to reflect new features for the v2.3 release:
 - In object queries, the order parameter (&o) now supports multiple sort fields. Example: `&o=LastName,FirstName.`
 - The application schema `key` property is now optional. A key is only needed in a schema change or delete request when the applications was originally defined with a key.
 - Statistics have been de-implemented since Doradus OLAP provides a better solution for applications requiring complex aggregate queries. Statistics and related task management features have been removed from the documentation.
-- The `data-checks` task type has been removed in favor of the more specific data cleanup tasks.
+- In input messages, an XML element can contain characters that are considered illegal in XML by base64-encoding the element content and adding the attribute `encoding="base64"`. In output messages, Doradus performs this encoding automatically.
+- The <schedules> section of schema definitions has been eliminated in favor of the application- and table-level option `data-check-frequency`.
+- All task types other than `data-aging` have been eliminated, and a single `GET /_tasks` command is now used to query task status.
+- Aggregate queries support new `FIRST` and `LAST` grouping functions, which limit group results based on group names instead of metric values.
