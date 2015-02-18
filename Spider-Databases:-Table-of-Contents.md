@@ -45,5 +45,4 @@
    * [Get Object Command](https://github.com/dell-oss/Doradus/wiki/Get-Object-Command (Spider))
    * [Object Query Commands](https://github.com/dell-oss/Doradus/wiki/Object-Query-Commands (Spider))
    * [Aggregate Query Commands](https://github.com/dell-oss/Doradus/wiki/Aggregate-Query-Commands (Spider))
-   * [Statistic Commands](https://github.com/dell-oss/Doradus/wiki/Statistic-Commands (Spider))
    * [Task Status Commands](https://github.com/dell-oss/Doradus/wiki/Task-Status-Commands (Spider))
