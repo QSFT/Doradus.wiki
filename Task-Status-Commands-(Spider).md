@@ -6,6 +6,7 @@
 Doradus Spider uses background tasks to perform data aging. These tasks execute automatically at their defined frequency. On multi-node clusters, Doradus ensures that each data-aging task is executed by only a single node at each scheduled occurrence. The following REST command is available to list the status of all known tasks:
 GET /_tasks
 This command returns a response such as the following:
+````
     <tasks>
         <task name="Msgs/Message/data-aging">
              <Executor>127.0.0.1</Executor>
@@ -26,7 +27,7 @@ This command returns a response such as the following:
             <Status>Completed</Status>
         </task>
     </tasks>
-
+````
 In JSON:
 
 {"tasks": {
