@@ -24,13 +24,5 @@ The REST API commands supported by Doradus Spider are summarized below:
 | Aggregate Query via Entity | `GET    /{application}/{table}/_aggregate` <br> `PUT    /{application}/{table}/_aggregate` |
 | **Task Status Commands** |
 | Get All Task Status | `GET    /_tasks` |
-| Get Application Task Status |` GET    /_tasks/{application`} |
-| Get Table Task Status | `GET    /_tasks/{application}/{table}` |
-| Get Table Task Type Status | `GET    /_tasks/{application}/{table}/{task}` |
-| Modify Application Task Status | `PUT    /_tasks/{application}?{command}` |
-| Modify Table Tasks Status | `PUT    /_tasks/{application}/{table}?{command}` |
-| Modify Table Task Type Status | `PUT    /_tasks/{application}/{table}/{task}?{command`} |
-| Start Data Cleanup Task | `POST    /_tasks/{application}/{table}/{task}/{field}[?{params}]` |
-| Stop Data Cleanup Task | `DELETE    /_tasks/{application}/{table}/{task}/[{field}]` |
 
 Details on each command are described in the following sections.
