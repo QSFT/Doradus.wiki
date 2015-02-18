@@ -213,7 +213,7 @@ Some highlights of this schema (details described later):
 
 * The `Message` table uses these unique features:
 
-* Table-level sharding is enabled via the `sharding-field`, `sharding-granularity`, and `sharding-start` options, and automatic data aging is enabled via the `aging-field` and `retention-age` options.
+* Table-level sharding is enabled via the `sharding-field`, `sharding-granularity`, and `sharding-start` options, and automatic data aging is enabled via the `aging-field` and `retention-age` options. The data aging check frequency is set to 3 days.
 
 * A group field called `Participants` contains the link field `Sender` and a second-level group called `Recipients`, which contains the links `InternalRecipients` and `ExternalRecipients`. All three links point to the `Participant` table, allowing the `Participants` and `Recipients` group fields to be used in DQL quantifiers.
 
@@ -226,5 +226,3 @@ Some highlights of this schema (details described later):
 * The `Address` table declares the `Messages` link as `sharded` to leverage its target table’s sharding.
 
 * The `Domain` table declares the `InternalID` field with the non-default `NullAnalyzer`. This means the `InternalID` can be returned in queries but is not indexed and cannot be searched.
-
-* The application defines a `schedule` for the `data-aging` task in the `Message` table, assigning its schedule the cron expression "`0 0 3 * *`", which means “every day at 03:00".
