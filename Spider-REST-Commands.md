@@ -13,4 +13,4 @@ This section provides an overview of the Doradus REST API and describes REST com
    * [Object Query Commands](https://github.com/dell-oss/Doradus/wiki/Object-Query-Commands (Spider))
    * [Aggregate Query Commands](https://github.com/dell-oss/Doradus/wiki/Aggregate-Query-Commands (Spider))
    * [Statistic Commands](https://github.com/dell-oss/Doradus/wiki/Statistic-Commands (Spider))
-   * [Task Management Commands](https://github.com/dell-oss/Doradus/wiki/Task-Management-Commands (Spider))
+   * [Task Status Commands](https://github.com/dell-oss/Doradus/wiki/Task-Status-Commands (Spider))
