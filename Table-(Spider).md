@@ -74,8 +74,7 @@ Where `<value>` is a positive integer and `<units>`, if provided, is `days`, `mo
 
     `<value> <units>`
 
-Where `<value>` is a positive integer and `<units>` is `MINUTES`, `HOURS`, or `DAYS`. (Singular forms of these mnemonics are also allowed.) If a non-zero `retention-age` is specified but `aging-check-frequency` is not specified, it defaults to `1 DAY`.
-
+    Where `<value>` is a positive integer and `<units>` is `MINUTES`, `HOURS`, or `DAYS`. (Singular forms of these mnemonics are also allowed.) If a non-zero `retention-age` is specified but `aging-check-frequency` is not specified, it defaults to `1 DAY`.
 
 When data aging is enabled, each object’s aging field can be modified at any time. An object is deleted only when the aging field has a value.
 
