@@ -1,4 +1,4 @@
-[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Spider Databases: Table-of-Contents) | [Previous] (https://github.com/dell-oss/Doradus/wiki/Statistic-Commands (Spider)) 
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Spider Databases: Table-of-Contents) | [Previous] (https://github.com/dell-oss/Doradus/wiki/Aggregate-Query-Commands (Spider))
 <br>
 [Spider REST Commands](https://github.com/dell-oss/Doradus/wiki/Spider-REST-Commands): Task Management Commands
 <hr />
