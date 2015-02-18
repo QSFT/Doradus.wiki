@@ -22,7 +22,7 @@ The REST API commands supported by Doradus Spider are summarized below:
 | Object Query via Entity | `GET    /{application}/{table}/_query` <br> `PUT    /{application}`/{table}/_query |
 | Aggregate Query via URI | `GET    /{application}/{table}/_aggregate?{params}` |
 | Aggregate Query via Entity | `GET    /{application}/{table}/_aggregate` <br> `PUT    /{application}/{table}/_aggregate` |
-| **Task Management Commands** |
+| **Task Status Commands** |
 | Get All Task Status | `GET    /_tasks` |
 | Get Application Task Status |` GET    /_tasks/{application`} |
 | Get Table Task Status | `GET    /_tasks/{application}/{table}` |
