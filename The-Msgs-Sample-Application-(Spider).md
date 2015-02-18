@@ -132,6 +132,7 @@ The same schema in JSON is shown below:
 					"sharding-start": "2010-07-17",
 					"aging-field": "SendDate",
 					"retention-age": "5 YEARS"
+					"aging-check-frequency": "3 DAYS"
 				},
 				"fields": {
 					"Body": {"type": "TEXT"},
@@ -204,9 +205,6 @@ The same schema in JSON is shown below:
 			}
 		}
 		},
-		"schedules": [
-			{"schedule": {"table": "Message", "type": "data-aging", "value": "0 3 * * SAT"}},
-		]
 	}}
 
 Some highlights of this schema (details described later):
