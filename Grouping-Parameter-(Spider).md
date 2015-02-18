@@ -861,7 +861,7 @@ When the aggregate query has multiple grouping fields, a `TOP` or `BOTTOM` funct
 	GET /Msgs/Message/_aggregate?m=COUNT(*)&f=TOP(3,Sender.Person),BOTTOM(2,TRUNCATE(SendDate,DAY))`
 
 #### FIRST and LAST Functions
-The FIRST and LAST functions are similar to the TOP and BOTTOM functions except that a limited set of groups are returned based on the group names instead of the metric values.
+The FIRST and LAST functions are similar to the TOP and BOTTOM functions except that a limited set of groups are returned based on the _group names_ instead of the _metric values_.
 
     GET /Email/Person/_aggregate?q=*&m=COUNT(*)&f=FIRST(10,LastName)&range=0
 
