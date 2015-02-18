@@ -10,7 +10,6 @@
    * [Object IDs](https://github.com/dell-oss/Doradus/wiki/Object IDs (Spider))
    * [Fields](https://github.com/dell-oss/Doradus/wiki/Fields (Spider))
    * [Aliases](https://github.com/dell-oss/Doradus/wiki/Aliases (Spider))
-   * [Task Schedules](https://github.com/dell-oss/Doradus/wiki/Task Schedules (Spider))
 * [Doradus Query Language (DQL)](https://github.com/dell-oss/Doradus/wiki/Doradus-Query-Language (Spider))
    * [Query Perspective](https://github.com/dell-oss/Doradus/wiki/Query-Perspective (Spider))
    * [Clauses](https://github.com/dell-oss/Doradus/wiki/Clauses (Spider))
