@@ -54,6 +54,7 @@ The schema for the `Msgs` application is shown below in XML:
 					<option name="retention-age">5 YEARS</option>
 					<option name="sharding-start">2010-07-17</option>
 					<option name="aging-field">SendDate</option>
+                                        <option name="aging-check-frequency">3 DAYS</option>
 				</options>
 				<fields>
 					<field name="Body" type="TEXT"/>
@@ -112,9 +113,6 @@ The schema for the `Msgs` application is shown below in XML:
 				</fields>
 			</table>
 		</tables>
-		<schedules>
-			<schedule type="data-aging" value="0 3 * * SAT" table="Message"/>
-		</schedules>
 	</application>
 
 
