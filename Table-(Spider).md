@@ -72,7 +72,7 @@ Where `<value>` is a positive integer and `<units>`, if provided, is `days`, `mo
 
 * **`aging-check-frequency`**: This option specifies how often a background task should check the table for expired objects. At the table level, this option overrides the default value, if specified, at the application level. The value of this option must be in the form:
 
-    <value> <units>
+    `<value> <units>`
 
 Where `<value>` is a positive integer and `<units>` is `MINUTES`, `HOURS`, or `DAYS`. (Singular forms of these mnemonics are also allowed.) If a non-zero `retention-age` is specified but `aging-check-frequency` is not specified, it defaults to `1 DAY`.
 
