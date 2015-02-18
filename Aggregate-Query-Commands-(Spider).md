@@ -1,4 +1,4 @@
-[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Spider Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Object-Query-Commands (Spider)) | [Next](https://github.com/dell-oss/Doradus/wiki/Statistic-Commands (Spider))
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Spider Databases: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Object-Query-Commands (Spider)) | [Next](https://github.com/dell-oss/Doradus/wiki/Task-Status-Commands (Spider))
 <br>
 [Spider REST Commands](https://github.com/dell-oss/Doradus/wiki/Spider-REST-Commands): Aggregate Query Commands
 <hr />
@@ -74,4 +74,3 @@ In JSON:
 		"metric": "COUNT(*)",
 		"grouping-fields": "TOP(3,Sender.Person.Department)",
 	}}
-
