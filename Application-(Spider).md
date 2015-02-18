@@ -66,6 +66,7 @@ Doradus Spider supports the application-level option described below.
 			...
 		</application>
 * **`aging-check-frequency`**: This option specifies a default data aging check frequency for all tables in the application that use data aging. Any table can override this option with a table-specific option. The value of the aging-check-frequency must be in the form “<number> <units>” where <number> is a positive integer and <units> is MINUTES, HOURS, or DAYS. (Singular forms of these mnemonics are also allowed.) The following example sets the default data aging check frequency to 1 day:
+
 		<application name="Msgs">
 			<key>MsgsKey</key>
 			<options>
