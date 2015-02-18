@@ -13,8 +13,6 @@ Each application is defined in a *schema*. When the schema is first used to crea
 
 * **Tables**: Tables and their fields that the application owns.
 
-* **Task Schedules**: Schedule definitions for application background tasks such as data aging.
-
 The general structure of a schema definition in XML is shown below:
 
 	<application name="Msgs">
@@ -25,9 +23,6 @@ The general structure of a schema definition in XML is shown below:
 		<tables>
 			// table definitions
 		</tables>
-		<schedules>
-			// schedule definitions
-		</schedules>
 	</application>
 
 The general structure of a schema definition in JSON is shown below:
@@ -40,14 +35,11 @@ The general structure of a schema definition in JSON is shown below:
 		"tables": {
 			// table definitions
 		},
-		"schedules": [
-			// schedule definitions
-		]
 	}}
 
 ### Application Options
 
-Doradus Spider supports two application-level options, described below.
+Doradus Spider supports the application-level option described below.
 
 * **`StorageService`**: All applications can explicitly choose their storage service by defining the application-level option `StorageService`. The storage service name for Spider applications is `SpiderService`. Example:
 
@@ -70,6 +62,14 @@ Doradus Spider supports two application-level options, described below.
 			<key>MsgsKey</key>
 			<options>
 				<option name="AutoTables" value="false"/>
+			</options>
+			...
+		</application>
+* **`aging-check-frequency`**: This option specifies a default data aging check frequency for all tables in the application that use data aging. Any table can override this option with a table-specific option. The value of the aging-check-frequency must be in the form “<number> <units>” where <number> is a positive integer and <units> is MINUTES, HOURS, or DAYS. (Singular forms of these mnemonics are also allowed.) The following example sets the default data aging check frequency to 1 day:
+		<application name="Msgs">
+			<key>MsgsKey</key>
+			<options>
+				<option name="aging-check-frequency" value="false"/>
 			</options>
 			...
 		</application>
