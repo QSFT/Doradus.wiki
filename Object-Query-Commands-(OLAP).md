@@ -33,6 +33,12 @@ where `{application}` is the application name, `{table}` is the perspective tabl
 		f=InternalRecipients[3].Person.DirectReports.WHERE(LastName=Smith)[5].FirstName
 		f=Name,Manager(Name,Manager(Name))
 
+* **`m=metric expression list`** (optional): A comma-separated list of metric expressions to be computed and returned for each selected objects. The syntax for metric expressions is the same as for aggregate queries. Examples:
+		m=COUNT(DirectReports)
+		m=COUNT(Messages.MessageAsSender) AS 'Messages Sent'
+		m=COUNT(Messages.MessageAsSender),SUM(Messages.MessageAsSender.Size)
+		m=COUNT(DirectReports^.WHERE(LastName:smith))+COUNT(Manager^.WHERE(Department:support))
+
 * **`o=field [ASC|DESC]`** (optional): Orders the results by the specified *field*, which must be a scalar field belonging to the perspective table. Without this parameter, objects are returned in an internally-defined order. When an order field is specified, by default objects are sorted in ascending of the field’s value. Optionally, the field name can be followed by ASC to explicitly request ascending order or DESC to request descending order. Examples:
 
 		o=FirstName
