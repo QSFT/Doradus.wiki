@@ -598,7 +598,7 @@ In JSON:
 		]
 	}}
 
-When the precision parameter is DAY, WEEK, MONTH, QUARTER, or YEAR, the timestamp values in group names are returned as dates only. For example:
+When the precision parameter is `DAY`, `WEEK`, `MONTH`, `QUARTER`, or `YEAR`, the timestamp values in group names are returned as dates only. For example:
 
     GET /Email/Message/_aggregate?m=COUNT(*)&f=TRUNCATE(SendDate,WEEK)&range=0
 
