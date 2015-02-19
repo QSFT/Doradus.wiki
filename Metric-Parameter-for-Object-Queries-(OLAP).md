@@ -2,7 +2,7 @@
 <br>
 [OLAP Object Queries](https://github.com/dell-oss/Doradus/wiki/OLAP-Object-Queries): Metric Parameter for Object Queries
 <hr />
-In an object query, the metric parameter returns one or more metric computations for each selected object. These computed values are in addition to the field values specified by the fields parameter. The syntax for the metric parameter is the same as in aggregate queries: it is a comma-separated list of metric expressions. Each metric expression is an algebraic expression using metric functions, arithmetic operators, and parentheses. See the section [Metric Parameter for Aggregate Queries](https://github.com/dell-oss/Doradus/wiki/Meteric Parameter for Aggregate Queries) for full details. Below is an example object query with a single metric function:
+In an object query, the metric parameter returns one or more metric computations for each selected object. These computed values are in addition to the field values specified by the fields parameter. The syntax for the metric parameter is the same as in aggregate queries: it is a comma-separated list of metric expressions. Each metric expression is an algebraic expression using metric functions, arithmetic operators, and parentheses. See the section [Metric Parameter for Aggregate Queries](https://github.com/dell-oss/Doradus/wiki/Meteric Parameter for Aggregate Queries (OLAP)) for full details. Below is an example object query with a single metric function:
 
     GET /Email/Person/_query?shards=s1&m=COUNT(Messages.MessageAsSender)&f=FirstName,LastName
 
