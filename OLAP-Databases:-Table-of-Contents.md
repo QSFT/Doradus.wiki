@@ -33,7 +33,7 @@
    * [Link Clauses](https://github.com/dell-oss/Doradus/wiki/Link-Clauses (OLAP))
    * [Quantifier Functions](https://github.com/dell-oss/Doradus/wiki/Quantifier-Functions (OLAP))
    * [Transitive Function](https://github.com/dell-oss/Doradus/wiki/Transitive-Function (OLAP))
-   * [Count (`<link path>` (OLAP))](https://github.com/dell-oss/Doradus/wiki/Count-(link-path (OLAP))
+   * [Count (`<link path>` (OLAP))](https://github.com/dell-oss/Doradus/wiki/Count-(link-path) (OLAP))
 * [OLAP Object Queries](https://github.com/dell-oss/Doradus/wiki/OLAP-Object-Queries (OLAP))
    * [Query Parameters Overview](https://github.com/dell-oss/Doradus/wiki/Query-Parameters-Overview (OLAP))
    * [Fields Parameter](https://github.com/dell-oss/Doradus/wiki/Fields-Parameter (OLAP))
