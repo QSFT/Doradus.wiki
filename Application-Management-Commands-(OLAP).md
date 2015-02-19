@@ -14,11 +14,7 @@ The request must include the application’s schema as an input entity in XML or
 
 Because Doradus supports *idempotent* updates, using this command for an existing application is not an error and treated as a Modify Application command. If the identical schema is added twice, the second command is treated as a no-op.
 
-OLAP supports all core Doradus data model concepts with the following restrictions:
-
-* The only application-level option supported is `StorageService`, which can be explicitly set to `OLAPService` if there are multiple storage services supported by the server.
-
-* The only task schedule type supported by OLAP is `data-aging`. This task schedule defines how often the data aging task looks for and deletes expired shards.
+A new application is automatically created as an OLAP application if the Doradus server is appropriately configured. However, an application can be explicitly managed by the OLAP server by setting the application-level option `StorageService` to `OLAPService`.
 
 See [The `Email `Sample Application](https://github.com/dell-oss/Doradus/wiki/The-Email-Sample-Application) section for an example schema in XML and JSON.
 
