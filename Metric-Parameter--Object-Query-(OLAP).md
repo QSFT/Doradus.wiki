@@ -6,27 +6,27 @@ In an object query, the metric parameter returns one or more metric computations
 
     GET /Email/Person/_query?shards=s1&m=COUNT(Messages.MessageAsSender)&f=FirstName,LastName
 
-This query selects all Person objects and returns their FirstName and LastName fields. Additionally, the metric parameter returns the COUNT of all Messages.MessageAsSender values for each object. The metric expression result is returned as an additional field element whose name equals the metric expression text. Example:
+This query selects all `Person` objects and returns their `FirstName` and `LastName` fields. Additionally, the metric parameter returns the `COUNT` of all `Messages.MessageAsSender` values for each object. The metric expression result is returned as an additional field element whose name equals the metric expression text. Example:
 ```
 <results>
-<totalobjects>185</totalobjects>
-<docs>
-<doc>
-<field name="COUNT(Messages.MessageAsSender)">3</field>
-<field name="FirstName">Chris</field>
-<field name="LastName">Rudd</field>
-<field name="_ID">+IBGjRcg4dMXgu3l7aOZXg==</field>
-<field name="_shard">s1</field>
-</doc>
-<doc>
-<field name="COUNT(Messages.MessageAsSender)">9</field>
-<field name="FirstName">Scott</field>
-<field name="LastName">Reasoner</field>
-<field name="_ID">+eVQDWAtRBSjWc6DHYVtTg==</field>
-<field name="_shard">s1</field>
-</doc>
-...
-</docs>
+    <totalobjects>185</totalobjects>
+    <docs>
+        <doc>
+            <field name="COUNT(Messages.MessageAsSender)">3</field>
+            <field name="FirstName">Chris</field>
+            <field name="LastName">Rudd</field>
+            <field name="_ID">+IBGjRcg4dMXgu3l7aOZXg==</field>
+            <field name="_shard">s1</field>
+        </doc>
+        <doc>
+            <field name="COUNT(Messages.MessageAsSender)">9</field>
+            <field name="FirstName">Scott</field>
+            <field name="LastName">Reasoner</field>
+            <field name="_ID">+eVQDWAtRBSjWc6DHYVtTg==</field>
+            <field name="_shard">s1</field>
+        </doc>
+        ...
+    </docs>
 <results>
 ```
 The field name used for the metric function can be customized for easier recognition using the AS syntax. Example:
@@ -39,7 +39,7 @@ Multiple expressions can be computed by the metrics parameter by separating each
 
     GET /Email/Person/_query?range=0&f=FirstName,LastName
 &m=COUNT(Messages.MessageAsSender) AS TotalMessages,
-   SUM(Messages.MessageAsSender.Size) AS TotalSize
+SUM(Messages.MessageAsSender.Size) AS TotalSize
 
 Below is an example where a metric computation uses an algebraic expression to compute a more complex result:
 
