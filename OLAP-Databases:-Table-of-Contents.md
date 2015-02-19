@@ -41,7 +41,7 @@
    * [Query Results](https://github.com/dell-oss/Doradus/wiki/Query-Results (OLAP))
 * [OLAP Aggregate Queries](https://github.com/dell-oss/Doradus/wiki/OLAP-Aggregate-Queries)
    * [Aggregate Parameters Overview](https://github.com/dell-oss/Doradus/wiki/Aggregate-Parameters-Overview (OLAP))
-   * [Metric Parameter](https://github.com/dell-oss/Doradus/wiki/Metric-Parameter (OLAP))
+   * [Metric Parameter for Aggregate Queries](https://github.com/dell-oss/Doradus/wiki/Metric-Parameter for Aggregate Queries (OLAP))
    * [Grouping Parameter](https://github.com/dell-oss/Doradus/wiki/Grouping-Parameter (OLAP))
    * [Multi-metric Aggregate Queries](https://github.com/dell-oss/Doradus/wiki/Multi-metric-Aggregate-Queries (OLAP))
    * [Pair Parameter](https://github.com/dell-oss/Doradus/wiki/Pair-Parameter (OLAP))
