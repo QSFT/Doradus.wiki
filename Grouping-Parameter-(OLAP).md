@@ -845,4 +845,4 @@ As shown, the majority of messages (5925) did not match either query expression 
 Note that the query expressions do not need to use the same fields. Each query expression can use any criteria to create its groups. Example:
 
     GET /Email/Message/_aggregate?m=COUNT(*)&range=0
-&f=SETS(Size < 1000, Tags=Customer, Sender.Person.Department:support)
+    &f=SETS(Size < 1000, Tags=Customer, Sender.Person.Department:support)
