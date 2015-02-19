@@ -30,3 +30,10 @@ The following changes were made to reflect new features for the v2.3 release:
 * Aggregate queries support new `FIRST` and `LAST` grouping functions, which limit group results based on group names instead of metric values.
 * Aggregate queries that use the `TOP`, `BOTTOM`, `FIRST`, or `LAST` functions can be “flattened” by adding the REST parameter `&flat=true`. This allows a more predicable output size for multi-level queries.
 * Object queries now support paged queries using the continuation parameters “continue at” (&e) and “continue greater than” (&g).
+* When the TRUNCATE function uses precisions coarser than HOUR, the timestamp values returned in groups use a date format (`YYYY-MM-DD`). That is, the time components are omitted.
+* In input messages, an XML element can contain characters that are considered illegal in XML by base64-encoding the element content and adding the attribute `encoding="base64"`. In output messages, Doradus performs this encoding automatically.
+* The `<schedules>` section of a schema has been eliminated in favor of the application-level option `data-check-frequency`.
+* All task types other than `data-aging` have been eliminated, and a single `GET /_tasks` command is now used to query task status.
+* Objects can now be added with an explicit `_ID` assigned, in which case Doradus assigns a network-unique ID value.
+* Aggregate query grouping expressions can now use the `SETS` function to create groups with arbitrary query expressions. Example: `&f=SETS(Size<10`, `Tags=Customer`, `Sender.Person.Department:support)`.
+* Object queries can now use the metric parameter (`&m`) to request one or more metric expressions for each selected object. The metric expressions allowed are the same as used by aggregate queries, including the `AS` clause for relabeling output fields in the query result.
