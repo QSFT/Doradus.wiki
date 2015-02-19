@@ -26,10 +26,8 @@ The REST API commands supported by Doradus OLAP are summarized below:
 | Aggregate Query via URI | `GET /{application}/{table}/_aggregate?{params}` |
 | Aggregate Query via Entity | `GET /{application}/{table}/_aggregat` <br> `PUT /{application}/{table}/_aggregate` |
 | Find Duplicates | `GET /{application}/{table}/_duplicates?{params}` |
-| **Task Management Commands** |
+| **Task Status Commands** |
 | Get All Tasks Status | `GET /_tasks` |
-| Get Application Task Status | `GET /_tasks/{application}` |
-| Modify Application Task Status | `PUT /_tasks/{application}?{command}` |
 | **OLAP Browser Interface** |
 | OLAP Browser Home | `GET /_olapp` |
 
