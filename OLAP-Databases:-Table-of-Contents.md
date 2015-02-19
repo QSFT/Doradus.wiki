@@ -14,7 +14,6 @@
    * [Object IDs](https://github.com/dell-oss/Doradus/wiki/Object-IDs (OLAP))
    * [Fields](https://github.com/dell-oss/Doradus/wiki/Fields (OLAP))
    * [Aliases](https://github.com/dell-oss/Doradus/wiki/Aliases (OLAP))
-   * [Tasks and Schedules](https://github.com/dell-oss/Doradus/wiki/Tasks-and-Schedules (OLAP))
    * [OLAP Sharding Model](https://github.com/dell-oss/Doradus/wiki/OLAP-Sharding-Model)
    * [Cross-shard Relationships: Xlinks](https://github.com/dell-oss/Doradus/wiki/Cross-shard-Relationships:-Xlinks (OLAP))
    * [Shard Aging](https://github.com/dell-oss/Doradus/wiki/Shard-Aging (OLAP))
