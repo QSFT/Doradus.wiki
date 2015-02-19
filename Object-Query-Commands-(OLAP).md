@@ -34,6 +34,7 @@ where `{application}` is the application name, `{table}` is the perspective tabl
 		f=Name,Manager(Name,Manager(Name))
 
 * **`m=metric expression list`** (optional): A comma-separated list of metric expressions to be computed and returned for each selected objects. The syntax for metric expressions is the same as for aggregate queries. Examples:
+
 		m=COUNT(DirectReports)
 		m=COUNT(Messages.MessageAsSender) AS 'Messages Sent'
 		m=COUNT(Messages.MessageAsSender),SUM(Messages.MessageAsSender.Size)
