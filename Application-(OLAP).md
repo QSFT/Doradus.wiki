@@ -22,9 +22,6 @@ The general structure of a schema definition in XML is shown below:
 	<tables>
 		// table definitions
 	</tables>
-	<schedules>
-		// schedule definitions
-	</schedules>
 </application>
 ```
 
@@ -39,8 +36,5 @@ The general structure of a schema definition in JSON is shown below:
 	"tables": {
 		// table definitions
 	},
-	"schedules": [
-		// schedule definitions
-	]
 }}
 ```
