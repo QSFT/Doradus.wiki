@@ -29,7 +29,7 @@ This query selects all `Person` objects and returns their `FirstName` and `LastN
     </docs>
 <results>
 ```
-The field name used for the metric function can be customized for easier recognition using the AS syntax. Example:
+The field name used for the metric function can be customized for easier recognition using the `AS` syntax. Example:
 
     GET /Email/Person/_query?shards=s1&m=COUNT(Messages.MessageAsSender) AS 'Messages Sent'
 &f=FirstName,LastName
@@ -46,4 +46,4 @@ Below is an example where a metric computation uses an algebraic expression to c
     GET /Email/Person/_query?range=0&f=FirstName,LastName
 &m=COUNT(DirectReports^.WHERE(LastName:smith)) + COUNT(Manager^.WHERE(Department:support))
 
-In addition to FirstName and LastName, this query returns for each person the sum of (1) the count of all DirectReports transitively (“down” the org chart) whose LastName contains the term “smith”, and (2) the count of all Managers transitively (“up” the org chart) whose Department contains the term “support”.
+In addition to `FirstName` and `LastName`, this query returns for each person the sum of (1) the count of all `DirectReports` transitively (“down” the org chart) whose `LastName` contains the term “smith”, and (2) the count of all `Managers` transitively (“up” the org chart) whose `Department` contains the term “support”.
