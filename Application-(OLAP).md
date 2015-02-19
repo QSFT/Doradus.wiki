@@ -8,8 +8,8 @@ Each application is defined in a _schema_. When the schema is first used to crea
 
 - **Key**: A user-defined string that acts as a secondary identifier. The key is optional and acts as an extra safety mechanism. In application’s schema is defined with a key, the same key must be provided to modify the schema or delete the application.
 - **Options**: The following application-level options can be defined: 
-    - `StorageService`, which defines the storage service that will manage the application's data.
-    - 'aging-check-frequency`: Specifies the data aging check frequency for the application. The value of the aging-check-frequency must be in the form “<number> <units>” where <number> is a positive integer and <units> is MINUTES, HOURS, or DAYS. (Singular forms of these mnemonics are also allowed.) At the specified frequency, a background task looks for and deletes expired shards.
+    - `StorageService`: which defines the storage service that will manage the application's data.
+    - `aging-check-frequency`: Specifies the data aging check frequency for the application. The value of the `aging-check-frequency` must be in the form “<number> <units>” where <number> is a positive integer and <units> is `MINUTES`, `HOURS`, or `DAYS`. (Singular forms of these mnemonics are also allowed.) At the specified frequency, a background task looks for and deletes expired shards.
 - **Tables**: Tables and their fields that the application owns.
 - **Task Schedules**: Schedule definitions for application background tasks such as data aging.
 
