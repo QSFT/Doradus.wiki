@@ -731,29 +731,29 @@ The SETS function allows aggregate query groups to be created from arbitrary que
 Where each <query> is a DQL query expression that selects a set of objects from the perspective table. The queries can overlap such that multiple expressions can select the same objects. For example, the following query selects messages with overlapping Size values:
 
     GET /Email/Message/_aggregate?range=0&m=COUNT(*)
-&f=SETS(Size < 1000, Size > 100 AND Size < 100000, Size > 10000)
+    &f=SETS(Size < 1000, Size > 100 AND Size < 100000, Size > 10000)
 
 This returns a result such as the following:
 ```
 <results>
-<aggregate metric="COUNT(*)" query="*" group="SETS(Size < 1000, Size > 100 AND Size < 100000, Size > 10000)"/>
-<totalobjects>6030</totalobjects>
-<summary>6030</summary>
-<totalgroups>3</totalgroups>
-<groups>
-<group>
-<metric>125</metric>
-<field name="SETS(Size < 1000, Size > 100 AND Size < 100000, Size > 10000)">Size IN {null - 1000}</field>
-</group>
-<group>
-<metric>5925</metric>
-<field name="SETS(Size < 1000, Size > 100 AND Size < 100000, Size > 10000)">(Size IN {100 - null}) AND (Size IN {null - 100000})</field>
-</group>
-<group>
-<metric>1254</metric>
-<field name="SETS(Size < 1000, Size > 100 AND Size < 100000, Size > 10000)">Size IN {10000 - null}</field>
-</group>
-</groups>
+    <aggregate metric="COUNT(*)" query="*" group="SETS(Size < 1000, Size > 100 AND Size < 100000, Size > 10000)"/>
+    <totalobjects>6030</totalobjects>
+    <summary>6030</summary>
+    <totalgroups>3</totalgroups>
+    <groups>
+        <group>
+            <metric>125</metric>
+            <field name="SETS(Size < 1000, Size > 100 AND Size < 100000, Size > 10000)">Size IN {null - 1000}</field>
+        </group>
+        <group>
+            <metric>5925</metric>
+            <field name="SETS(Size < 1000, Size > 100 AND Size < 100000, Size > 10000)">(Size IN {100 - null}) AND (Size IN {null - 100000})</field>
+        </group>
+        <group>
+            <metric>1254</metric>
+            <field name="SETS(Size < 1000, Size > 100 AND Size < 100000, Size > 10000)">Size IN {10000 - null}</field>
+        </group>
+    </groups>
 </results>
 ```
 By default, each group uses the corresponding query expression in both the field name and value. The query expression text may not match the original query text exactly since expressions may be transformed internally. A custom field name can be used by using the AS syntax after the SETS function. Example:
