@@ -598,6 +598,29 @@ In JSON:
 		]
 	}}
 
+When the precision parameter is DAY, WEEK, MONTH, QUARTER, or YEAR, the timestamp values in group names are returned as dates only. For example:
+
+    GET /Email/Message/_aggregate?m=COUNT(*)&f=TRUNCATE(SendDate,WEEK)&range=0
+
+This returns a response such as the following:
+```
+<results>
+    <aggregate metric="COUNT(*)" query="*" group="TRUNCATE(SendDate,WEEK)"/>
+    <totalobjects>6030</totalobjects>
+    <summary>6030</summary>
+    <totalgroups>2</totalgroups>
+    <groups>
+        <group>
+            <metric>5972</metric>
+            <field name="TRUNCATE(SendDate,WEEK)">2010-07-19</field>
+        </group>
+        <group>
+            <metric>58</metric>
+            <field name="TRUNCATE(SendDate,WEEK)">2010-07-26</field>
+        </group>
+    </groups>
+</results>
+```
 #### UPPER and LOWER Functions
 
 When a text field is used as a grouping field in an aggregate query, *actual* field values are used to form each group value. For example, in this query:
