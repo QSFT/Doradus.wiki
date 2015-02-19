@@ -6,4 +6,6 @@ An _object query_ is a DQL query that selects and returns selected fields for ob
 
    * [Query Parameters Overview](https://github.com/dell-oss/Doradus/wiki/Query-Parameters-Overview (OLAP))
    * [Fields Parameter](https://github.com/dell-oss/Doradus/wiki/Fields-Parameter (OLAP))
+   * [Metric Parameter for Object Quries](https://github.com/dell-oss/Doradus/wiki/Fields-Parameter (OLAP))
+   * [Order Parameter](https://github.com/dell-oss/Doradus/wiki/Order-Parameter (OLAP))
    * [Query Results](https://github.com/dell-oss/Doradus/wiki/Query-Results (OLAP))
