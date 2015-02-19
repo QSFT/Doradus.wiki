@@ -165,6 +165,7 @@ The entity passed in the command must be a JSON or XML document whose root eleme
 | `g` | `countinue-after` |
 | `k` | `skip` |
 | `o` | `order` |
+| `m` | `metric` |
 | `q` | `query` |
 | `s` | `size` |
 | `shards` | `shards` |
