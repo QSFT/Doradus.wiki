@@ -52,4 +52,4 @@ In JSON:
     }
 }}
 ```
-</pre>The status of each task is listed using the task name <application>/<table>/data-aging. For OLAP applications, the <table> name is “*”. The status, start time, and finish time is shown. The “Executor” is the IP address if the Doradus node that performed the task.
+</pre>The status of each task is listed using the task name <&lt>application>/<table>/data-aging. For OLAP applications, the <table> name is “*”. The status, start time, and finish time is shown. The “Executor” is the IP address if the Doradus node that performed the task.
