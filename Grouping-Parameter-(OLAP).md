@@ -353,6 +353,13 @@ The values passed to `INCLUDE` and `EXCLUDE `must be compatible with the corresp
 
     GET /Email/Message/_aggregate?f=Tags.EXCLUDE(NULL)&...
 
+`INCLUDE` and `EXCLUDE` can be used in the same grouping expression. Because the functions are processed in order from left-to-right, it is most useful to use `INCLUDE` first, to select a overly-broad set of values, and then use `EXCLUDE` to prune-out unwanted values. `INCLUDE` and `EXCLUDE` can also be used in conjunction with other grouping functions, as shown in this example:
+
+    GET /Email/Person/_aggregate?m=COUNT(*)&f=TOP(10,Name.INCLUDE(aaron*).EXCLUDE(*Murphy))&range=0
+
+This query returns a `COUNT` of the `TOP` 10 most-used Name values, but it only `INCLUDE`s names that begin with “aaron”. Within those names, it `EXCLUDE`s names that end with “murphy”.
+
+
 #### TERMS Function
 
 Groups can be created from the *terms* used within a specific field. The general format of the `TERMS` function is:
