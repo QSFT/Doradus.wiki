@@ -37,3 +37,5 @@ The following changes were made to reflect new features for the v2.3 release:
 * Objects can now be added with an explicit `_ID` assigned, in which case Doradus assigns a network-unique ID value.
 * Aggregate query grouping expressions can now use the `SETS` function to create groups with arbitrary query expressions. Example: `&f=SETS(Size<10`, `Tags=Customer`, `Sender.Person.Department:support)`.
 * Object queries can now use the metric parameter (`&m`) to request one or more metric expressions for each selected object. The metric expressions allowed are the same as used by aggregate queries, including the `AS` clause for relabeling output fields in the query result.
+* The `INCLUDE` and `EXCLUDE` functions can be used in the same aggregate query grouping expression, and they can be combined with other grouping functions.
+* Aggregate queries that use the pair parameter can now use pair subfields in metric expressions. Example: &m=`(_pair.first.Department)`.
