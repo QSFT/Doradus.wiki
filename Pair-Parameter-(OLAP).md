@@ -62,3 +62,15 @@ Is interpreted as:
 In this example, "location in Kanata" is one role and “department in Support” is the other role. Messages are found by looking for one role as sender and the other role as internal recipients and then vice versa. Regardless of which combination selects a message, the aggregate results are grouped by the Kanata office’s department.
 
 Note that when the pair parameter is used, the query and fields parameters can use `WHERE` filters and all other normal aggregate query features.
+
+Pair queries can use standard metric functions and expressions including multiple metric parameters. Additionally, pair queries can reference the `_pair` subfields in metric expressions. For example:
+```
+GET /Email/Message/_aggregate?pair=Sender,InternalRecipients
+    &q=_pair.first.Person.Office:Kanata AND _pair.second.Person.Department:Support
+    &f=_pair.first.Person.Department
+    &m=COUNT(_pair.first),COUNT(_pair.second)
+    &range=0
+```
+This is the dual role query described so far, using a metric parameter (&m) that returns two totals: (1) the number of objects participating in the first role (`Sender`), and (2) the number of objects participating in the second role (`InternalRecipients`). Both metric computations are grouped by the department of the participant.
+
+Note that using a `_pair` field in a metric parameter may produce unexpected results. If the same object participates in both roles, it included twice in each metric computation. In general, the objects selected by the two pair field parameters should be mutually exclusive.
