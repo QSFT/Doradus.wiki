@@ -24,188 +24,95 @@ In the diagram, relationships are represented by their link name pairs with arro
 
 The schema for the `Msgs` application is shown below in XML:
 
-	<application name="Msgs">
-		<key>MsgsKey</key>
-		<options>
-			<option name="AutoTables">false</option>
-			<option name="StorageService">SpiderService</option>
-		</options>
-		<tables>
-			<table name="Address">
-				<fields>
-					<field name="Domain" type="LINK" inverse="Addresses" table="Domain"/>
-					<field name="Messages" type="LINK" inverse="MessageAddress" table="Participant" sharded="true"/>
-					<field name="Name" type="TEXT"/>
-					<field name="Person" type="LINK" inverse="MessageAddresses" table="Person"/>
-				</fields>
-			</table>
-			<table name="Domain">
-				<fields>
-					<field name="Addresses" type="LINK" inverse="Domain" table="Address"/>
-					<field name="InternalID" type="TEXT" analyzer="NullAnalyzer"/>
-					<field name="IsInternal" type="BOOLEAN"/>
-					<field name="Name" type="TEXT"/>
-				</fields>
-			</table>
-			<table name="Message">
-				<options>
-					<option name="sharding-field">SendDate</option>
-					<option name="sharding-granularity">DAY</option>
-					<option name="retention-age">5 YEARS</option>
-					<option name="sharding-start">2010-07-17</option>
-					<option name="aging-field">SendDate</option>
-					<option name="aging-check-frequency">3 DAYS</option>
-				</options>
-				<fields>
-					<field name="Body" type="TEXT"/>
-					<field name="Participants">
-						<fields>
-							<field name="Recipients">
-								<fields>
-									<field name="ExternalRecipients" type="LINK" inverse="MessageAsExternalRecipient" table="Participant"/>
-									<field name="InternalRecipients" type="LINK" inverse="MessageAsInternalRecipient" table="Participant"/>
-								</fields>
-							</field>
-							<field name="Sender" type="LINK" inverse="MessageAsSender" table="Participant"/>
-					</fields>
-					</field>									
-					<field name="SendDate" type="TIMESTAMP"/>
-					<field name="Size" type="INTEGER"/>
-					<field name="Subject" type="TEXT"/>
-					<field name="Tags" type="TEXT" collection="true"/>
-					<field name="ThreadID" type="TEXT" analyzer="OpaqueTextAnalyzer"/>
-				</fields>
-				<aliases>
-					<alias name="$SalesEmails" expression="Sender.Person.WHERE(Department:Sales)" />
-				</aliases>
-				
-			</table>
-			<table name="Participant">
-				<options>
-					<option name="sharding-field">ReceiptDate</option>
-					<option name="sharding-granularity">DAY</option>
-					<option name="sharding-start">2012-07-17</option>
-				</options>
-				<fields>
-					<field name="MessageAddress" type="LINK" inverse="Messages" table="Address"/>
-					<field name="MessageAsExternalRecipient" type="LINK" inverse="ExternalRecipients" table="Message"/>
-					<field name="MessageAsInternalRecipient" type="LINK" inverse="InternalRecipients" table="Message"/>
-					<field name="MessageAsSender" type="LINK" inverse="Sender" table="Message"/>
-					<field name="Person" type="LINK" inverse="Messages" table="Person"/>
-					<field name="ReceiptDate" type="TIMESTAMP"/>
-				</fields>
-			</table>
-			<table name="Person">
-				<fields>
-					<field name="DirectReports" type="LINK" inverse="Manager" table="Person"/>
-					<field name="FirstName" type="TEXT"/>
-					<field name="LastName" type="TEXT"/>
-					<field name="Location">
-						<fields>
-							<field name="Department" type="TEXT"/>
-							<field name="Office" type="TEXT"/>
-						</fields>
-					</field>
-					<field name="Manager" type="LINK" inverse="DirectReports" table="Person"/>
-					<field name="MessageAddresses" type="LINK" inverse="Person" table="Address"/>
-					<field name="Messages" type="LINK" inverse="Person" table="Participant"/>
-					<field name="Name" type="TEXT"/>
-				</fields>
-			</table>
-		</tables>
-	</application>
-
-
-The same schema in JSON is shown below:
-
-	{"Msgs": {
-		"key": "MsgsKey",
-		"options": {
-			"StorageService": "SpiderService",
-			"AutoTables": "false"
-		},
-		"tables": {
-			"Message": {
-				"options": {
-					"sharding-field": "SendDate",
-					"sharding-granularity": "DAY",
-					"sharding-start": "2010-07-17",
-					"aging-field": "SendDate",
-					"retention-age": "5 YEARS"
-					"aging-check-frequency": "3 DAYS"
-				},
-				"fields": {
-					"Body": {"type": "TEXT"},
-					"Participants": {
-						"fields": {
-							"Sender": {"type": "LINK", "table": "Participant", "inverse": "MessageAsSender"},
-							"Recipients": {
-								"fields": {
-									"ExternalRecipients": {"type": "LINK", "table": "Participant", "inverse": "MessageAsExternalRecipient"},
-										"InternalRecipients": {"type": "LINK", "table": "Participant", "inverse": "MessageAsInternalRecipient"}
-								}
-							}
-						}
-				},
-				"SendDate": {"type": "TIMESTAMP"},
-				"Size": {"type": "INTEGER"},
-				"Subject": {"type": "TEXT"},
-				"Tags": {"collection": "true", "type": "TEXT"},
-				"ThreadID": {"type": "TEXT", "analyzer": "OpaqueTextAnalyzer"}
-			},
-				"aliases": {
-					"$SalesEmails": {"expression": "Sender.Person.WHERE(Department:Sales)"}
-			},
-		"Participant": {
-			"options": {
-				"sharding-field": "ReceiptDate",
-				"sharding-granularity": "DAY",
-				"sharding-start": "2012-07-17"
-			},
-			"fields": {
-				"MessageAddress": {"type": "LINK", "table": "Address", "inverse": "Messages"},
-				"MessageAsExternalRecipient": {"type": "LINK", "table": "Message", "inverse": "ExternalRecipients"},
-				"MessageAsInternalRecipient": {"type": "LINK", "table": "Message", "inverse": "InternalRecipients"},
-				"MessageAsSender": {"type": "LINK", "table": "Message", "inverse": "Sender"},
-				"Person": {"type": "LINK", "table": "Person", "inverse": "Messages"},
-				"ReceiptDate": {"type": "TIMESTAMP"}
-			}
-		},
-		"Address": {
-			"fields": {
-				"Domain": {"type": "LINK", "table": "Domain", "inverse": "Addresses"},
-				"Messages": {"type": "LINK", "table": "Participant", "inverse": "MessageAddress", "sharded": "true"},
-				"Name": {"type": "TEXT"},
-				"Person": {"type": "LINK", "table": "Person", "inverse": "MessageAddresses"}
-			}
-		},
-		"Person": {
-			"fields": {
-				"DirectReports": {"type": "LINK", "table": "Person", "inverse": "Manager"},
-				"FirstName": {"type": "TEXT"},
-				"LastName": {"type": "TEXT"},
-				"Location": {
-					"fields": {
-						"Department": {"type": "TEXT"},
-						"Office": {"type": "TEXT"}
-					}
-				},
-				"Manager": {"type": "LINK", "table": "Person", "inverse": "DirectReports"},
-				"MessageAddresses": {"type": "LINK", "table": "Address", "inverse": "Person"},
-				"Messages": {"type": "LINK", "table": "Participant", "inverse": "Person"},
-				"Name": {"type": "TEXT"}
-			}
-		},
-		"Domain": {
-			"fields": {
-				"Addresses": {"type": "LINK", "table": "Address", "inverse": "Domain"},
-				"InternalID": {"type": "text", "analyzer": "NullAnalyzer"},
-				"IsInternal": {"type": "BOOLEAN"},
-				"Name": {"type": "TEXT"}
-			}
-		}
-		},
-	}}
+    {"Msgs": {
+        "key": "MsgsKey",
+        "options": {
+            "StorageService": "SpiderService",
+            "AutoTables": "false"
+        },
+        "tables": {
+            "Message": {
+                "options": {
+                    "sharding-field": "SendDate",
+                    "sharding-granularity": "DAY",
+                    "sharding-start": "2010-07-17",
+                    "aging-field": "SendDate",
+                    "retention-age": "5 YEARS",
+                    "aging-check-frequency": "3 DAYS"
+                },
+                "fields": {
+                    "Body": {"type": "TEXT"},
+                    "Participants": {
+                        "fields": {
+                            "Sender": {"type": "LINK", "table": "Participant", "inverse": "MessageAsSender"},
+                            "Recipients": {
+                                "fields": {
+                                    "ExternalRecipients": {"type": "LINK", "table": "Participant", "inverse": "MessageAsExternalRecipient"},
+                                        "InternalRecipients": {"type": "LINK", "table": "Participant", "inverse": "MessageAsInternalRecipient"}
+                                }
+                            }
+                        }
+                    },
+                    "SendDate": {"type": "TIMESTAMP"},
+                    "Size": {"type": "INTEGER"},
+                    "Subject": {"type": "TEXT"},
+                    "Tags": {"collection": "true", "type": "TEXT"},
+                    "ThreadID": {"type": "TEXT", "analyzer": "OpaqueTextAnalyzer"}
+                },
+                "aliases": {
+                    "$SalesEmails": {"expression": "Sender.Person.WHERE(Department:Sales)"}
+                }
+            },
+            "Participant": {
+                "options": {
+                    "sharding-field": "ReceiptDate",
+                    "sharding-granularity": "DAY",
+                    "sharding-start": "2012-07-17"
+                },
+                "fields": {
+                    "MessageAddress": {"type": "LINK", "table": "Address", "inverse": "Messages"},
+                    "MessageAsExternalRecipient": {"type": "LINK", "table": "Message", "inverse": "ExternalRecipients"},
+                    "MessageAsInternalRecipient": {"type": "LINK", "table": "Message", "inverse": "InternalRecipients"},
+                    "MessageAsSender": {"type": "LINK", "table": "Message", "inverse": "Sender"},
+                    "Person": {"type": "LINK", "table": "Person", "inverse": "Messages"},
+                    "ReceiptDate": {"type": "TIMESTAMP"}
+                }
+            },
+            "Address": {
+                "fields": {
+                    "Domain": {"type": "LINK", "table": "Domain", "inverse": "Addresses"},
+                    "Messages": {"type": "LINK", "table": "Participant", "inverse": "MessageAddress", "sharded": "true"},
+                    "Name": {"type": "TEXT"},
+                    "Person": {"type": "LINK", "table": "Person", "inverse": "MessageAddresses"}
+                }
+            },
+            "Person": {
+                "fields": {
+                    "DirectReports": {"type": "LINK", "table": "Person", "inverse": "Manager"},
+                    "FirstName": {"type": "TEXT"},
+                    "LastName": {"type": "TEXT"},
+                    "Location": {
+                        "fields": {
+                            "Department": {"type": "TEXT"},
+                            "Office": {"type": "TEXT"}
+                        }
+                    },
+                    "Manager": {"type": "LINK", "table": "Person", "inverse": "DirectReports"},
+                    "MessageAddresses": {"type": "LINK", "table": "Address", "inverse": "Person"},
+                    "Messages": {"type": "LINK", "table": "Participant", "inverse": "Person"},
+                    "Name": {"type": "TEXT"}
+                }
+            },
+            "Domain": {
+                "fields": {
+                    "Addresses": {"type": "LINK", "table": "Address", "inverse": "Domain"},
+                    "InternalID": {"type": "text", "analyzer": "NullAnalyzer"},
+                    "IsInternal": {"type": "BOOLEAN"},
+                    "Name": {"type": "TEXT"}
+                }
+            }
+        }
+    }}
 
 Some highlights of this schema (details described later):
 
