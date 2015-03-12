@@ -22,7 +22,7 @@ The tables in the `Msgs` application are used as follows:
 
 In the diagram, relationships are represented by their link name pairs with arrows pointing to each link’s *extent*. For example, `↓Sender` is a link owned by `Message`, pointing to `Participant`, and `MessageAsSender↑` is the inverse link of the same relationship. The `Manager` and `DirectReports` links form a *reflexive* relationship within `Person`, representing an org chart.
 
-The schema for the `Msgs` application is shown below in XML:
+The schema for the `Msgs` application is shown below in JSON:
 
     {"Msgs": {
         "key": "MsgsKey",
