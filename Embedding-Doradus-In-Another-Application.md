@@ -1,4 +1,4 @@
-[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Doradus Administration: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Running Doradus Stand-Alone) | [Next](https://github.com/dell-oss/Doradus/wiki/Deployment Guidelines)
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Doradus Administration: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Running Doradus as a Daemon) | [Next](https://github.com/dell-oss/Doradus/wiki/Deployment Guidelines)
 <br>
 [Installing and Running Doradus](https://github.com/dell-oss/Doradus/wiki/Doradus%20OLAP%20Databases): Embedding Doradus In Another Application
 <hr />
