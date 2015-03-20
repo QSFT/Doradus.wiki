@@ -10,17 +10,18 @@ There are two basic ways to download Doradus:
 
 1. Download the entire file tree as a single zip file using this link:
 
-https://github.com/dell-oss/Doradus/archive/master.zip
+    https://github.com/dell-oss/Doradus/archive/master.zip
 
-Unzip this file, which will create a parent folder called “Doradus-master” containing build, source, and document files. 
+    Unzip this file, which will create a parent folder called “Doradus-master” containing build, source, and document files. 
 
-Or:
+    Or:
 
 2. Clone the entire project using a Git client to your working space. For example, using a command line client:
 
-git clone https://github.com/dell-oss/Doradus.git
+    `git clone https://github.com/dell-oss/Doradus.git`
 
-This will create a local Git repository in a parent folder called “Doradus”.
+    This will create a local Git repository in a parent folder called “Doradus”.
+
 JDK 1.7 and Maven must be installed to compile Doradus. From the parent folder, enter the following Maven commands:
 
     mvn clean install -DskipTests=true -Dgpg.skip=true -Dmaven.javadoc.skip=true
