@@ -17,17 +17,7 @@ Alternatively, Doradus can be started with the method `startEmbedded()`, which r
 	String[] services = new String[] {OLAPService.class.getName(), RESTService.class.getName()};
 	DoradusServer.startEmbedded(args, services);
 
-This example also overrides the `restport` parameter, and it starts Doradus with the OLAP storage service and the REST service. Other optional services, such as the Task Manager service, are not initialized. Regardless of the services requested, Doradus always initializes required internal services such as the DB service (persistence layer) and schema service. The optional services that may be requested through the `services` parameter are:
-
-* `com.dell.doradus.mbeans.MBeanService`: Provides the JMX interface. If this service is not initialized, JMX usage metrics and administrative commands will not be available.
-
-* `com.dell.doradus.service.rest.RESTService`: Provides the Jetty-based REST API. If this service is not initialized, Doradus will not accept REST commands. However, initialized services can be called directly via their service APIs.
-
-* `com.dell.doradus.service.taskmanager.TaskManagerService`: Provides the Task Manager service. If this service is not initialized, background tasks such as data aging will not be performed.
-
-* `com.dell.doradus.service.olap.OLAPService`: Provides the OLAP storage service. If this service is not initialized, new OLAP applications cannot be created and existing OLAP applications, if any, cannot be accessed.
-
-* `com.dell.doradus.service.spider.SpiderService`: Provides the Spider storage service. If this service is not initialized, new Spider applications cannot be created and existing Spider applications, if any, cannot be accessed.
+This example also overrides the `restport` parameter, and it starts Doradus with the OLAP storage service and the REST service. Other optional services, such as the Task Manager service, are not initialized. Regardless of the services requested, Doradus always initializes required internal services such as the DB service (persistence layer) and schema service. See the `doradus.yaml` file for the list of optional services that may be requested through the `services` parameter.
 
 The full package name of each service must be passed in the `services` parameter. At least one storage service must be initialized otherwise `startEmbedded()` will throw a `RuntimeException`. If multiple storage services are provided, the first one becomes the default for new applications created via the same Doradus instance that do not explicitly declare a storage service.
 
