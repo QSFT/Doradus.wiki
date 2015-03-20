@@ -4,6 +4,6 @@
 <hr />
 Instructions for downloading Cassandra are available on the Apache Cassandra web site:
 
-   http://cassandra.apache.org/
+    http://cassandra.apache.org/
 
 Doradus works with 2.0 versions and higher. It has tested the most with the 2.0.x branch.
