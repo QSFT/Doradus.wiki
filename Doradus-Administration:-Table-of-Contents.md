@@ -1,7 +1,11 @@
 [Doradus Administration](https://github.com/dell-oss/Doradus/wiki/Doradus-Administration)
 
 * [Installing and Running Doradus](https://github.com/dell-oss/Doradus/wiki/Installing and Running Doradus)
+    * [Downloading Cassandra](https://github.com/dell-oss/Doradus/wiki/Downloading Cassandra)
+    * [Downloading Doradus](https://github.com/dell-oss/Doradus/wiki/Downloading Doradus)
     * [Running Doradus Stand-Alone](https://github.com/dell-oss/Doradus/wiki/Running Doradus Stand-Alone)
+    * [Running Doradus as a Windows Service](https://github.com/dell-oss/Doradus/wiki/Running Doradus as a Windows Service)
+    * [Running Doradus as a Daemon](https://github.com/dell-oss/Doradus/wiki/Running Doradus as a Daemon)
     * [Embedding Doradus In Another Application](https://github.com/dell-oss/Doradus/wiki/Embedding Doradus In Another Application)
 * [Deployment Guidelines](https://github.com/dell-oss/Doradus/wiki/Deployment Guidelines)
     * [Basic Architecture](https://github.com/dell-oss/Doradus/wiki/Basic Architecture)
