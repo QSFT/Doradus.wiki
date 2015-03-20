@@ -1,4 +1,4 @@
-[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Doradus Administration: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Doradus Administration) | [Next](https://github.com/dell-oss/Doradus/wiki/Running Doradus Stand-Alone)
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Doradus Administration: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Doradus Administration) | [Next](https://github.com/dell-oss/Doradus/wiki/Downloading Cassandra)
 <br>
 [Doradus Administration](https://github.com/dell-oss/Doradus/wiki/Doradus%20OLAP%20Databases): Installing and Running Doradus
 <hr />
