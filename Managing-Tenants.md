@@ -9,6 +9,7 @@ Authorization: Basic xxx
 Where xxx is the user ID and password, separated by a colon, and then base64 encoded. For example, if the super user and password are `cassandra:Cassandra`, the header would look like this:
 
 Authorization: Basic Y2Fzc2FuZHJhOmNhc3NhbmRyYQo=
+
 **Creating a New Tenant**
 
 A new tenant is created with the REST command:
