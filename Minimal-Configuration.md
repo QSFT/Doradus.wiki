@@ -11,6 +11,4 @@ Each server within a cluster is referred to a *node*. Each node adds processing 
 
 **Figure 2 – Single Node Configuration**
 
-The workload that this minimal configuration can handle depends on many factors: hardware, database size, update volume, and average query size. By default, Doradus is configured with a maximum internal thread limit of 200. Tests show that a single Doradus server can handle twice that number of simultaneous client connections (400). More connections may be possible in some cases; fewer if the average client demand is higher. (Software configuration options are described later.)
-
 One or more application processes are assumed to reside on separate, network-near servers. In many cases, the application server process can also reside on the same node.
