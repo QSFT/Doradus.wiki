@@ -1,4 +1,4 @@
-[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Doradus Administration: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Embedding Doradus In Another Application) | [Next](https://github.com/dell-oss/Doradus/wiki/Tenant Mapping to Cassandra)
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Doradus Administration: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Security Considerations) | [Next](https://github.com/dell-oss/Doradus/wiki/Tenant Mapping to Cassandra)
 <br>
 [Doradus Administration](https://github.com/dell-oss/Doradus/wiki/Doradus%20OLAP%20Databases): Multi-Tenant Configuration
 <hr />
