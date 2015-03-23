@@ -39,7 +39,9 @@ REST support the following general URI query parameters:
 
 These parameters can be used together or independently. They can be added to any other parameters already used by the REST command, if any. Examples:
 
-	GET /_applications?format=json
+	
+
+GET /_applications?format=json
 	GET /_tasks?tenant=HelloKitty&api=2
 	GET /Msgs/Person/_query?q=LastName:Smith&s=5&tenant=HelloKitty&format=json
 
@@ -66,8 +68,6 @@ If the tenant user ID or password is incorrect for the identified tenant, the RE
 The only commands that should not provide the `?tenant` parameter in multi-tenant mode are _system_ commands, which are not directed to a specific tenant. These commands are used by administrators to create tenants and perform diagnostic operations. In multi-tenant mode, system commands must use basic authorization and provide _super user_ credentials. See the [Doradus Administration](https://github.com/dell-oss/Doradus/wiki/Doradus-Administration) documentation for details.
 
 In the remainder of this documentation, all examples are displayed as if Doradus is operating in single-tenant mode or the command is intended for the default tenant in multi-tenant mode.
-
-
 
 
 
