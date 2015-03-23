@@ -63,7 +63,7 @@ When Doradus receives this header, the base64 value is decoded and validated aga
 
 If the tenant user ID or password is incorrect for the identified tenant, the REST command returns a `401 Unauthorized` response.
 
-The only commands that should not provide the `?tenant` parameter in multi-tenant mode are _system _commands, which are not directed to a specific tenant. These commands are used by administrators to create tenants and perform diagnostic operations. In multi-tenant mode, system commands must use basic authorization and provide _super user_ credentials. See the [Doradus Administration](https://github.com/dell-oss/Doradus/wiki/Doradus-Administration) documentation for details.
+The only commands that should not provide the `?tenant` parameter in multi-tenant mode are _system_ commands, which are not directed to a specific tenant. These commands are used by administrators to create tenants and perform diagnostic operations. In multi-tenant mode, system commands must use basic authorization and provide _super user_ credentials. See the [Doradus Administration](https://github.com/dell-oss/Doradus/wiki/Doradus-Administration) documentation for details.
 
 In the remainder of this documentation, all examples are displayed as if Doradus is operating in single-tenant mode or the command is intended for the default tenant in multi-tenant mode.
 
