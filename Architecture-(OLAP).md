@@ -21,6 +21,9 @@ Key components of this architecture are summarized below:
 
 - **Cassandra Cluster**: Doradus currently uses the Apache Cassandra NoSQL database for persistence. Future releases are intended to use other data stores. Cassandra performs the "heavy lifting" in terms of persistent, replication, load balancing, replication, and more.
 
+By default, Doradus operates in _single-tenant_ mode, which means that all applications are stored in a single Cassandra keyspace. In _multi-tenant_ mode, named tenants own one or more applications stored in a separate keyspace. Multi-tenant mode allows multiple applications to share a common Doradus cluster while providing data isolation and security. Full details on configuring and operating multi-tenant mode are described in the [Doradus Administration](https://github.com/dell-oss/Doradus/wiki/Doradus-Administration)
+ documentation.
+
 The minimal deployment configuration is a single Doradus instance and a single Cassandra instance running on the same machine. On Windows, these instances can be installed as services. The Doradus server can also be embedded in the same JVM as an application.
 
 Multiple Doradus and Cassandra instances can be deployed to scale a cluster horizontally. An example of a Doradus/Cassandra multi-node cluster is shown below:
