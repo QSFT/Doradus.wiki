@@ -35,3 +35,4 @@ The following changes were made to reflect new features for the v2.3 release:
 - The <schedules> section of schema definitions has been eliminated in favor of the application- and table-level option `data-check-frequency`.
 - All task types other than `data-aging` have been eliminated, and a single `GET /_tasks` command is now used to query task status.
 - Aggregate queries support new `FIRST` and `LAST` grouping functions, which limit group results based on group names instead of metric values.
+- Doradus now supports multi-tenant operation, in which applications are owned by independent, named tenants. REST commands intended for a specific tenant must include a `?tenant` URI parameter and tenant credentials via the `Authorization` header.
