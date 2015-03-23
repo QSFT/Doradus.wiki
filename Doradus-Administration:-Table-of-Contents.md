@@ -15,6 +15,7 @@
     * [Multi-Data Center Deployments](https://github.com/dell-oss/Doradus/wiki/Multi-Data Center Deployments)
     * [Hardware Recommendations](https://github.com/dell-oss/Doradus/wiki/Hardware Recommendations)
     * [Security Considerations](https://github.com/dell-oss/Doradus/wiki/Security Considerations)
+* [Multi-Tenant Configuration](https://github.com/dell-oss/Doradus/wiki/Multi-Tenant Configuration)
 * [Doradus Configuration and Operation](https://github.com/dell-oss/Doradus/wiki/Doradus Configuration and Operation)
     * [Runtime Memory](https://github.com/dell-oss/Doradus/wiki/Runtime Memory)
     * [Doradus Configuration Files](https://github.com/dell-oss/Doradus/wiki/Doradus Configuration Files)
