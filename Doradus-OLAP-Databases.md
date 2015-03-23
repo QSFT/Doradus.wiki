@@ -39,3 +39,4 @@ The following changes were made to reflect new features for the v2.3 release:
 * Object queries can now use the metric parameter (`&m`) to request one or more metric expressions for each selected object. The metric expressions allowed are the same as used by aggregate queries, including the `AS` clause for relabeling output fields in the query result.
 * The `INCLUDE` and `EXCLUDE` functions can be used in the same aggregate query grouping expression, and they can be combined with other grouping functions.
 * Aggregate queries that use the pair parameter can now use pair subfields in metric expressions. Example: &m=`(_pair.first.Department)`.
+- Doradus now supports _multi-tenant_ operation, in which applications are owned by independent, named tenants. REST commands intended for a specific tenant must include a `?tenant` URI parameter and tenant credentials via the `Authorization` header.
