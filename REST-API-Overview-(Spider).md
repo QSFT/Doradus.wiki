@@ -25,6 +25,7 @@ Most REST calls require extra HTTP headers. The most common headers used by Dora
 
 * **`X-API-Version`**: Requests a specific API version for the command. Currently, `X-API-Version: 2` is supported.
 
+* **`Authorization`**: This header is used to provide credentials when required, e.g., when Doradus is operating in multi-tenant mode and the command is directed to a specific tenant. Multi-tenant operation is described later.
 Header names and values are case-insensitive.
 
 ### Common REST URI Parameters
