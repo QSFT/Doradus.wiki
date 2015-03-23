@@ -3,11 +3,11 @@
 [Spider Data Model](https://github.com/dell-oss/Doradus/wiki/Spider-Data-Model): Application
 <hr />
 
-An application is a *tenant* hosted in a Doradus cluster. An application’s name is a unique identifier. An application’s data is stored in *tables*, which are isolated from other applications. A cluster can host multiple applications, and each application uses unique URIs to access its data. Example application names are `Email` and `Magellan_1`.
+An application is a named schema hosted in a Doradus cluster. An application’s name is a unique identifier. An application’s data is stored in *tables*, which are isolated from other applications. A cluster can host multiple applications, and each application uses unique URIs to access its data. Example application names are `Email` and `Magellan_1`.
 
 Each application is defined in a *schema*. When the schema is first used to create the application, it is assigned to a specific *storage manager*. Depending on the Doradus server’s configuration, multiple storage managers may be available. An application’s schema can use core Doradus data model features plus extensions provided by the assigned storage service. Application schemas have the following components:
 
-* **Key**: A user-defined string that acts as a secondary identifier. The key is optional and acts as an extra safety mechanism. In application’s schema is defined with a key, the same key must be provided to modify the schema or delete the application.
+* **Key**: A user-defined string that acts as a secondary identifier. The key is optional and acts as an extra safety mechanism. If an application’s schema is defined with a key, the same key must be provided to modify the schema or delete the application.
 
 * **Options**: Application-level options (described below).
 
