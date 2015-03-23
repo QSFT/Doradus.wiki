@@ -25,4 +25,6 @@ The REST API commands supported by Doradus Spider are summarized below:
 | **Task Status Commands** |
 | Get All Task Status | `GET    /_tasks` |
 
+As previously described, when Doradus is executing in multi-tenant mode, these _application_ commands may be directed to a specific tenant in which case the `?tenant` URI parameter and `Authorization` header must be included in the command.
+
 Details on each command are described in the following sections.
