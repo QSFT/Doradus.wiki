@@ -1,4 +1,4 @@
-[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Doradus Administration: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/Security Considerations) | [Next](https://github.com/dell-oss/Doradus/wiki/Runtime Memory)
+[Table of Contents](https://github.com/dell-oss/Doradus/wiki/Doradus Administration: Table-of-Contents) | [Previous](https://github.com/dell-oss/Doradus/wiki/System Commands in Multi Tenant Mode) | [Next](https://github.com/dell-oss/Doradus/wiki/Runtime Memory)
 <br>
 [Doradus Administration](https://github.com/dell-oss/Doradus/wiki/Doradus Administration): Doradus Configuration and Operation
 <hr />
