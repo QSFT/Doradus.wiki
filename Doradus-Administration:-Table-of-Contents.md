@@ -21,7 +21,7 @@
     * [Multi-Tenant Operation](https://github.com/dell-oss/Doradus/wiki/Multi-Tenant Operation)
     * [Managing Tenants](https://github.com/dell-oss/Doradus/wiki/Managing Tenants)
     * [Application Commands in Multi-Tenant Mode](https://github.com/dell-oss/Doradus/wiki/Application Commands in Multi-Tenant Mode)
-    * [SystemCommands in Multi-Tenant Mode](https://github.com/dell-oss/Doradus/wiki/SystemCommands in Multi-Tenant Mode)
+    * [System Commands in Multi-Tenant Mode](https://github.com/dell-oss/Doradus/wiki/System Commands in Multi-Tenant Mode)
 * [Doradus Configuration and Operation](https://github.com/dell-oss/Doradus/wiki/Doradus Configuration and Operation)
     * [Runtime Memory](https://github.com/dell-oss/Doradus/wiki/Runtime Memory)
     * [Doradus Configuration Files](https://github.com/dell-oss/Doradus/wiki/Doradus Configuration Files)
