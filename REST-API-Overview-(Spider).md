@@ -46,7 +46,7 @@ These parameters can be used together or independently. They can be added to any
 
 ### REST Commands in Multi-Tenant Mode
 
-By default, Doradus executes in single-tenant mode, hence all applications are owned by a single _default _tenant. In this case, REST commands do not need the `?tenant` parameter described in the previous section, and tenant credentials are not used. Even when Doradus is configured to operate in multi-tenant mode, REST commands intended for applications belonging to the default tenant omit the `?tenant` parameter and authentication credentials. (The default tenant _may_ be disabled in multi-tenant mode. See the [Doradus Administration](https://github.com/dell-oss/Doradus/wiki/Doradus-Administration)
+By default, Doradus executes in single-tenant mode, hence all applications are owned by a single _default_ tenant. In this case, REST commands do not need the `?tenant` parameter described in the previous section, and tenant credentials are not used. Even when Doradus is configured to operate in multi-tenant mode, REST commands intended for applications belonging to the default tenant omit the `?tenant` parameter and authentication credentials. (The default tenant _may_ be disabled in multi-tenant mode. See the [Doradus Administration](https://github.com/dell-oss/Doradus/wiki/Doradus-Administration)
  documentation for details.)
 
 When Doradus is configured to operate in multi-tenant mode, REST commands intended for a specific tenant must include the `?tenant` parameter. Each command must also include valid credentials for the corresponding tenant. Credentials are provided using _basic authorization_, which uses the general `Authorization` header format shown below:
