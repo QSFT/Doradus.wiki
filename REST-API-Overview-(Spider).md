@@ -26,21 +26,50 @@ Most REST calls require extra HTTP headers. The most common headers used by Dora
 * **`X-API-Version`**: Requests a specific API version for the command. Currently, `X-API-Version: 2` is supported.
 
 * **`Authorization`**: This header is used to provide credentials when required, e.g., when Doradus is operating in multi-tenant mode and the command is directed to a specific tenant. Multi-tenant operation is described later.
+
 Header names and values are case-insensitive.
 
 ### Common REST URI Parameters
 
-Mainly for testing REST commands in a browser, the following URI query parameters can be used:
-
-* **`api=N`**: Requests a specific API version for the command. Currently, `api=2` is supported. This parameter overrides the `X-API-Version` header if present.
+REST support the following general URI query parameters:
 
 * **`format=[json|xml]`**: Requests the output message format in JSON or XML, overriding the `Accept` header if present.
+
+* **`tenant={tenant}`**: Directs the request to the given tenant. This parameter is required for application REST commands when Doradus is operating in multi-tenant mode. The REST command is routed to specified `{tenant}`.
 
 These parameters can be used together or independently. They can be added to any other parameters already used by the REST command, if any. Examples:
 
 	GET /_applications?format=json
-	GET /_tasks/?format=xml&api=2
-	GET /Msgs/Person/_query?q=LastName:Smith&s=5&api=2&format=json
+	GET /_tasks?tenant=HelloKitty&api=2
+	GET /Msgs/Person/_query?q=LastName:Smith&s=5&tenant=HelloKitty&format=json
+
+
+### REST Commands in Multi-Tenant Mode
+
+By default, Doradus executes in single-tenant mode, hence all applications are owned by a single _default _tenant. In this case, REST commands do not need the `?tenant` parameter described in the previous section, and tenant credentials are not used. Even when Doradus is configured to operate in multi-tenant mode, REST commands intended for applications belonging to the default tenant omit the `?tenant` parameter and authentication credentials. (The default tenant _may_ be disabled in multi-tenant mode. See the [Doradus Administration](https://github.com/dell-oss/Doradus/wiki/Doradus-Administration)
+ documentation for details.)
+
+When Doradus is configured to operate in multi-tenant mode, REST commands intended for a specific tenant must include the `?tenant` parameter. Each command must also include valid credentials for the corresponding tenant. Credentials are provided using _basic authorization_, which uses the general `Authorization` header format shown below:
+
+    Authorization: Basic xxx
+
+Where xxx is the tenant user ID and password, separated by a colon, and base64-encoded. For example, if the user ID and password are `Katniss:Everdeen`, the header would look like this:
+
+    Authorization: Basic S2F0bmlzczpFdmVyZGVlbgo=
+
+When Doradus receives this header, the base64 value is decoded and validated against the given tenant. Note that curl supports basic authentication by adding the “-u” parameter. Example:
+    
+    curl -u Katniss:Everdeen http://localhost:1123/HelloKitty/...
+
+If the tenant user ID or password is incorrect for the identified tenant, the REST command returns a `401 Unauthorized` response.
+
+The only commands that should not provide the `?tenant` parameter in multi-tenant mode are _system _commands, which are not directed to a specific tenant. These commands are used by administrators to create tenants and perform diagnostic operations. In multi-tenant mode, system commands must use basic authorization and provide _super user_ credentials. See the [Doradus Administration](https://github.com/dell-oss/Doradus/wiki/Doradus-Administration) documentation for details.
+
+In the remainder of this documentation, all examples are displayed as if Doradus is operating in single-tenant mode or the command is intended for the default tenant in multi-tenant mode.
+
+
+
+
 
 ### Common JSON Rules
 
