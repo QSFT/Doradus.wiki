@@ -213,10 +213,6 @@ This is the Cassandra Thrift or CQL API port number. Change this value if Cassan
 
 Change this value if Cassandra’s JMX port is using something other than 7199. (Cassandra should use the same port on all nodes.)
 
-`dbauthenticator:`
-
-As described in section **4.2.2.3 **Using a Secured Thrift API, this parameter should be set to the fully qualified class name of the authenticator class to use when the Cassandra Thrift API is configured to require authentication. The default is null, which means no authentication.
-
 `db_timeout_millis: 60000`
 
 This is the socket-level Cassandra database connection timeout in milliseconds. It is applicable to both the Thrift and CQL APIs. This time is used both when connecting to Cassandra and when performing read/write operations. If a connect, read, or write request is not received within this time, the connection is closed and a retry is initiated. Note, however, that Cassandra has its own RPC timeout value, which defaults to 10 seconds. This means that read and write operations will typically based on Cassandra’s value and not this one.
