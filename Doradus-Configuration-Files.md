@@ -117,7 +117,7 @@ This causes the JMX port to bind to address 10.1.82.121.
 
 #### Using a Secured CQL API
 
-As described in the section [Securing the Cassandra API](https://github.com/dell-oss/Doradus/wiki/Cassandra Configuration Files#SecuringCassandraAPI), by default Cassandra’s CQL and Thrift APIs are not secured. Encrypted communication for the CQL API can be enabled as described in that section.
+As described in the section [Securing the Cassandra API](https://github.com/dell-oss/Doradus/wiki/Cassandra Configuration Files#SecuringCassandraAPI), by default Cassandra’s CQL and Thrift APIs are not secured. Encrypted communication can be enabled as described in that section.
 
 ### Configuring Doradus for Clusters
 
