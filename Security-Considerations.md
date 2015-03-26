@@ -18,7 +18,7 @@ The protocols used by Doradus and Cassandra and their security considerations ar
 
 * **Doradus JMX API**: Doradus uses the standard Java Management Extensions (JMX) protocol for monitoring and to perform operational functions such as backup and recovery. Though application data is not transferred over the JMX API, access to it can be restricted to prevent unintended operational functions. The JMX API can be secured with authentication and/or TLS.
 
-* **Cassandra API**: There are two application protocols for Cassandra: Thrift and CQL. Doradus can use either protocol: see the section [Configuration Parameters in doradus.yaml](https://github.com/dell-oss/Doradus/wiki/Doradus Configuration Files#ConfigParameters).  Both protocols support TLS for encryption, however Doradus only supports TLS for the CQL API.
+* **Cassandra API**: There are two application protocols for Cassandra: Thrift and CQL. Doradus can use either protocol: see the section [Configuration Parameters in doradus.yaml](https://github.com/dell-oss/Doradus/wiki/Doradus Configuration Files#ConfigParameters).  Both protocols support TLS for encryption.
 
 * **Cassandra JMX API**: Cassandra also uses the JMX protocol for monitoring and to perform certain operational functions. JMX can be configured to require authorization and/or to encrypt data using TLS.
 
@@ -44,7 +44,7 @@ The recommendation best practices for security Doradus and Cassandra protocols a
 
 * **Doradus JMX API**: Use basic user ID/password authentication as described in section [Securing the Doradus JMX API](https://github.com/dell-oss/Doradus/wiki/Doradus Configuration Files#SecuringDoradusJMX).
 
-* **Cassandra API**: Since Doradus is intended to run on the same machine or subset as Cassandra, the Cassandra API (CQL or Thrift) does not normally need to be secured. However, when CQL, TLS can be used as described in section [Securing the Cassandra API](https://github.com/dell-oss/Doradus/wiki/Cassandra Configuration Files#SecuringCassandraAPI).
+* **Cassandra API**: Since Doradus is intended to run on the same machine or subset as Cassandra, the Cassandra API (CQL or Thrift) does not normally need to be secured. However, TLS can be used as described in section [Securing the Cassandra API](https://github.com/dell-oss/Doradus/wiki/Cassandra Configuration Files#SecuringCassandraAPI).
 
 * **Cassandra JMX API**: Use basic user ID/password authentication as described in section under [Securing the Cassandra JMX Protocol](https://github.com/dell-oss/Doradus/wiki/Cassandra Configuration Files#SecuringCassandraJMX).
 
