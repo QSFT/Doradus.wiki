@@ -16,7 +16,7 @@ either the Thrift API or CQL.
 #Storage Services
 A Doradus database cluster can host multiple schemas, called *applications*.
 Each application chooses a *storage service* to manage its data. Doradus offers
-two storage services, which offer different storage and performance features to
+multiple storage services, which offer different storage and performance features to
 benefit different types of applications.
 
 ##OLAP Service
@@ -34,6 +34,14 @@ or data that is highly mutable: document stores, message graphs, directories,
 etc. It uses indexing techniques such as trie trees to support fully-inverted
 tables. Spider offers fine-grained updates, immediate indexing,
 table-level sharding, and other features that benefit full text applications.
+
+##Logging Service
+The Doradus Logging service is optimized for fast loading, dense storage, and
+efficient query processing of log-based data. Tests show that the Logging service
+can store up to 500K events/second on a single node, and a 115 million event
+database requires only 1.5GB of disk space. Logging is ideal for large data sets
+of immutable, variable structure, time-based log data that require powerful
+aggregate queries with uniform performance.
    
 #Data Model and Query Language
 Doradus uses an object/graph model. Each application has its own schema, which
@@ -51,7 +59,7 @@ DQL can be used in *object queries*, which return matching objects, and
 *aggregate queries*, which perform metric calculations on selected objects,
 optionally grouped with an arbitrary number of levels.
 
-Both OLAP and Spider offer automatic data aging.
+All Doradus storage services offer automatic data aging.
 
 Doradus is designed to leverage the advantages of NoSQL technology. It supports
 idempotent (repeatable) updates, dynamic expansion, automatic load balancing,
