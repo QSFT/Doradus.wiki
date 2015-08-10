@@ -72,11 +72,13 @@ So in v2.0, we created a second storage service called the OLAP service. It uses
 - The shard/field segments needed for a given query are loaded into memory and cached on an LRU basis.
 - The memory-based arrays are scanned linearly at a typical rate of millions of values per second.
 
-The OLAP service can scan millions of objects/second without indexing. The columnar storage approach yields very high compression rates, so databases are surprisingly small. The full Doradus data model and query language are available, though there are a few feature differences between OLAP and Spider. The OLAP service also imposes some restrictions, which are spelled out elsewhere.
+The OLAP service can scan millions of objects/second without indexing. The columnar storage approach yields very high compression rates, so databases are surprisingly small. The full Doradus data model and query language are available, though there are a few feature differences and restrictions, which are spelled out elsewhere.
 
-Doradus offers both the OLAP and Spider services: each application chooses the one that best fits its needs. A Doradus server can be configured to start either or both services, so that only the functionality required by applications is provided.
+#Beyond 2.0
+
+In each new release we continue to add both major and minor features including new storage services that are optimized for specific application scenarios. One example is the **Logging Service**, which is optimized for immutable time-series data. We also experiment with new backends, allowing data to be persisted with new engines. Most recently, we added a persistent plug-in for the **AWS DynamoDB**. The Doradus server architecture can be configured to start multiple storage services and any persistence service.
 
 # Open Sourcing Doradus
-Dell acquired Quest Software in 2012 and has remained committed to the Doradus project. The messaging insights product that uses Doradus has shipped several versions, and other teams are in various POC stages. But Doradus has never been sold or offered as a standalone product.
+Dell acquired Quest Software in 2012 and has remained committed to the Doradus project. The messaging insights product that uses Doradus has shipped several versions, now under the name *UCCS Analytics*. But Doradus has never been sold nor offered as a standalone product.
 
-As a supporter of the open source community, Dell has released certain projects as open source, such as [Blockade](https://github.com/dcm-oss/blockade). In April, 2014, we decided to make Doradus open source under the Apache License version 2.0. We are extremely excited to give back to the open source community, and we hope others can benefit from Doradus and its unique features.
+As a supporter of the open source community, Dell agreed in April, 2014 to release Doradus as open source under the Apache License version 2.0. We are extremely excited to give back to the open source community, and we hope others can benefit from Doradus and its unique features.
